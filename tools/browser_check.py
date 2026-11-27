@@ -88,7 +88,7 @@ def main():
                   context='live' if args.base_url else 'offline file reader',
                   page_viewport_checks=len(rows), failures=failures, pages=rows)
     filename = 'browser-live.json' if args.base_url else 'browser.json'
-    (ROOT / 'validation' / filename).write_text(json.dumps(result, indent=2)+'\n', encoding='utf-8')
+    (ROOT / 'validation' / filename).write_text(json.dumps(result, indent=2)+'\n', encoding='utf-8', newline='\n')
     print(json.dumps(dict(status=result['status'], page_viewport_checks=len(rows), failures=failures)))
     return bool(failures)
 

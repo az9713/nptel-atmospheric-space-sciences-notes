@@ -121,7 +121,7 @@ def main():
                    total_words=sum(c['words'] for c in chapter_counts),
                    laboratories=laboratory_results,
                    review_scope='Structural and numerical checks; scientific self-review is separately documented.')
-    (ROOT / 'validation/checks.json').write_text(json.dumps(results, indent=2)+'\n', encoding='utf-8')
+    (ROOT / 'validation/checks.json').write_text(json.dumps(results, indent=2)+'\n', encoding='utf-8', newline='\n')
     print(json.dumps(dict(status=results['status'], checks=len(checks), failures=failures,
                           total_words=results['total_words'], laboratories=len(laboratory_results))))
     return bool(failures)

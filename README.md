@@ -47,4 +47,6 @@ Source acquisition is a separate optional step using `yt-dlp` and the original p
 
 [Structural and numerical checks](validation/checks.json), [browser checks](validation/browser.json), [scientific self-review](validation/editorial-review.json), [reference retrievals](validation/references.json), and [production workflow](WORKFLOW.md) document the actual checks and their limits. GitHub Actions repeats the public-source, laboratory, and desktop/mobile browser checks before publishing.
 
+[Live publication verification](validation/publication.json) records served-file hashes against the initial release commit. [Live browser checks](validation/browser-live.json) cover all 23 pages at desktop and phone widths. [Cleanup](validation/cleanup.json) records zero retained videos and verified private caption archives. To verify a later deployed commit, run `python tools/verify_live.py --commit COMMIT --output work/latest-publication.json` after its deployment succeeds.
+
 The source course belongs to its creators. This independent edition is not endorsed by IIT Roorkee or NPTEL. The bundled MathJax runtime and extension retain their [license](assets/mathjax-LICENSE).

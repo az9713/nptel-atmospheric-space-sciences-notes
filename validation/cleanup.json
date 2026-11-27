@@ -1,0 +1,11 @@
+{
+  "applied": true,
+  "videos_found": 0,
+  "videos_removed": 0,
+  "remaining_videos": 0,
+  "normalized_caption_archives": 62,
+  "verified_raw_caption_archives": 62,
+  "redundant_caption_files_removed": 185,
+  "bytes_removed": 32661361,
+  "scope": "Only this project workspace; private compact evidence retained."
+}

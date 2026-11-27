@@ -1,0 +1,723 @@
+{
+  "status": "passed",
+  "verified_commit": "d34dd84b48cada0b49619e590994c3a8073ab646",
+  "base_url": "https://az9713.github.io/nptel-atmospheric-space-sciences-notes/",
+  "checked_utc": "2026-11-27T07:35:24.867726+00:00",
+  "public_files_checked": 116,
+  "failures": [],
+  "private_path_checks": [
+    {
+      "path": "HANDOFF.md",
+      "status": 404,
+      "correctly_unpublished": true
+    },
+    {
+      "path": "README.txt",
+      "status": 404,
+      "correctly_unpublished": true
+    },
+    {
+      "path": "work/captions/02-ZKgSU0f2tmY.txt",
+      "status": 404,
+      "correctly_unpublished": true
+    }
+  ],
+  "files": [
+    {
+      "path": "EDITOR_DOMAIN.md",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "6211e39f59f3454ae2d90fcb380a6d14ebe590503ce8b44d2d3bc0722d48169a"
+    },
+    {
+      "path": "README.md",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "657e22541b74fab76c50cc0f69bbc9cc91aa1a53e89ddb9498c775924e7ac931"
+    },
+    {
+      "path": "WORKFLOW.md",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "39f72ff33b51ece012f178454c62a5403570586bfc2f548f9e17a8927b5c6d69"
+    },
+    {
+      "path": "analysis-ir.json",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "5a91125be9ef8cf078fde2c7c69150ec2e9d93c3b587a1c92c70b3ee6dbb384e"
+    },
+    {
+      "path": "artifact-manifest.json",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "bb3f53a7ef39834e28eb83696f2b7725928ee13d249ada8b2239ae4757a272bd"
+    },
+    {
+      "path": "assets/figures/chapman.png",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "60aa2b45ffccc51ea0ebfbb31b8b86cb868745d0d5c2ed409146b0776c48553e"
+    },
+    {
+      "path": "assets/figures/chapman.svg",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "20cb11ef7669ea4c64422837a907e82dd5098abd34ddcffa12d40af5d6caf012"
+    },
+    {
+      "path": "assets/figures/hydrostatic.png",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "2329be0bc4d4ce4ef5e51fa381a39d474475704f1e30f2293774c24533e5a7e3"
+    },
+    {
+      "path": "assets/figures/hydrostatic.svg",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "e07275e168fef98c40f37d05850da2f0b722a1e5534feaa97f5687398adb7230"
+    },
+    {
+      "path": "assets/figures/kohler.png",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "8df53c7c7928306dc849628743b0ca833cc00332ba804015163d6e8cd11efc24"
+    },
+    {
+      "path": "assets/figures/kohler.svg",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "7a53348155f65d16500259b57dc250073c7ed9999c337017dba5ff999354a8fd"
+    },
+    {
+      "path": "assets/figures/mirror.png",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "4c815f69236159f9064cfe5095e38a9c56775dcdc58f25aabc21b7eb8befa6e3"
+    },
+    {
+      "path": "assets/figures/mirror.svg",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "0e79315b7fdd4dd9769755a0df29e4a1a5d097d589d6b7a3089d3a04a67a08c2"
+    },
+    {
+      "path": "assets/figures/parcel.png",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "2c738f95140673227c451ae9ac86f457cbef0c9957541af7d9b5dacb35d1f3a0"
+    },
+    {
+      "path": "assets/figures/parcel.svg",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "7e5425f1457d9f71f79ad67cfdfd990d552d69861d3b171a5454b6839d955ee1"
+    },
+    {
+      "path": "assets/figures/stability.png",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "548bd89b37c357346204840feca83b57b2290acc114f9fda0de7ab65aa8e612d"
+    },
+    {
+      "path": "assets/figures/stability.svg",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "8010e4098cf051807a1a69f3928e60aa79613cf416046ed445bb57ca2fee1a5a"
+    },
+    {
+      "path": "assets/input/tex/extensions/boldsymbol.js",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "d6771fee0772db2657796c8d0e20e1878bb3237f6d3ed1e828e1834a4ff743ca"
+    },
+    {
+      "path": "assets/math-config.js",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "4307ffcec134678116aff632c6d4c074eb610bbc710fb7081acdaca939309d52"
+    },
+    {
+      "path": "assets/mathjax-LICENSE",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "assets/mathjax-tex-svg.js",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "d4295dc33744836935c1399feece5159577b34c5c8ffb9f1c6324cd82e03a882"
+    },
+    {
+      "path": "assets/reader.css",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "4caf4552f60e72deb94281f7a4813dc405d4b0de930048bff6e7c5db5c387927"
+    },
+    {
+      "path": "assets/reader.js",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "8483c1412b044e40e7835c7a784c110667fdb6bb10fe9b7321c6e30a0f1382f2"
+    },
+    {
+      "path": "book.json",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "50eb21c34f950d7860bdcd3a13c02381f6e7b1040cabdeb596e43c1307fda399"
+    },
+    {
+      "path": "ch01.html",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "abe8fb617e66d3892d8f9ab28323daed3ea6934307ef7308f3c064756f807b18"
+    },
+    {
+      "path": "ch02.html",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "dfcd7e42322ab85c8b1de124f5c0f3be265b50f7eece53b2b6fb95636f510f8d"
+    },
+    {
+      "path": "ch03.html",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "5947ea6cba5fe464ab4fde5644c5df1533091d8bd545b18679b0d1d89bd4feb2"
+    },
+    {
+      "path": "ch04.html",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "8c305dacc8cecde98eacb2b373fdb2a6e29b00c5e3ad531bc6a33c29233540db"
+    },
+    {
+      "path": "ch05.html",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "32efcc79796ba61bd7dffb4e3161f3b19a4052bfdf74b76aea30150de5830904"
+    },
+    {
+      "path": "ch06.html",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "db1c99bb0f9c691189512221a96a186cb2fe1562e303f8ec143daeee1cc6888f"
+    },
+    {
+      "path": "ch07.html",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "1c9dc7be9d654798a90b0e208d0837a4c674c5894249f8aefde5b5493ddc7148"
+    },
+    {
+      "path": "ch08.html",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "de398a78a31084921b16b4cc500fb5adc74a072acc9230177ba7886cfa4a7018"
+    },
+    {
+      "path": "ch09.html",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "4b83997c97f31c6ffb8e1edd54808bf09d0a10485e4fbd74422c17dfb5ce913f"
+    },
+    {
+      "path": "ch10.html",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "2bfbe73f2b87ccf5605c008347c13dd78a101db091e329d3d2b1e858864437d1"
+    },
+    {
+      "path": "ch11.html",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "bbe8c32b3fb3c550dba55971a419cc71a66f1797986fae49642c564a5ade809f"
+    },
+    {
+      "path": "ch12.html",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "b5613ce89d813b1a6d04866ea58d4d2f7a5cdd720e6330d2594b78c903b5ad43"
+    },
+    {
+      "path": "ch13.html",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "51aac9106a9af67cd9045326858e74aeb06582d8b471e32ee0f21e58f927d80f"
+    },
+    {
+      "path": "ch14.html",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "7867eca0c781488d6fc43234b829adde59e21aa161e7f3f5d47316437cb0e1b9"
+    },
+    {
+      "path": "ch15.html",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "2e324cea8cc70d9e61d3feb7690b145e1b5236e478d8173c1b106065e99b3008"
+    },
+    {
+      "path": "ch16.html",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "ed91dff1484c97c4224a357c95fb9e649c594f02cff676c390d5d8e93d90ddb6"
+    },
+    {
+      "path": "ch17.html",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "6299522931c78a7dff5319b8122e32bb3683d773bdcb5281f40b7216c248159f"
+    },
+    {
+      "path": "ch18.html",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "cf4ef5fbc486b9914bd813c83aebf454f335e2ec354bab83bc9a5b72f2a0e4c7"
+    },
+    {
+      "path": "chapters/ch01.md",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "c131564c7af9aa27cac55055a45b2ce4a95e55653d7e0a155ecd6e546f0fa6bd"
+    },
+    {
+      "path": "chapters/ch02.md",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "7effee3e3477b8ae038cd2d332f29b976ac1c9e627cb7bd1735a8ce84c5ff9f1"
+    },
+    {
+      "path": "chapters/ch03.md",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "e0f143e19bb847e113269f4e7d849ca9cac31125e88df0328e1bbf4665fbc1e6"
+    },
+    {
+      "path": "chapters/ch04.md",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "d3c76deea236e6441500dd83fe321f94164ea7f413cdab2194f179ec49980380"
+    },
+    {
+      "path": "chapters/ch05.md",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "a20ed20071d5e05ab8915bff32324c74dfbe20a6a70e978e6e239cf280c4cfa8"
+    },
+    {
+      "path": "chapters/ch06.md",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "33baf735458191694f3cf10dd9a51f1143bb6688a12a08f2952e94057f39c5e2"
+    },
+    {
+      "path": "chapters/ch07.md",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "b2373422a6b798719689f87837de7d6c4133b1b304a26a1680a817c0e424e1ea"
+    },
+    {
+      "path": "chapters/ch08.md",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "cdcc48f977155abf2e8e4569c6c0cc1c054a83a06d2839ba3fb6b4e54c4edb8e"
+    },
+    {
+      "path": "chapters/ch09.md",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "1256ff0ab09bc76fe53b1fb4b168c26dc1613e8953665750dede77873643a899"
+    },
+    {
+      "path": "chapters/ch10.md",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "2165418f3d23c3047ae687118ed39432280f8d8da8499cecbf94f666f2e66102"
+    },
+    {
+      "path": "chapters/ch11.md",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "40b35dd3b7e8d7fa2f46a690718437d88d0458f51eba0e976dc8a63283207cfb"
+    },
+    {
+      "path": "chapters/ch12.md",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "819c5262f15966734a662f2207af8f2f5981250ba101c0a95177e936ad98a9d1"
+    },
+    {
+      "path": "chapters/ch13.md",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "22b7966dc80317e1b16c7f782d5fc27a618b2f37fe089f600bef40e6f80504b7"
+    },
+    {
+      "path": "chapters/ch14.md",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "09f7f43115110ff3188e8153df2c27a671e3d95cd04d406b1e1bdc83a0fb881d"
+    },
+    {
+      "path": "chapters/ch15.md",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "12e9eabfc37aad14d65decd9c3f4493afefd730d5924f8096050a07339418474"
+    },
+    {
+      "path": "chapters/ch16.md",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "e22ff5ae1443bab237c7068d73e425380d2c0f3867429ce080f89b1fe1d79415"
+    },
+    {
+      "path": "chapters/ch17.md",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "a273ee34cefebb7b0eb5e3d340a625012d34f46f6b838e25edfa9ff286f06e83"
+    },
+    {
+      "path": "chapters/ch18.md",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "c390d9a0dc4c72c5e93051d06f4dc4d678da34818cb8e85aba92be81c9606fe5"
+    },
+    {
+      "path": "index.html",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "0824011d3f90fcd8d1fdac0511fba45502d51cc1c538c77a0a9e33ac69c69126"
+    },
+    {
+      "path": "laboratory.html",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "656484141aa1231a860af2fd993a6d7548775797795eac8fbfeb9f43cfdadddf"
+    },
+    {
+      "path": "laboratory.md",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "77b1939879cfd5d54416a1338bd6be9f3cd76ba0dd6591aec222032511c91bed"
+    },
+    {
+      "path": "labs/ch01.py",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "b81d95208f52dda84413f60f2110952150360ddd39edf17be573b93e96669353"
+    },
+    {
+      "path": "labs/ch02.py",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "8d3a0b06935885dde178ca8ddb62d26965a781a9bf05a41400d51cc950b4ea94"
+    },
+    {
+      "path": "labs/ch03.py",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "9632ef2d5eb640ca302fce7020abfc2f591a7426c86b34c3efe199dea3524c2a"
+    },
+    {
+      "path": "labs/ch04.py",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "a741a0a57777fc6d8e92de4d93ef7c484ab2de20b711dfd134efe6057cca6ff2"
+    },
+    {
+      "path": "labs/ch05.py",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "ffd16829d607253b4b6a7c7e07360b376714bb2c0b783c77ae8552fe54cd8878"
+    },
+    {
+      "path": "labs/ch06.py",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "e1613e863063f5fe89269861de3e449d73de7aaea3c42ed9e3b75105d438c4ed"
+    },
+    {
+      "path": "labs/ch07.py",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "4aecc300eae9ffc803e19b14a4c27a013d6f0f8432ce374d9bfbd67f0f003dae"
+    },
+    {
+      "path": "labs/ch08.py",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "608a6c80f3c70032916096621adc95da4210157f811731b69e145d92ca953822"
+    },
+    {
+      "path": "labs/ch09.py",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "2ab9fc946341acc4425e40b4ad7091f5737cfad8d11171cc241b176b5b8ce2ec"
+    },
+    {
+      "path": "labs/ch10.py",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "e9ec01a024602b636f5296bc4a0da62db228b3abe5b232de36e4bf0b49d2bfe0"
+    },
+    {
+      "path": "labs/ch11.py",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "f21017522f77fca31959dcdd9de233c847e3e98d7b6e3e99dfcf1cbc2968f7c4"
+    },
+    {
+      "path": "labs/ch12.py",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "dc472939201c1e42e9d220a26736e248b897bed82861ba5f87758195c2bfca1c"
+    },
+    {
+      "path": "labs/ch13.py",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "eeda4ecfd0d85a3c03b523439dbb9172720e806b7590d775eec0f77b4fbf593d"
+    },
+    {
+      "path": "labs/ch14.py",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "8ba64d07c0599c0cde7bf6a0fe1c7cb5794115fd3da5352e551127ed75d21457"
+    },
+    {
+      "path": "labs/ch15.py",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "a4c4fabeb0510f7513dd864be483432c705ff8d581408dff615b961433b86fda"
+    },
+    {
+      "path": "labs/ch16.py",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "f89bf1fc4ae09441b2d6b65533aedd34c656720f19e45b8a5b52076bea389135"
+    },
+    {
+      "path": "labs/ch17.py",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "b635b0b48297329851f4d56fcf675df812b0ede08d3040785adec7afa8efc7f0"
+    },
+    {
+      "path": "labs/ch18.py",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "ccecd9bf7db017c7de4f332a70f5c5bc28eeaf2aaf02bd1325d559961245f961"
+    },
+    {
+      "path": "overview.md",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "0c69ac55180c2c36e80e05171091fd0116c3288093a5eb93e5903a081edc11e5"
+    },
+    {
+      "path": "plan/notation.md",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "fc7969397aa1b751e350cdc728176ede3d14e6230de86c5eb3b164b853ebb613"
+    },
+    {
+      "path": "plan/outline.json",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "0693dc056b008e5cbd709bcb8117db31369b1ed927dc79baba8e00a12f15f635"
+    },
+    {
+      "path": "references.html",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "2c30786625958fb3b8c6d38ff161f68b6004809a2fe4d97b5bcc6a27bafc2e23"
+    },
+    {
+      "path": "references.md",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "df3e2e57493e284ecced89d43b73fb0ce805bb932c66aa553956952b8c2dc42e"
+    },
+    {
+      "path": "requirements-figures.txt",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "f9b96d63323dc426b5eba0f31fdd42d89b8637e1bbfc67398d47dad78049bbc2"
+    },
+    {
+      "path": "requirements.txt",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "62379ce976786374e18cb9662b625117be65c64293b5a0e7c88f290b5c768758"
+    },
+    {
+      "path": "source-manifest.json",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "686f6da2526d710599238f4e6d80772d1342649d39e82c46f55c9e152ae4c05a"
+    },
+    {
+      "path": "source-map.html",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "7ac5c5fa5c8c7a234ea5e27e935e4365303e86bd65f9dc9e40135a219e10181c"
+    },
+    {
+      "path": "source-map.md",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "7733d809d3329b7d0c5871fbb4a6441a7301acad8e70fa8ab6a2a6001935f145"
+    },
+    {
+      "path": "study-guide.html",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "08004d9be7fcffb3dd08aedce7067f7f8937df6f08cd40ad8f436f479be09a3a"
+    },
+    {
+      "path": "study-guide.md",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "683c10f509ffd1b9b385499539e4ccea69571c319606d11ba77171dc64b7d05f"
+    },
+    {
+      "path": "tools/acquire.py",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "2a8ee1d9ed182e971443fd37b3bbf6c85a7bcc32b149a6bcae4691e9cceca2bd"
+    },
+    {
+      "path": "tools/browser_check.py",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "7531959ec47b1769644730ddfd6857311e52320fc8eb088b8e72cf7fba0989c7"
+    },
+    {
+      "path": "tools/build.py",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "17a96d03063f3499d2fd63910f41238ee724172476cb38f9f90a96e6e655636f"
+    },
+    {
+      "path": "tools/check.py",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "a0961627164278822c834379c465bcc579e93158fd2fee6cdc86a2ee4e7abe73"
+    },
+    {
+      "path": "tools/check_math_layout.py",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "3cbf6443b62fd8543f49c52bf701315a5e0db47dcc0764eb7158d6ebd9c2472e"
+    },
+    {
+      "path": "tools/fetch_references.py",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "b1432e28e2bfa3ff8887468c6695937d93502a3db1a9ba688854c44c303863a6"
+    },
+    {
+      "path": "tools/make_figures.py",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "526093267cf969c2d44e9d84a68ed9539032f451ee7f7f87fe281d6d0252215f"
+    },
+    {
+      "path": "tools/make_ir.py",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "bc5922ffecfc76d28931b0e632388e6b837b7dcb43144001c61b71f40e428d0e"
+    },
+    {
+      "path": "tools/read_spans.py",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "0f4815f37cfa9ce2ddc0bc7d4f9e206e27a37d594a43a52b7e93f9daf2f48c7f"
+    },
+    {
+      "path": "tools/release_audit.py",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "5f6e0a9c480affb9e2d7196a48e91af96fd55f000a5717fa2c3610ee9468114c"
+    },
+    {
+      "path": "validation/browser.json",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "b5499cac2cff03dfeb85e26cbe9877974ed3f31eb89bf67da45d44091c8f17bc"
+    },
+    {
+      "path": "validation/checks.json",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "38528f208473b1bbc4e7747902ae577db1499bd262e1da3fc9ba66598f05a98f"
+    },
+    {
+      "path": "validation/editorial-review.json",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "f2986857a0ea147facfb0f21dad904112003c3c35e7ee00e8bffb6bc75546a8b"
+    },
+    {
+      "path": "validation/parity.json",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "c438ebd4043b799c59b536a2f17426ef03c269ffe548fb31049ae79679da4d6c"
+    },
+    {
+      "path": "validation/references.json",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "01cbdbf4927e85be6b0b66624313b062a5ce99a9fff217ced84dcbe27d2ae6e3"
+    },
+    {
+      "path": "validation/release-audit.json",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "646a2ca1620aa343211beea07cac07c45c71c85f7d9d5b516f4996fa4f9a2180"
+    },
+    {
+      "path": "validation/screenshots/ch04-1440.png",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "00153540bf216cd922ec3e10722ee8a9a22ff702b3eb6bcc8741e764902fda4d"
+    },
+    {
+      "path": "validation/screenshots/ch04-body-1440.png",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "43f4189ff7c4b26c706651aa6955ec100a1f8b5549c125bbb6b0beb39d0aa43b"
+    },
+    {
+      "path": "validation/screenshots/ch11-body-1440.png",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "f21d1dc879101b84478f756ba52410420065e6c8000d77a9d228b4722aa730d7"
+    },
+    {
+      "path": "validation/screenshots/ch13-1440.png",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "cf7e48fcdf00e9b15cddeb8efe7da912d851d14cc46851faff50b5ac5cfb97cf"
+    },
+    {
+      "path": "validation/screenshots/ch16-body-1440.png",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "3dfc18c968ecc42937ded086601cf76cdbe49d2a73d37d3b65762b2f8f4e847a"
+    },
+    {
+      "path": "validation/screenshots/ch17-390.png",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "417d7f38b67e7ff5b326390be399137e8818c8ce0e2ce0baca9e3b6151469cb1"
+    },
+    {
+      "path": "validation/screenshots/index-1440.png",
+      "status": 200,
+      "matches_commit": true,
+      "sha256": "b14fc2674790014ea9b3e1dafb6b8ae66e2f6ba6cfe794350ef33da5ecdfeb6b"
+    }
+  ]
+}

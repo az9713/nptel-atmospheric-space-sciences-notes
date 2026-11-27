@@ -4,10 +4,26 @@
   "verdict": "Usable as a compact, course-topic study edition under the stated source and model limits.",
   "method": "Review central derivations, units, signs, regime conditions, numerical examples against executable results, and cross-chapter notation. Mechanical validation does not certify every claim.",
   "repairs": [
-    {"chapter":"ch03","finding":"The opening pressure-gradient case implied an eastward velocity before the sign calculation.","resolution":"State the task as finding zonal velocity and derive the westward result consistently."},
-    {"chapter":"ch06","finding":"Two approximate numerical values disagreed with the executable model.","resolution":"Correct saturation pressure at 293.15 K to approximately 2365 Pa and the stated moist lapse rate to 4.71 K/km."},
-    {"chapter":"ch17","finding":"The laboratory description implied trajectory integration beyond its actual check.","resolution":"Describe sampling of energy partition up to an ideal mirror point."},
-    {"chapter":"reader","finding":"The local MathJax bundle attempted to load an absent boldsymbol extension.","resolution":"Bundle the matching MathJax 3.2.2 extension locally and rerun all page/viewport checks."}
+    {
+      "chapter": "ch03",
+      "finding": "The opening pressure-gradient case implied an eastward velocity before the sign calculation.",
+      "resolution": "State the task as finding zonal velocity and derive the westward result consistently."
+    },
+    {
+      "chapter": "ch06",
+      "finding": "Two approximate numerical values disagreed with the executable model.",
+      "resolution": "Correct saturation pressure at 293.15 K to approximately 2365 Pa and the stated moist lapse rate to 4.71 K/km."
+    },
+    {
+      "chapter": "ch17",
+      "finding": "The laboratory description implied trajectory integration beyond its actual check.",
+      "resolution": "Describe sampling of energy partition up to an ideal mirror point."
+    },
+    {
+      "chapter": "reader",
+      "finding": "The local MathJax bundle attempted to load an absent boldsymbol extension.",
+      "resolution": "Bundle the matching MathJax 3.2.2 extension locally and rerun all page/viewport checks."
+    }
   ],
   "scientific_distinctions_checked": [
     "solar opacity versus radiative diffusion",
@@ -37,5 +53,43 @@
     "The first adiabatic invariant invokes the action-invariance theorem; the full theorem is not proved.",
     "Reduced models and synthetic numerical cases do not validate operational forecasts.",
     "Chapters are shorter than several earlier textbook-style editions."
-  ]
+  ],
+  "reviewed_file_sha256": {
+    "chapters/ch01.md": "c131564c7af9aa27cac55055a45b2ce4a95e55653d7e0a155ecd6e546f0fa6bd",
+    "chapters/ch02.md": "7effee3e3477b8ae038cd2d332f29b976ac1c9e627cb7bd1735a8ce84c5ff9f1",
+    "chapters/ch03.md": "e0f143e19bb847e113269f4e7d849ca9cac31125e88df0328e1bbf4665fbc1e6",
+    "chapters/ch04.md": "d3c76deea236e6441500dd83fe321f94164ea7f413cdab2194f179ec49980380",
+    "chapters/ch05.md": "a20ed20071d5e05ab8915bff32324c74dfbe20a6a70e978e6e239cf280c4cfa8",
+    "chapters/ch06.md": "33baf735458191694f3cf10dd9a51f1143bb6688a12a08f2952e94057f39c5e2",
+    "chapters/ch07.md": "b2373422a6b798719689f87837de7d6c4133b1b304a26a1680a817c0e424e1ea",
+    "chapters/ch08.md": "cdcc48f977155abf2e8e4569c6c0cc1c054a83a06d2839ba3fb6b4e54c4edb8e",
+    "chapters/ch09.md": "1256ff0ab09bc76fe53b1fb4b168c26dc1613e8953665750dede77873643a899",
+    "chapters/ch10.md": "2165418f3d23c3047ae687118ed39432280f8d8da8499cecbf94f666f2e66102",
+    "chapters/ch11.md": "40b35dd3b7e8d7fa2f46a690718437d88d0458f51eba0e976dc8a63283207cfb",
+    "chapters/ch12.md": "819c5262f15966734a662f2207af8f2f5981250ba101c0a95177e936ad98a9d1",
+    "chapters/ch13.md": "22b7966dc80317e1b16c7f782d5fc27a618b2f37fe089f600bef40e6f80504b7",
+    "chapters/ch14.md": "09f7f43115110ff3188e8153df2c27a671e3d95cd04d406b1e1bdc83a0fb881d",
+    "chapters/ch15.md": "12e9eabfc37aad14d65decd9c3f4493afefd730d5924f8096050a07339418474",
+    "chapters/ch16.md": "e22ff5ae1443bab237c7068d73e425380d2c0f3867429ce080f89b1fe1d79415",
+    "chapters/ch17.md": "a273ee34cefebb7b0eb5e3d340a625012d34f46f6b838e25edfa9ff286f06e83",
+    "chapters/ch18.md": "c390d9a0dc4c72c5e93051d06f4dc4d678da34818cb8e85aba92be81c9606fe5",
+    "labs/ch01.py": "b81d95208f52dda84413f60f2110952150360ddd39edf17be573b93e96669353",
+    "labs/ch02.py": "8d3a0b06935885dde178ca8ddb62d26965a781a9bf05a41400d51cc950b4ea94",
+    "labs/ch03.py": "9632ef2d5eb640ca302fce7020abfc2f591a7426c86b34c3efe199dea3524c2a",
+    "labs/ch04.py": "a741a0a57777fc6d8e92de4d93ef7c484ab2de20b711dfd134efe6057cca6ff2",
+    "labs/ch05.py": "ffd16829d607253b4b6a7c7e07360b376714bb2c0b783c77ae8552fe54cd8878",
+    "labs/ch06.py": "e1613e863063f5fe89269861de3e449d73de7aaea3c42ed9e3b75105d438c4ed",
+    "labs/ch07.py": "4aecc300eae9ffc803e19b14a4c27a013d6f0f8432ce374d9bfbd67f0f003dae",
+    "labs/ch08.py": "608a6c80f3c70032916096621adc95da4210157f811731b69e145d92ca953822",
+    "labs/ch09.py": "2ab9fc946341acc4425e40b4ad7091f5737cfad8d11171cc241b176b5b8ce2ec",
+    "labs/ch10.py": "e9ec01a024602b636f5296bc4a0da62db228b3abe5b232de36e4bf0b49d2bfe0",
+    "labs/ch11.py": "f21017522f77fca31959dcdd9de233c847e3e98d7b6e3e99dfcf1cbc2968f7c4",
+    "labs/ch12.py": "dc472939201c1e42e9d220a26736e248b897bed82861ba5f87758195c2bfca1c",
+    "labs/ch13.py": "eeda4ecfd0d85a3c03b523439dbb9172720e806b7590d775eec0f77b4fbf593d",
+    "labs/ch14.py": "8ba64d07c0599c0cde7bf6a0fe1c7cb5794115fd3da5352e551127ed75d21457",
+    "labs/ch15.py": "a4c4fabeb0510f7513dd864be483432c705ff8d581408dff615b961433b86fda",
+    "labs/ch16.py": "f89bf1fc4ae09441b2d6b65533aedd34c656720f19e45b8a5b52076bea389135",
+    "labs/ch17.py": "b635b0b48297329851f4d56fcf675df812b0ede08d3040785adec7afa8efc7f0",
+    "labs/ch18.py": "ccecd9bf7db017c7de4f332a70f5c5bc28eeaf2aaf02bd1325d559961245f961"
+  }
 }
