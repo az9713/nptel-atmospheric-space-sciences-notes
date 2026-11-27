@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Independent IIT Roorkee NPTEL study notes: 60 lectures, derivations, worked exercises, and executable laboratories.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'">
+<title>Study guide and notation · Atmospheric and Space Sciences</title>
+<link rel="stylesheet" href="assets/reader.css"><script defer src="assets/math-config.js"></script>
+<script defer src="assets/mathjax-tex-svg.js"></script><script defer src="assets/reader.js"></script>
+</head><body><a class="skip" href="#main">Skip to content</a><div class="shell">
+<aside><a class="brand" href="index.html">Atmosphere <br>&amp; space</a><p>IIT Roorkee / NPTEL<br>Independent study edition</p>
+<button id="menu" aria-controls="navigation" aria-expanded="false">Contents</button>
+<nav id="navigation" aria-label="Study edition"><a href="index.html">Start and find a chapter</a><a href="source-map.html">Lecture and evidence map</a>
+<a href="study-guide.html">Study guide and notation</a><a href="laboratory.html">Interactive laboratories</a><a href="references.html">References and scope</a><a href="ch01.html" ><span>01</span> Solar energy and the making of an atmosphere</a><a href="ch02.html" ><span>02</span> Vertical structure and radiation coupling</a><a href="ch03.html" ><span>03</span> Forces in a rotating atmosphere</a><a href="ch04.html" ><span>04</span> Hydrostatic columns, thickness, and geopotential</a><a href="ch05.html" ><span>05</span> Thermodynamics of dry and moist air</a><a href="ch06.html" ><span>06</span> Humidity, saturation, and pseudoadiabatic ascent</a><a href="ch07.html" ><span>07</span> Convection, cloud formation, and lifting</a><a href="ch08.html" ><span>08</span> Cloud morphology and fog</a><a href="ch09.html" ><span>09</span> Stability, buoyancy oscillations, and convection thresholds</a><a href="ch10.html" ><span>10</span> Precipitation processes and measurement</a><a href="ch11.html" ><span>11</span> Droplet activation and diffusional growth</a><a href="ch12.html" ><span>12</span> Ionospheric layers and reaction networks</a><a href="ch13.html" ><span>13</span> Chapman production and electron-density layers</a><a href="ch14.html" ><span>14</span> Hydrogen, plasma screening, and Debye potential</a><a href="ch15.html" ><span>15</span> Single-particle motion and electric drift</a><a href="ch16.html" ><span>16</span> Magnetic gradients, curvature, and ring current</a><a href="ch17.html" ><span>17</span> Magnetic mirrors and loss cones</a><a href="ch18.html" ><span>18</span> Airglow, aurora, and optical inference</a></nav>
+</aside><main id="main"><h1>Study guide and notation</h1>
+<p>Use the course as three connected models. The neutral atmosphere is a moving, compressible, reactive gas. Clouds add phase change and particle-size distributions. The upper atmosphere adds charge, collective electric response, and particle orbits.</p>
+<h2 id="suggested-sequence">Suggested sequence</h2>
+<p>Read Chapters 1–4 for forcing, structure, momentum, and vertical support. Chapters 5–9 build parcel thermodynamics and stability. Chapters 10–11 explain why a visible cloud need not rain. Chapters 12–14 construct the ionized medium. Chapters 15–18 connect particle motion to trapping, precipitation, and light.</p>
+<p>For each chapter, derive its main equation without looking at the page, calculate the numerical example, run the laboratory, and solve the exercises before opening their solutions. A successful numerical run does not replace checking the model's assumptions.</p>
+<h2 id="shared-notation-and-constants">Shared notation and constants</h2>
+<div class="tablewrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning and units</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$T,T_v,\theta$</td>
+<td>Absolute, virtual, and potential temperature, K</td>
+</tr>
+<tr>
+<td>$p,e,e_s$</td>
+<td>Total, vapor, and saturation vapor pressure, Pa</td>
+</tr>
+<tr>
+<td>$\rho,z,Z,\Phi$</td>
+<td>Density, kg m$^{-3}$; geometric and geopotential height, m; geopotential, m$^2$ s$^{-2}$</td>
+</tr>
+<tr>
+<td>$r,q_v$</td>
+<td>Water-vapor mass per dry-air mass and per total gas mass, kg kg$^{-1}$</td>
+</tr>
+<tr>
+<td>$\Gamma=-dT/dz$</td>
+<td>Positive temperature-decrease rate, K m$^{-1}$</td>
+</tr>
+<tr>
+<td>$S,s$</td>
+<td>Saturation ratio and supersaturation $s=S-1$</td>
+</tr>
+<tr>
+<td>$a,D$</td>
+<td>Droplet radius and diameter, m unless explicitly converted</td>
+</tr>
+<tr>
+<td>$Q,m,n_e$</td>
+<td>Particle charge, C; mass, kg; electron density, m$^{-3}$</td>
+</tr>
+<tr>
+<td>$\mathbf E,\mathbf B$</td>
+<td>Electric field, V m$^{-1}$; magnetic induction, T</td>
+</tr>
+<tr>
+<td>$\omega_c,\mu$</td>
+<td>Signed gyrofrequency $QB/m$, s$^{-1}$; magnetic moment $mv_\perp^2/(2B)$, J T$^{-1}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Rounded teaching values are $R_d=287$, $R_v=461.5$, and $c_{pd}=1004$ in J kg$^{-1}$ K$^{-1}$; $g=9.81$ m s$^{-2}$. Each chapter defines its own additional constants and assumptions. Humidity $q_v$ is never particle charge $Q$.</p>
+<h2 id="connections-worth-pursuing">Connections worth pursuing</h2>
+<p>The same exponential profile appears in hydrostatic pressure and Boltzmann particle populations, but the potential and equilibrium assumptions differ. The same stability calculation appears in parcel oscillations and plasma perturbations, but the restoring forces differ. Köhler activation and magnetic loss cones both define thresholds, yet their phase-space variables and dissipation mechanisms are different.</p>
+<p>A useful solo project is to build a <strong>dimension-aware model notebook</strong> that refuses to extrapolate when its regime checks fail. Combine a sounding-derived parcel calculation with a Chapman layer and a guiding-center simulator. Report each model's residuals and ordering parameters alongside its plotted predictions. This turns the course into a study of when reduced models are trustworthy.</p><footer><p>Original study notes. Course and recordings: Prof. M. V. Sunil Krishna, IIT Roorkee / NPTEL.</p>
+<p><a href="source-map.html">Evidence and coverage</a> · <a href="https://github.com/az9713/nptel-atmospheric-space-sciences-notes">Source repository</a></p></footer></main></div></body></html>

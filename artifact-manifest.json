@@ -1,0 +1,742 @@
+{
+  "primary": "index.html",
+  "artifacts": [
+    {
+      "path": "ch01.html",
+      "purpose": "reader page",
+      "sha256": "abe8fb617e66d3892d8f9ab28323daed3ea6934307ef7308f3c064756f807b18",
+      "source_dependencies": [
+        "ch01"
+      ]
+    },
+    {
+      "path": "ch02.html",
+      "purpose": "reader page",
+      "sha256": "dfcd7e42322ab85c8b1de124f5c0f3be265b50f7eece53b2b6fb95636f510f8d",
+      "source_dependencies": [
+        "ch02"
+      ]
+    },
+    {
+      "path": "ch03.html",
+      "purpose": "reader page",
+      "sha256": "5947ea6cba5fe464ab4fde5644c5df1533091d8bd545b18679b0d1d89bd4feb2",
+      "source_dependencies": [
+        "ch03"
+      ]
+    },
+    {
+      "path": "ch04.html",
+      "purpose": "reader page",
+      "sha256": "8c305dacc8cecde98eacb2b373fdb2a6e29b00c5e3ad531bc6a33c29233540db",
+      "source_dependencies": [
+        "ch04"
+      ]
+    },
+    {
+      "path": "ch05.html",
+      "purpose": "reader page",
+      "sha256": "32efcc79796ba61bd7dffb4e3161f3b19a4052bfdf74b76aea30150de5830904",
+      "source_dependencies": [
+        "ch05"
+      ]
+    },
+    {
+      "path": "ch06.html",
+      "purpose": "reader page",
+      "sha256": "db1c99bb0f9c691189512221a96a186cb2fe1562e303f8ec143daeee1cc6888f",
+      "source_dependencies": [
+        "ch06"
+      ]
+    },
+    {
+      "path": "ch07.html",
+      "purpose": "reader page",
+      "sha256": "1c9dc7be9d654798a90b0e208d0837a4c674c5894249f8aefde5b5493ddc7148",
+      "source_dependencies": [
+        "ch07"
+      ]
+    },
+    {
+      "path": "ch08.html",
+      "purpose": "reader page",
+      "sha256": "de398a78a31084921b16b4cc500fb5adc74a072acc9230177ba7886cfa4a7018",
+      "source_dependencies": [
+        "ch08"
+      ]
+    },
+    {
+      "path": "ch09.html",
+      "purpose": "reader page",
+      "sha256": "4b83997c97f31c6ffb8e1edd54808bf09d0a10485e4fbd74422c17dfb5ce913f",
+      "source_dependencies": [
+        "ch09"
+      ]
+    },
+    {
+      "path": "ch10.html",
+      "purpose": "reader page",
+      "sha256": "2bfbe73f2b87ccf5605c008347c13dd78a101db091e329d3d2b1e858864437d1",
+      "source_dependencies": [
+        "ch10"
+      ]
+    },
+    {
+      "path": "ch11.html",
+      "purpose": "reader page",
+      "sha256": "bbe8c32b3fb3c550dba55971a419cc71a66f1797986fae49642c564a5ade809f",
+      "source_dependencies": [
+        "ch11"
+      ]
+    },
+    {
+      "path": "ch12.html",
+      "purpose": "reader page",
+      "sha256": "b5613ce89d813b1a6d04866ea58d4d2f7a5cdd720e6330d2594b78c903b5ad43",
+      "source_dependencies": [
+        "ch12"
+      ]
+    },
+    {
+      "path": "ch13.html",
+      "purpose": "reader page",
+      "sha256": "51aac9106a9af67cd9045326858e74aeb06582d8b471e32ee0f21e58f927d80f",
+      "source_dependencies": [
+        "ch13"
+      ]
+    },
+    {
+      "path": "ch14.html",
+      "purpose": "reader page",
+      "sha256": "7867eca0c781488d6fc43234b829adde59e21aa161e7f3f5d47316437cb0e1b9",
+      "source_dependencies": [
+        "ch14"
+      ]
+    },
+    {
+      "path": "ch15.html",
+      "purpose": "reader page",
+      "sha256": "2e324cea8cc70d9e61d3feb7690b145e1b5236e478d8173c1b106065e99b3008",
+      "source_dependencies": [
+        "ch15"
+      ]
+    },
+    {
+      "path": "ch16.html",
+      "purpose": "reader page",
+      "sha256": "ed91dff1484c97c4224a357c95fb9e649c594f02cff676c390d5d8e93d90ddb6",
+      "source_dependencies": [
+        "ch16"
+      ]
+    },
+    {
+      "path": "ch17.html",
+      "purpose": "reader page",
+      "sha256": "6299522931c78a7dff5319b8122e32bb3683d773bdcb5281f40b7216c248159f",
+      "source_dependencies": [
+        "ch17"
+      ]
+    },
+    {
+      "path": "ch18.html",
+      "purpose": "reader page",
+      "sha256": "cf4ef5fbc486b9914bd813c83aebf454f335e2ec354bab83bc9a5b72f2a0e4c7",
+      "source_dependencies": [
+        "ch18"
+      ]
+    },
+    {
+      "path": "index.html",
+      "purpose": "reader page",
+      "sha256": "0824011d3f90fcd8d1fdac0511fba45502d51cc1c538c77a0a9e33ac69c69126",
+      "source_dependencies": [
+        "ch01",
+        "ch02",
+        "ch03",
+        "ch04",
+        "ch05",
+        "ch06",
+        "ch07",
+        "ch08",
+        "ch09",
+        "ch10",
+        "ch11",
+        "ch12",
+        "ch13",
+        "ch14",
+        "ch15",
+        "ch16",
+        "ch17",
+        "ch18"
+      ]
+    },
+    {
+      "path": "source-map.html",
+      "purpose": "reader page",
+      "sha256": "7ac5c5fa5c8c7a234ea5e27e935e4365303e86bd65f9dc9e40135a219e10181c",
+      "source_dependencies": [
+        "ch01",
+        "ch02",
+        "ch03",
+        "ch04",
+        "ch05",
+        "ch06",
+        "ch07",
+        "ch08",
+        "ch09",
+        "ch10",
+        "ch11",
+        "ch12",
+        "ch13",
+        "ch14",
+        "ch15",
+        "ch16",
+        "ch17",
+        "ch18"
+      ]
+    },
+    {
+      "path": "study-guide.html",
+      "purpose": "reader page",
+      "sha256": "08004d9be7fcffb3dd08aedce7067f7f8937df6f08cd40ad8f436f479be09a3a",
+      "source_dependencies": [
+        "ch01",
+        "ch02",
+        "ch03",
+        "ch04",
+        "ch05",
+        "ch06",
+        "ch07",
+        "ch08",
+        "ch09",
+        "ch10",
+        "ch11",
+        "ch12",
+        "ch13",
+        "ch14",
+        "ch15",
+        "ch16",
+        "ch17",
+        "ch18"
+      ]
+    },
+    {
+      "path": "references.html",
+      "purpose": "reader page",
+      "sha256": "2c30786625958fb3b8c6d38ff161f68b6004809a2fe4d97b5bcc6a27bafc2e23",
+      "source_dependencies": [
+        "ch01",
+        "ch02",
+        "ch03",
+        "ch04",
+        "ch05",
+        "ch06",
+        "ch07",
+        "ch08",
+        "ch09",
+        "ch10",
+        "ch11",
+        "ch12",
+        "ch13",
+        "ch14",
+        "ch15",
+        "ch16",
+        "ch17",
+        "ch18"
+      ]
+    },
+    {
+      "path": "laboratory.html",
+      "purpose": "reader page",
+      "sha256": "656484141aa1231a860af2fd993a6d7548775797795eac8fbfeb9f43cfdadddf",
+      "source_dependencies": [
+        "ch01",
+        "ch02",
+        "ch03",
+        "ch04",
+        "ch05",
+        "ch06",
+        "ch07",
+        "ch08",
+        "ch09",
+        "ch10",
+        "ch11",
+        "ch12",
+        "ch13",
+        "ch14",
+        "ch15",
+        "ch16",
+        "ch17",
+        "ch18"
+      ]
+    },
+    {
+      "path": "chapters/ch01.md",
+      "purpose": "editable explanatory source",
+      "sha256": "c131564c7af9aa27cac55055a45b2ce4a95e55653d7e0a155ecd6e546f0fa6bd",
+      "source_dependencies": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "path": "labs/ch01.py",
+      "purpose": "executable finite model checks",
+      "sha256": "b81d95208f52dda84413f60f2110952150360ddd39edf17be573b93e96669353",
+      "source_dependencies": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "path": "chapters/ch02.md",
+      "purpose": "editable explanatory source",
+      "sha256": "7effee3e3477b8ae038cd2d332f29b976ac1c9e627cb7bd1735a8ce84c5ff9f1",
+      "source_dependencies": [
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "path": "labs/ch02.py",
+      "purpose": "executable finite model checks",
+      "sha256": "8d3a0b06935885dde178ca8ddb62d26965a781a9bf05a41400d51cc950b4ea94",
+      "source_dependencies": [
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "path": "chapters/ch03.md",
+      "purpose": "editable explanatory source",
+      "sha256": "e0f143e19bb847e113269f4e7d849ca9cac31125e88df0328e1bbf4665fbc1e6",
+      "source_dependencies": [
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "path": "labs/ch03.py",
+      "purpose": "executable finite model checks",
+      "sha256": "9632ef2d5eb640ca302fce7020abfc2f591a7426c86b34c3efe199dea3524c2a",
+      "source_dependencies": [
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "path": "chapters/ch04.md",
+      "purpose": "editable explanatory source",
+      "sha256": "d3c76deea236e6441500dd83fe321f94164ea7f413cdab2194f179ec49980380",
+      "source_dependencies": [
+        15,
+        16,
+        20
+      ]
+    },
+    {
+      "path": "labs/ch04.py",
+      "purpose": "executable finite model checks",
+      "sha256": "a741a0a57777fc6d8e92de4d93ef7c484ab2de20b711dfd134efe6057cca6ff2",
+      "source_dependencies": [
+        15,
+        16,
+        20
+      ]
+    },
+    {
+      "path": "chapters/ch05.md",
+      "purpose": "editable explanatory source",
+      "sha256": "a20ed20071d5e05ab8915bff32324c74dfbe20a6a70e978e6e239cf280c4cfa8",
+      "source_dependencies": [
+        17,
+        18,
+        19,
+        21,
+        22
+      ]
+    },
+    {
+      "path": "labs/ch05.py",
+      "purpose": "executable finite model checks",
+      "sha256": "ffd16829d607253b4b6a7c7e07360b376714bb2c0b783c77ae8552fe54cd8878",
+      "source_dependencies": [
+        17,
+        18,
+        19,
+        21,
+        22
+      ]
+    },
+    {
+      "path": "chapters/ch06.md",
+      "purpose": "editable explanatory source",
+      "sha256": "33baf735458191694f3cf10dd9a51f1143bb6688a12a08f2952e94057f39c5e2",
+      "source_dependencies": [
+        23,
+        24,
+        25
+      ]
+    },
+    {
+      "path": "labs/ch06.py",
+      "purpose": "executable finite model checks",
+      "sha256": "e1613e863063f5fe89269861de3e449d73de7aaea3c42ed9e3b75105d438c4ed",
+      "source_dependencies": [
+        23,
+        24,
+        25
+      ]
+    },
+    {
+      "path": "chapters/ch07.md",
+      "purpose": "editable explanatory source",
+      "sha256": "b2373422a6b798719689f87837de7d6c4133b1b304a26a1680a817c0e424e1ea",
+      "source_dependencies": [
+        26,
+        27,
+        28,
+        29
+      ]
+    },
+    {
+      "path": "labs/ch07.py",
+      "purpose": "executable finite model checks",
+      "sha256": "4aecc300eae9ffc803e19b14a4c27a013d6f0f8432ce374d9bfbd67f0f003dae",
+      "source_dependencies": [
+        26,
+        27,
+        28,
+        29
+      ]
+    },
+    {
+      "path": "chapters/ch08.md",
+      "purpose": "editable explanatory source",
+      "sha256": "cdcc48f977155abf2e8e4569c6c0cc1c054a83a06d2839ba3fb6b4e54c4edb8e",
+      "source_dependencies": [
+        30,
+        31
+      ]
+    },
+    {
+      "path": "labs/ch08.py",
+      "purpose": "executable finite model checks",
+      "sha256": "608a6c80f3c70032916096621adc95da4210157f811731b69e145d92ca953822",
+      "source_dependencies": [
+        30,
+        31
+      ]
+    },
+    {
+      "path": "chapters/ch09.md",
+      "purpose": "editable explanatory source",
+      "sha256": "1256ff0ab09bc76fe53b1fb4b168c26dc1613e8953665750dede77873643a899",
+      "source_dependencies": [
+        32,
+        33,
+        34
+      ]
+    },
+    {
+      "path": "labs/ch09.py",
+      "purpose": "executable finite model checks",
+      "sha256": "2ab9fc946341acc4425e40b4ad7091f5737cfad8d11171cc241b176b5b8ce2ec",
+      "source_dependencies": [
+        32,
+        33,
+        34
+      ]
+    },
+    {
+      "path": "chapters/ch10.md",
+      "purpose": "editable explanatory source",
+      "sha256": "2165418f3d23c3047ae687118ed39432280f8d8da8499cecbf94f666f2e66102",
+      "source_dependencies": [
+        35,
+        36
+      ]
+    },
+    {
+      "path": "labs/ch10.py",
+      "purpose": "executable finite model checks",
+      "sha256": "e9ec01a024602b636f5296bc4a0da62db228b3abe5b232de36e4bf0b49d2bfe0",
+      "source_dependencies": [
+        35,
+        36
+      ]
+    },
+    {
+      "path": "chapters/ch11.md",
+      "purpose": "editable explanatory source",
+      "sha256": "40b35dd3b7e8d7fa2f46a690718437d88d0458f51eba0e976dc8a63283207cfb",
+      "source_dependencies": [
+        37,
+        38,
+        39,
+        40
+      ]
+    },
+    {
+      "path": "labs/ch11.py",
+      "purpose": "executable finite model checks",
+      "sha256": "f21017522f77fca31959dcdd9de233c847e3e98d7b6e3e99dfcf1cbc2968f7c4",
+      "source_dependencies": [
+        37,
+        38,
+        39,
+        40
+      ]
+    },
+    {
+      "path": "chapters/ch12.md",
+      "purpose": "editable explanatory source",
+      "sha256": "819c5262f15966734a662f2207af8f2f5981250ba101c0a95177e936ad98a9d1",
+      "source_dependencies": [
+        41,
+        42,
+        43
+      ]
+    },
+    {
+      "path": "labs/ch12.py",
+      "purpose": "executable finite model checks",
+      "sha256": "dc472939201c1e42e9d220a26736e248b897bed82861ba5f87758195c2bfca1c",
+      "source_dependencies": [
+        41,
+        42,
+        43
+      ]
+    },
+    {
+      "path": "chapters/ch13.md",
+      "purpose": "editable explanatory source",
+      "sha256": "22b7966dc80317e1b16c7f782d5fc27a618b2f37fe089f600bef40e6f80504b7",
+      "source_dependencies": [
+        44,
+        45,
+        46
+      ]
+    },
+    {
+      "path": "labs/ch13.py",
+      "purpose": "executable finite model checks",
+      "sha256": "eeda4ecfd0d85a3c03b523439dbb9172720e806b7590d775eec0f77b4fbf593d",
+      "source_dependencies": [
+        44,
+        45,
+        46
+      ]
+    },
+    {
+      "path": "chapters/ch14.md",
+      "purpose": "editable explanatory source",
+      "sha256": "09f7f43115110ff3188e8153df2c27a671e3d95cd04d406b1e1bdc83a0fb881d",
+      "source_dependencies": [
+        47,
+        48,
+        49,
+        50
+      ]
+    },
+    {
+      "path": "labs/ch14.py",
+      "purpose": "executable finite model checks",
+      "sha256": "8ba64d07c0599c0cde7bf6a0fe1c7cb5794115fd3da5352e551127ed75d21457",
+      "source_dependencies": [
+        47,
+        48,
+        49,
+        50
+      ]
+    },
+    {
+      "path": "chapters/ch15.md",
+      "purpose": "editable explanatory source",
+      "sha256": "12e9eabfc37aad14d65decd9c3f4493afefd730d5924f8096050a07339418474",
+      "source_dependencies": [
+        51,
+        52,
+        53,
+        54
+      ]
+    },
+    {
+      "path": "labs/ch15.py",
+      "purpose": "executable finite model checks",
+      "sha256": "a4c4fabeb0510f7513dd864be483432c705ff8d581408dff615b961433b86fda",
+      "source_dependencies": [
+        51,
+        52,
+        53,
+        54
+      ]
+    },
+    {
+      "path": "chapters/ch16.md",
+      "purpose": "editable explanatory source",
+      "sha256": "e22ff5ae1443bab237c7068d73e425380d2c0f3867429ce080f89b1fe1d79415",
+      "source_dependencies": [
+        55,
+        56,
+        57
+      ]
+    },
+    {
+      "path": "labs/ch16.py",
+      "purpose": "executable finite model checks",
+      "sha256": "f89bf1fc4ae09441b2d6b65533aedd34c656720f19e45b8a5b52076bea389135",
+      "source_dependencies": [
+        55,
+        56,
+        57
+      ]
+    },
+    {
+      "path": "chapters/ch17.md",
+      "purpose": "editable explanatory source",
+      "sha256": "a273ee34cefebb7b0eb5e3d340a625012d34f46f6b838e25edfa9ff286f06e83",
+      "source_dependencies": [
+        58,
+        59
+      ]
+    },
+    {
+      "path": "labs/ch17.py",
+      "purpose": "executable finite model checks",
+      "sha256": "b635b0b48297329851f4d56fcf675df812b0ede08d3040785adec7afa8efc7f0",
+      "source_dependencies": [
+        58,
+        59
+      ]
+    },
+    {
+      "path": "chapters/ch18.md",
+      "purpose": "editable explanatory source",
+      "sha256": "c390d9a0dc4c72c5e93051d06f4dc4d678da34818cb8e85aba92be81c9606fe5",
+      "source_dependencies": [
+        60
+      ]
+    },
+    {
+      "path": "labs/ch18.py",
+      "purpose": "executable finite model checks",
+      "sha256": "ccecd9bf7db017c7de4f332a70f5c5bc28eeaf2aaf02bd1325d559961245f961",
+      "source_dependencies": [
+        60
+      ]
+    },
+    {
+      "path": "assets/figures/chapman.png",
+      "purpose": "original model figure; SVG and PNG are alternative representations",
+      "sha256": "60aa2b45ffccc51ea0ebfbb31b8b86cb868745d0d5c2ed409146b0776c48553e",
+      "source_dependencies": [
+        "tools/make_figures.py"
+      ]
+    },
+    {
+      "path": "assets/figures/chapman.svg",
+      "purpose": "original model figure; SVG and PNG are alternative representations",
+      "sha256": "20cb11ef7669ea4c64422837a907e82dd5098abd34ddcffa12d40af5d6caf012",
+      "source_dependencies": [
+        "tools/make_figures.py"
+      ]
+    },
+    {
+      "path": "assets/figures/hydrostatic.png",
+      "purpose": "original model figure; SVG and PNG are alternative representations",
+      "sha256": "2329be0bc4d4ce4ef5e51fa381a39d474475704f1e30f2293774c24533e5a7e3",
+      "source_dependencies": [
+        "tools/make_figures.py"
+      ]
+    },
+    {
+      "path": "assets/figures/hydrostatic.svg",
+      "purpose": "original model figure; SVG and PNG are alternative representations",
+      "sha256": "e07275e168fef98c40f37d05850da2f0b722a1e5534feaa97f5687398adb7230",
+      "source_dependencies": [
+        "tools/make_figures.py"
+      ]
+    },
+    {
+      "path": "assets/figures/kohler.png",
+      "purpose": "original model figure; SVG and PNG are alternative representations",
+      "sha256": "8df53c7c7928306dc849628743b0ca833cc00332ba804015163d6e8cd11efc24",
+      "source_dependencies": [
+        "tools/make_figures.py"
+      ]
+    },
+    {
+      "path": "assets/figures/kohler.svg",
+      "purpose": "original model figure; SVG and PNG are alternative representations",
+      "sha256": "7a53348155f65d16500259b57dc250073c7ed9999c337017dba5ff999354a8fd",
+      "source_dependencies": [
+        "tools/make_figures.py"
+      ]
+    },
+    {
+      "path": "assets/figures/mirror.png",
+      "purpose": "original model figure; SVG and PNG are alternative representations",
+      "sha256": "4c815f69236159f9064cfe5095e38a9c56775dcdc58f25aabc21b7eb8befa6e3",
+      "source_dependencies": [
+        "tools/make_figures.py"
+      ]
+    },
+    {
+      "path": "assets/figures/mirror.svg",
+      "purpose": "original model figure; SVG and PNG are alternative representations",
+      "sha256": "0e79315b7fdd4dd9769755a0df29e4a1a5d097d589d6b7a3089d3a04a67a08c2",
+      "source_dependencies": [
+        "tools/make_figures.py"
+      ]
+    },
+    {
+      "path": "assets/figures/parcel.png",
+      "purpose": "original model figure; SVG and PNG are alternative representations",
+      "sha256": "2c738f95140673227c451ae9ac86f457cbef0c9957541af7d9b5dacb35d1f3a0",
+      "source_dependencies": [
+        "tools/make_figures.py"
+      ]
+    },
+    {
+      "path": "assets/figures/parcel.svg",
+      "purpose": "original model figure; SVG and PNG are alternative representations",
+      "sha256": "7e5425f1457d9f71f79ad67cfdfd990d552d69861d3b171a5454b6839d955ee1",
+      "source_dependencies": [
+        "tools/make_figures.py"
+      ]
+    },
+    {
+      "path": "assets/figures/stability.png",
+      "purpose": "original model figure; SVG and PNG are alternative representations",
+      "sha256": "548bd89b37c357346204840feca83b57b2290acc114f9fda0de7ab65aa8e612d",
+      "source_dependencies": [
+        "tools/make_figures.py"
+      ]
+    },
+    {
+      "path": "assets/figures/stability.svg",
+      "purpose": "original model figure; SVG and PNG are alternative representations",
+      "sha256": "8010e4098cf051807a1a69f3928e60aa79613cf416046ed445bb57ca2fee1a5a",
+      "source_dependencies": [
+        "tools/make_figures.py"
+      ]
+    }
+  ]
+}

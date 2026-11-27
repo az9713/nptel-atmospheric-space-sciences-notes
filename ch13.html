@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Independent IIT Roorkee NPTEL study notes: 60 lectures, derivations, worked exercises, and executable laboratories.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'">
+<title>Chapman production and electron-density layers · Atmospheric and Space Sciences</title>
+<link rel="stylesheet" href="assets/reader.css"><script defer src="assets/math-config.js"></script>
+<script defer src="assets/mathjax-tex-svg.js"></script><script defer src="assets/reader.js"></script>
+</head><body><a class="skip" href="#main">Skip to content</a><div class="shell">
+<aside><a class="brand" href="index.html">Atmosphere <br>&amp; space</a><p>IIT Roorkee / NPTEL<br>Independent study edition</p>
+<button id="menu" aria-controls="navigation" aria-expanded="false">Contents</button>
+<nav id="navigation" aria-label="Study edition"><a href="index.html">Start and find a chapter</a><a href="source-map.html">Lecture and evidence map</a>
+<a href="study-guide.html">Study guide and notation</a><a href="laboratory.html">Interactive laboratories</a><a href="references.html">References and scope</a><a href="ch01.html" ><span>01</span> Solar energy and the making of an atmosphere</a><a href="ch02.html" ><span>02</span> Vertical structure and radiation coupling</a><a href="ch03.html" ><span>03</span> Forces in a rotating atmosphere</a><a href="ch04.html" ><span>04</span> Hydrostatic columns, thickness, and geopotential</a><a href="ch05.html" ><span>05</span> Thermodynamics of dry and moist air</a><a href="ch06.html" ><span>06</span> Humidity, saturation, and pseudoadiabatic ascent</a><a href="ch07.html" ><span>07</span> Convection, cloud formation, and lifting</a><a href="ch08.html" ><span>08</span> Cloud morphology and fog</a><a href="ch09.html" ><span>09</span> Stability, buoyancy oscillations, and convection thresholds</a><a href="ch10.html" ><span>10</span> Precipitation processes and measurement</a><a href="ch11.html" ><span>11</span> Droplet activation and diffusional growth</a><a href="ch12.html" ><span>12</span> Ionospheric layers and reaction networks</a><a href="ch13.html" aria-current=page><span>13</span> Chapman production and electron-density layers</a><a href="ch14.html" ><span>14</span> Hydrogen, plasma screening, and Debye potential</a><a href="ch15.html" ><span>15</span> Single-particle motion and electric drift</a><a href="ch16.html" ><span>16</span> Magnetic gradients, curvature, and ring current</a><a href="ch17.html" ><span>17</span> Magnetic mirrors and loss cones</a><a href="ch18.html" ><span>18</span> Airglow, aurora, and optical inference</a></nav>
+</aside><main id="main"><p class="meta">Chapter 13 / Lectures <a href="https://www.youtube.com/watch?v=js-C8xeDvtw">44</a>, <a href="https://www.youtube.com/watch?v=pXmuXvCjz-k">45</a>, <a href="https://www.youtube.com/watch?v=0R4l96VzOpQ">46</a></p><h1>Chapman production and electron-density layers</h1><div class="objectives"><strong>What you will learn</strong><ul><li>Derive the Chapman production profile</li><li>Calculate solar-zenith peak shifts</li><li>Distinguish a production maximum from an alpha-layer electron maximum</li></ul><p><strong>Prerequisites:</strong> Chapters 4 and 12.</p></div><div class="toolbar"><button id="solutions">Open solutions and code</button><button id="print">Print / save PDF</button><a href="chapters/ch13.md">Editable notes</a></div><details class="toc"><summary>In this chapter</summary><ul><li><a href="#optical-depth-combines-geometry-and-absorber-density-lecture-44-0737">Optical depth combines geometry and absorber density Lecture 44, 07:37</a></li><li><a href="#the-production-maximum-occurs-at-unit-slant-optical-depth-lecture-45-1459">The production maximum occurs at unit slant optical depth Lecture 45, 14:59</a></li><li><a href="#a-normalized-height-reveals-the-layer-shape-lecture-45-2823">A normalized height reveals the layer shape Lecture 45, 28:23</a></li><li><a href="#the-alpha-layer-uses-a-specific-chemical-equilibrium-lecture-46-0632">The alpha layer uses a specific chemical equilibrium Lecture 46, 06:32</a></li><li><a href="#near-the-horizon-the-geometry-breaks-before-the-atmosphere-disappears">Near the horizon, the geometry breaks before the atmosphere disappears</a></li><li><a href="#a-conservation-check-constrains-the-whole-profile">A conservation check constrains the whole profile</a></li><li><a href="#six-worked-problems">Six worked problems</a></li><li><a href="#source-and-model-boundaries">Source and model boundaries</a></li></ul></details><article>
+<p>An ionizing beam is strongest at the top of an atmosphere, where few neutral particles are available. Deep below, neutral density is high but the beam has been depleted. Their product can peak between the two extremes. A Chapman layer is an exactly tractable version of that competition, with assumptions strict enough to expose what its peak really means.</p>
+<p>Take an isothermal neutral gas with constant scale height $H$ and number density $n(z)=n_0e^{-(z-z_0)/H}$. Illuminate it with a parallel monochromatic photon beam at solar zenith angle $\chi$, the angle from local upward vertical toward the Sun. We will derive the production profile and then add a chemical loss law to obtain an electron-density profile.</p>
+<h2 id="optical-depth-combines-geometry-and-absorber-density-lecture-44-0737">Optical depth combines geometry and absorber density <a href="https://www.youtube.com/watch?v=js-C8xeDvtw&amp;t=457s">Lecture 44, 07:37</a></h2>
+<p>Let $F_\infty$ be incident photon flux per area perpendicular to the beam, in photons m$^{-2}$ s$^{-1}$, and let $\sigma$ be a constant absorption cross section. In a plane-parallel atmosphere with $0\le\chi&lt;\pi/2$, a vertical interval corresponds to path length larger by $\sec\chi$. The optical depth above height $z$ is</p>
+<p>$$\tau(z,\chi)=\sigma\sec\chi\int_z^\infty n(z')\,dz'
+=\sigma Hn(z)\sec\chi.$$</p>
+<p>Photon flux is $F=F_\infty e^{-\tau}$. The local number of absorptions per volume per time is $\sigma nF$. If an effective yield $\eta$ ion pairs are produced per absorbed photon, production is</p>
+<p>$$P(z,\chi)=\eta\sigma n(z)F_\infty\exp[-\sigma Hn(z)\sec\chi].$$</p>
+<p>No extra cosine belongs in this local absorption formula when $F_\infty$ is defined per beam-normal area. A cosine appears when integrating power or particles per horizontal area. Mixing those two flux conventions can insert or remove a cosine incorrectly.</p>
+<p>The <a href="https://heliophysics.ucar.edu/sites/default/files/heliophysics/resources/presentations/2014_Lab_4.pdf">UCAR Chapman-layer laboratory</a> uses this model family to explore peak altitude, density, and solar geometry. The derivation here makes the distinction between production and density explicit.</p>
+<h2 id="the-production-maximum-occurs-at-unit-slant-optical-depth-lecture-45-1459">The production maximum occurs at unit slant optical depth <a href="https://www.youtube.com/watch?v=pXmuXvCjz-k&amp;t=899s">Lecture 45, 14:59</a></h2>
+<p>Since $dn/dz=-n/H$, logarithmic differentiation gives</p>
+<p>$$\frac{d\ln P}{dz}=-\frac1H+\sigma n\sec\chi.$$</p>
+<p>At the maximum, $\sigma Hn_m\sec\chi=1$, so</p>
+<p>$$n_m=\frac{\cos\chi}{\sigma H}.$$</p>
+<p>As sunlight becomes more oblique, the required neutral density is smaller and occurs at higher altitude. If $z_{m0}$ is the overhead-Sun maximum, then</p>
+<p>$$z_m(\chi)-z_{m0}=H\ln\sec\chi.$$</p>
+<p>The peak production is</p>
+<p>$$P_m(\chi)=\frac{\eta F_\infty}{eH}\cos\chi.$$</p>
+<p>Increasing incident photon flux scales production but does not move its peak in this fixed neutral-atmosphere model. Changing neutral temperature, composition, cross section, or scale height can move it. An observed altitude change accompanying increased solar activity is therefore not contradicted by the model; it can reveal variables that the fixed-background calculation held constant.</p>
+<p>The unit-optical-depth statement follows from the exponential density law. For a general profile, write $d\ln P/dz=d\ln n/dz+\sigma n\sec\chi$. The maximum requires $-d\ln n/dz=\sigma n\sec\chi$, which does not imply the integrated overhead optical depth equals one unless the appropriate density–column relation holds. An arbitrary density distribution cannot inherit the exponential-profile theorem without proof.</p>
+<h2 id="a-normalized-height-reveals-the-layer-shape-lecture-45-2823">A normalized height reveals the layer shape <a href="https://www.youtube.com/watch?v=pXmuXvCjz-k&amp;t=1703s">Lecture 45, 28:23</a></h2>
+<p>Define $x=(z-z_{m0})/H$, dimensionless height relative to the overhead-Sun peak. At that reference peak, $\sigma Hn(z_{m0})=1$, so $\sigma Hn(z)=e^{-x}$. Divide production by overhead-Sun peak $P_{m0}=\eta F_\infty/(eH)$:</p>
+<p>$$\frac{P(x,\chi)}{P_{m0}}=
+\exp\left[1-x-\sec\chi\,e^{-x}\right].$$</p>
+<p>If instead height is referenced to the peak at the same zenith angle, $y=(z-z_m(\chi))/H$, then</p>
+<p>$$\frac{P(y,\chi)}{P_m(\chi)}=\exp[1-y-e^{-y}].$$</p>
+<p>These are the same profile with different normalizations. Confusing their reference heights can make a correct expression appear to disagree with another correct expression. State both the height origin and amplitude reference before comparing equations or plots.</p>
+<p>At $\chi=60^\circ$, the maximum moves upward by $H\ln2\approx0.693H$ and its production falls to one half. For $H=40$ km, that is about 27.7 km. The interactive laboratory plots the first normalization, making the height shift and peak reduction visible together.</p>
+<p><img alt="Chapman production profiles shift upward and decrease in amplitude at solar zenith angles of zero, 45, 60, and 80 degrees." src="assets/figures/chapman.svg"/></p>
+<p><em>Original plane-parallel model. All curves use the same overhead-Sun peak and altitude origin; they show ion-pair production, not electron density. The horizon limit is excluded. <a href="assets/figures/chapman.png">PNG</a>.</em></p>
+<h2 id="the-alpha-layer-uses-a-specific-chemical-equilibrium-lecture-46-0632">The alpha layer uses a specific chemical equilibrium <a href="https://www.youtube.com/watch?v=0R4l96VzOpQ&amp;t=392s">Lecture 46, 06:32</a></h2>
+<p>Assume singly charged positive ions, quasineutrality, negligible transport, time-independent local balance, and constant quadratic recombination coefficient $\alpha$. From $P=\alpha n_e^2$,</p>
+<p>$$n_e=\sqrt{P/\alpha}.$$</p>
+<p>The <strong>Chapman alpha-layer</strong> density profile is therefore</p>
+<p>$$\frac{n_e(x,\chi)}{n_{em0}}=
+\exp\left[\frac12\left(1-x-\sec\chi\,e^{-x}\right)\right],\qquad
+n_{em0}=\sqrt{P_{m0}/\alpha}.$$</p>
+<p>The factor one half belongs in the density exponent because density is a square root of production. At fixed $\alpha$, peak density varies as $\sqrt{\cos\chi}$, while peak production varies as $\cos\chi$. At $60^\circ$, these are 0.707 and 0.5, respectively. Calling both quantities “ionization” without units hides the distinction.</p>
+<p>If $\alpha$ varies with height, maximize $\ln n_e=\tfrac12(\ln P-\ln\alpha)$. The electron-density maximum satisfies $d\ln P/dz=d\ln\alpha/dz$, so it need not coincide with the production maximum. A first-order loss law or significant transport changes the density relation again.</p>
+<p>For $P_{m0}=10^{10}$ m$^{-3}$ s$^{-1}$ and $\alpha=10^{-12}$ m$^3$ s$^{-1}$, the reference electron peak is $10^{11}$ m$^{-3}$. These synthetic values illustrate the units and square root; they do not assert a measured peak for the course date.</p>
+<h2 id="near-the-horizon-the-geometry-breaks-before-the-atmosphere-disappears">Near the horizon, the geometry breaks before the atmosphere disappears</h2>
+<p>As $\chi\to90^\circ$, the plane-parallel factor $\sec\chi$ diverges. The model then predicts an increasingly high maximum and vanishing peak production for fixed background parameters. A spherical atmosphere has finite curved path geometry, and a near-horizon ray cannot be represented by a constant slant factor through all heights.</p>
+<p>Nighttime ionization can also persist through slow loss, transport, particle precipitation, and other sources. The daylight monochromatic Chapman formula does not decide those processes. Its value is a controlled analytic baseline against which missing physics can be recognized.</p>
+<p>Actual solar spectra contain many wavelengths with different absorption thresholds and cross sections. Multiple neutral species have different profiles. Their summed production can form multiple features rather than one ideal layer. Chemistry and transport can then displace, merge, or broaden electron-density peaks. The named D, E, and F regions therefore cannot be generated by repeating one fixed-density curve without specifying these additional ingredients.</p>
+<h2 id="a-conservation-check-constrains-the-whole-profile">A conservation check constrains the whole profile</h2>
+<p>Integrate production over altitude in a column extending to very large optical depth below. Since $dF/dz=\sigma nF\sec\chi$, local production is $P=\eta\cos\chi\,dF/dz$. Therefore</p>
+<p>$$\int_{-\infty}^{\infty}P\,dz=\eta F_\infty\cos\chi.$$</p>
+<p>The integrated production per horizontal area equals the incident projected photon flux times yield when all photons are absorbed. This global check catches an incorrectly placed cosine even if a plotted profile looks plausible. A finite bottom optical depth replaces complete absorption with the corresponding transmission factor.</p>
+<p>The <a href="labs/ch13.py">laboratory</a> verifies peak positions and amplitudes numerically, checks the square-root density scaling, and integrates the profile to recover the projected photon budget. It excludes horizon angles where the geometric assumptions become poor.</p>
+<h2 id="six-worked-problems">Six worked problems</h2>
+<h3 id="exercise-1-peak-shift">Exercise 1: Peak shift</h3>
+<p>Find the zenith-angle peak shift at $60^\circ$ in units of scale height.</p>
+<details>
+<summary>Worked solution</summary>
+<p>$\Delta z/H=\ln\sec60^\circ=\ln2\approx0.693$. The maximum rises because an oblique ray accumulates the same optical depth at a smaller local neutral density.</p>
+</details>
+<h3 id="exercise-2-production-versus-density">Exercise 2: Production versus density</h3>
+<p>At $60^\circ$, compare the normalized peak production and alpha-layer peak density.</p>
+<details>
+<summary>Worked solution</summary>
+<p>Production is $\cos60^\circ=0.5$ of its overhead value. Density is its square root, about 0.707, if $\alpha$ is unchanged. Their units and their source–loss relationship prevent equating them.</p>
+</details>
+<h3 id="exercise-3-more-photons">Exercise 3: More photons</h3>
+<p>If $F_\infty$ doubles with the neutral profile and cross section fixed, how do production peak, density peak, and peak altitude change?</p>
+<details>
+<summary>Worked solution</summary>
+<p>Production doubles, alpha-layer density increases by $\sqrt2$, and altitude stays fixed. The peak condition depends on absorber optical depth, not beam amplitude. Thermal or compositional changes caused by the extra forcing lie outside the fixed-background assumption.</p>
+</details>
+<h3 id="exercise-4-a-unit-check">Exercise 4: A unit check</h3>
+<p>Show that $\sqrt{P/\alpha}$ has electron-density units.</p>
+<details>
+<summary>Worked solution</summary>
+<p>$P/\alpha$ has units $(\mathrm{m^{-3}s^{-1}})/(\mathrm{m^3s^{-1}})=\mathrm{m^{-6}}$. Its square root is m$^{-3}$. Omitting the square root gives the wrong units as well as the wrong physics.</p>
+</details>
+<h3 id="exercise-5-variable-recombination">Exercise 5: Variable recombination</h3>
+<p>If recombination becomes stronger upward near a production peak, must the density maximum occur exactly at that production peak?</p>
+<details>
+<summary>Worked solution</summary>
+<p>No. At the production maximum $d\ln P/dz=0$, but positive $d\ln\alpha/dz$ makes $d\ln n_e/dz&lt;0$. The density is already decreasing there, so under suitable smoothness its maximum occurs lower. The full profiles determine the displacement.</p>
+</details>
+<h3 id="exercise-6-photon-conservation">Exercise 6: Photon conservation</h3>
+<p>Why is total column production proportional to $\cos\chi$ even though the local formula has no prefactor cosine?</p>
+<details>
+<summary>Worked solution</summary>
+<p>The local flux is defined per area perpendicular to the beam. Converting integrated absorptions to a horizontal-area budget introduces the projected area factor. Geometry enters both the slant optical depth and the integrated horizontal flux, in different places.</p>
+</details>
+<h2 id="source-and-model-boundaries">Source and model boundaries</h2>
+<p>Lectures 44–46 supply attenuation, solar geometry, Chapman production, and alpha layers. Selected caption spans were inspected. The two normalizations, general-profile counterexample, and integrated photon check are original clarifications. Production and electron-density maxima are kept separate, and the unit-optical-depth result is restricted to its exponential-profile assumptions.</p><details class="lab"><summary>Executable Python laboratory</summary><p><a href="labs/ch13.py">Download source</a>. Python 3.11+; standard library only.</p><pre><code>&quot;&quot;&quot;Chapman profile maxima, alpha density, and integrated photon budget.&quot;&quot;&quot;
+import json
+import math
+
+
+def production(x, cosine):
+    return math.exp(1 - x - math.exp(-x) / cosine)
+
+
+def main():
+    rows = []
+    for degrees in (0, 30, 45, 60, 80):
+        cosine = math.cos(math.radians(degrees))
+        predicted_peak = -math.log(cosine)
+        grid = [-3 + i * 0.001 for i in range(11001)]
+        peak = max(grid, key=lambda x: production(x, cosine))
+        assert abs(peak - predicted_peak) &lt; 0.001
+        assert math.isclose(production(predicted_peak, cosine), cosine, rel_tol=1e-13)
+        step = 0.001
+        integral = step * sum(production(-8 + (i + 0.5)*step, cosine)
+                              for i in range(28000))
+        # Normalization is to P_m0 = eta F_infinity / (e H).
+        assert math.isclose(integral / math.e, cosine, rel_tol=1e-7)
+        density_fraction = math.sqrt(production(predicted_peak, cosine))
+        assert math.isclose(density_fraction, math.sqrt(cosine))
+        rows.append(dict(zenith_degrees=degrees,
+                         peak_shift_H=predicted_peak,
+                         production_peak_fraction=cosine,
+                         electron_peak_fraction=density_fraction,
+                         integrated_projected_photon_fraction=integral / math.e))
+    print(json.dumps(rows))
+
+
+if __name__ == &#x27;__main__&#x27;:
+    main()
+</code></pre></details></article><div class="pager"><a rel="prev" href="ch12.html">Previous</a><a rel="next" href="ch14.html">Next</a></div><footer><p>Original study notes. Course and recordings: Prof. M. V. Sunil Krishna, IIT Roorkee / NPTEL.</p>
+<p><a href="source-map.html">Evidence and coverage</a> · <a href="https://github.com/az9713/nptel-atmospheric-space-sciences-notes">Source repository</a></p></footer></main></div></body></html>

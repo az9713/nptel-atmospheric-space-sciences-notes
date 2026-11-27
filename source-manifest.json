@@ -1,0 +1,2430 @@
+{
+  "title": "Introduction to Atmospheric and Space Sciences",
+  "playlist_url": "https://www.youtube.com/playlist?list=PLLy_2iUCG87C37ThJ4x4VgwDkMLupSBFy",
+  "lecturer": "Prof. M. V. Sunil Krishna",
+  "institution": "IIT Roorkee",
+  "retrieved_utc": "2026-11-27T06:54:52.075903+00:00",
+  "method": "yt-dlp captions only; no recording downloaded",
+  "recordings": [
+    {
+      "id": "9YOhWw5at6A",
+      "playlist_position": 1,
+      "lecture": null,
+      "title": "Introduction to Atmospheric and Space Sciences Promo",
+      "url": "https://www.youtube.com/watch?v=9YOhWw5at6A",
+      "duration_seconds": 176,
+      "role": "promo",
+      "status": "acquired",
+      "caption_kind": "automatic",
+      "caption_language": "en",
+      "raw_sha256": "d5ba9b5f6e8d6ee53543f46a896ca710fedef7de304417ef0a250a75cbc7511e",
+      "normalized_sha256": "5a350f8d6567609065d3543219322851f4c99243cf7a3184115c8634e454a901",
+      "event_count": 71,
+      "word_count": 402,
+      "caption_first_seconds": 2.5,
+      "caption_last_seconds": 176.47,
+      "local_archive": "work/captions/01-9YOhWw5at6A.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "ZKgSU0f2tmY",
+      "playlist_position": 2,
+      "lecture": 1,
+      "title": "Lec 01: An Introduction to the Earth's Atmosphere and Source of Energy - The Sun",
+      "url": "https://www.youtube.com/watch?v=ZKgSU0f2tmY",
+      "duration_seconds": 2087,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "5427861d54ea84900e8e35c36aadd0d904e3461bceeafd71f7e716c4e0e9c4a6",
+      "normalized_sha256": "cfee6b0fee9cc29c5576921d4c7b7e25ad232d75c0544b40067c58e2248664d3",
+      "event_count": 295,
+      "word_count": 4777,
+      "caption_first_seconds": 22.91,
+      "caption_last_seconds": 2046.35,
+      "local_archive": "work/captions/02-ZKgSU0f2tmY.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "o3PHRq16UR8",
+      "playlist_position": 3,
+      "lecture": 2,
+      "title": "Lec 02: Primary Source of Energy on the Earth-The Sun",
+      "url": "https://www.youtube.com/watch?v=o3PHRq16UR8",
+      "duration_seconds": 2695,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "a40af971ca378cc3b3e6a45627694a6b1bf50735ca621271a75e49d2141299c1",
+      "normalized_sha256": "737d1cd058d739da244d3f41109ccf92be36bbcebf9f05a0aac3957c17fe3872",
+      "event_count": 420,
+      "word_count": 7014,
+      "caption_first_seconds": 22.91,
+      "caption_last_seconds": 2655.5,
+      "local_archive": "work/captions/03-o3PHRq16UR8.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "YKM6xhBK738",
+      "playlist_position": 4,
+      "lecture": 3,
+      "title": "Lec 03: Evolution of the Earth's Atmosphere",
+      "url": "https://www.youtube.com/watch?v=YKM6xhBK738",
+      "duration_seconds": 1846,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "1e984ce24ed16c1ac2b86b86c31ddd0eade8b7f81e498c1232081d3b7519b921",
+      "normalized_sha256": "bf6cccc20fc3c6afcc1a87daa9bc3d3d95ca357991a022cea281fffd10d6c20b",
+      "event_count": 285,
+      "word_count": 4700,
+      "caption_first_seconds": 22.91,
+      "caption_last_seconds": 1805.97,
+      "local_archive": "work/captions/04-YKM6xhBK738.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "CmzHCB7YdeQ",
+      "playlist_position": 5,
+      "lecture": 4,
+      "title": "Lec 04: Earth's Second Atmosphere and Rise of Oxygen",
+      "url": "https://www.youtube.com/watch?v=CmzHCB7YdeQ",
+      "duration_seconds": 2273,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "68ad9bd2595f82b219705d50ba7d906c3194130aed66a4dc6cc1b9e15461ae25",
+      "normalized_sha256": "fb32fe2cb146fb43db356fb7ea6223a16449ffd2d4f084b9f0bcb76ac0d1e518",
+      "event_count": 347,
+      "word_count": 5502,
+      "caption_first_seconds": 22.94,
+      "caption_last_seconds": 2233.6400000000003,
+      "local_archive": "work/captions/05-CmzHCB7YdeQ.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "GV7q8rRXjNk",
+      "playlist_position": 6,
+      "lecture": 5,
+      "title": "Lec 05: Atmosphere of Other Planets in Solar System",
+      "url": "https://www.youtube.com/watch?v=GV7q8rRXjNk",
+      "duration_seconds": 1459,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "564f6fa291454ea484791ec16977d088b1a71313c7a8adfb098cc106e529bfd9",
+      "normalized_sha256": "41360e407a4cb2cd18e1413946163232b5a7984bd97724cdcac20801817fa775",
+      "event_count": 289,
+      "word_count": 3689,
+      "caption_first_seconds": 12.32,
+      "caption_last_seconds": 1454.83,
+      "local_archive": "work/captions/06-GV7q8rRXjNk.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "493kRhypV4M",
+      "playlist_position": 7,
+      "lecture": 6,
+      "title": "Lec 06: Structure of Earth's Atmosphere",
+      "url": "https://www.youtube.com/watch?v=493kRhypV4M",
+      "duration_seconds": 1348,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "4a342b574f11e9980776d0c8412d87b3d5b36e2c03a70c7ac83c5ff5efffeb55",
+      "normalized_sha256": "17d4ac9dceb22137259d2cf9347b8d0890fd22abd7a8df0b6677fd38d8e3399e",
+      "event_count": 210,
+      "word_count": 3402,
+      "caption_first_seconds": 22.91,
+      "caption_last_seconds": 1309.06,
+      "local_archive": "work/captions/07-493kRhypV4M.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "A7nD35zJsic",
+      "playlist_position": 8,
+      "lecture": 7,
+      "title": "Lec 07: Vertical Structure of Atmosphere",
+      "url": "https://www.youtube.com/watch?v=A7nD35zJsic",
+      "duration_seconds": 2344,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "2935d8cf652a4152d68b066ecbc46a17974da3113a56c779bb3cb78d9e64b20d",
+      "normalized_sha256": "573d0665665244f21e777dca4958e3706d2ec2ffc759c7f68210fe35159a95a1",
+      "event_count": 365,
+      "word_count": 5803,
+      "caption_first_seconds": 22.91,
+      "caption_last_seconds": 2303.67,
+      "local_archive": "work/captions/08-A7nD35zJsic.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "DIQtNjUcSe8",
+      "playlist_position": 9,
+      "lecture": 8,
+      "title": "Lec 08: Characterization of Atmosphere Based on Electrical Properties",
+      "url": "https://www.youtube.com/watch?v=DIQtNjUcSe8",
+      "duration_seconds": 1601,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "b2d70b7ca757fc69474e31ef23d4d1c9e0a4b3b64f682eee811b2ab0be18f35a",
+      "normalized_sha256": "e0836249acca5b198f37d72eb2fd4beb06f6b6fd9d3dfe57b76406e588959848",
+      "event_count": 246,
+      "word_count": 3977,
+      "caption_first_seconds": 22.91,
+      "caption_last_seconds": 1560.73,
+      "local_archive": "work/captions/09-DIQtNjUcSe8.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "YeWcLtpeBxk",
+      "playlist_position": 10,
+      "lecture": 9,
+      "title": "Lec 09: Coupling of Solar Radiation with the Earth's Atmosphere",
+      "url": "https://www.youtube.com/watch?v=YeWcLtpeBxk",
+      "duration_seconds": 2517,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "b43855c5d6f79eb88da1ee02fa2a44b41999cad986269781b5b8cba5d00345f2",
+      "normalized_sha256": "bdef48d132c8301c42ae172edde108cb61f979e5a6b4b0cbbda8f6f305189f41",
+      "event_count": 388,
+      "word_count": 6327,
+      "caption_first_seconds": 22.91,
+      "caption_last_seconds": 2477.8199999999997,
+      "local_archive": "work/captions/10-YeWcLtpeBxk.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "TPosUChdlXo",
+      "playlist_position": 11,
+      "lecture": 10,
+      "title": "Lec 10: Forces and Their Classifications",
+      "url": "https://www.youtube.com/watch?v=TPosUChdlXo",
+      "duration_seconds": 1777,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "d06907a40f88599996e72472eabf72ea0acc07630157b28a6fb2cd656cd51d4f",
+      "normalized_sha256": "455e990d00e0dc5c4d2c3f565a8b00f733ddf41c7dfeb224c15e5e7b513b69b3",
+      "event_count": 242,
+      "word_count": 4375,
+      "caption_first_seconds": 22.94,
+      "caption_last_seconds": 1736.71,
+      "local_archive": "work/captions/11-TPosUChdlXo.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "PI3zKqlGi-s",
+      "playlist_position": 12,
+      "lecture": 11,
+      "title": "Lec 11: Forces-Gravitational Force",
+      "url": "https://www.youtube.com/watch?v=PI3zKqlGi-s",
+      "duration_seconds": 1913,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "4ed15dd4dfc85be082adb0f4b788712030949a1c5fb16d22af030186cc0087a1",
+      "normalized_sha256": "dbe39319272834cea395a31424944bd6f70af18d912696789dcca28dcb102134",
+      "event_count": 264,
+      "word_count": 4676,
+      "caption_first_seconds": 22.91,
+      "caption_last_seconds": 1876.28,
+      "local_archive": "work/captions/12-PI3zKqlGi-s.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "lEttZ1ckPhw",
+      "playlist_position": 13,
+      "lecture": 12,
+      "title": "Lec 12: Forces-Viscous Force",
+      "url": "https://www.youtube.com/watch?v=lEttZ1ckPhw",
+      "duration_seconds": 1539,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "ba70152522c0f0a1b67d48d8fac35031b3192e29f1eb367f2a699ac2886fa887",
+      "normalized_sha256": "1d592840666e418033e63d8c1e339418c14bd5c6586a7225bc05d936115a44aa",
+      "event_count": 169,
+      "word_count": 2981,
+      "caption_first_seconds": 22.88,
+      "caption_last_seconds": 1396.25,
+      "local_archive": "work/captions/13-lEttZ1ckPhw.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "4ubK-uvA5Fk",
+      "playlist_position": 14,
+      "lecture": 13,
+      "title": "Lec 13:  Forces-Coriolis Force",
+      "url": "https://www.youtube.com/watch?v=4ubK-uvA5Fk",
+      "duration_seconds": 1679,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "f5d98de7af33ed17372ce079e46f3483d194083c5e0815155f8d0b7ba460f19e",
+      "normalized_sha256": "6a91fb2b79940d0e7cf213d8ad484a099c5ddebd20918f951ef64cdd011e740b",
+      "event_count": 182,
+      "word_count": 3260,
+      "caption_first_seconds": 22.94,
+      "caption_last_seconds": 1640.1100000000001,
+      "local_archive": "work/captions/14-4ubK-uvA5Fk.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "8ms558guvXk",
+      "playlist_position": 15,
+      "lecture": 14,
+      "title": "Lec 14: Coriolis Force and Curvature Effect",
+      "url": "https://www.youtube.com/watch?v=8ms558guvXk",
+      "duration_seconds": 1560,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "eb4e8a3f54ab2080aaa1d84d5cbd5046c33455e515db1ba8efccc182aecaa1e2",
+      "normalized_sha256": "3efc3376e7b8a6dd06f175c3b55a7c4706dbc9d4fd10dd69bcddb67e1d6575cc",
+      "event_count": 187,
+      "word_count": 3384,
+      "caption_first_seconds": 22.94,
+      "caption_last_seconds": 1520.3,
+      "local_archive": "work/captions/15-8ms558guvXk.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "QC-oC7QifHo",
+      "playlist_position": 16,
+      "lecture": 15,
+      "title": "Lec 15: Hydrostatic Equation",
+      "url": "https://www.youtube.com/watch?v=QC-oC7QifHo",
+      "duration_seconds": 1184,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "d5922a4fae3c8fa586f7ec791d772c6cc0ff916c389ba1495ea4d8972b823f9a",
+      "normalized_sha256": "efab3fe9e3109831c8bb226dce7dd93fa6c2851b7c2bf3d22c4c1c9206571af2",
+      "event_count": 148,
+      "word_count": 2566,
+      "caption_first_seconds": 22.94,
+      "caption_last_seconds": 1144.52,
+      "local_archive": "work/captions/16-QC-oC7QifHo.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "1c7rZq2VZlo",
+      "playlist_position": 17,
+      "lecture": 16,
+      "title": "Lec 16: Hypsometric Equation",
+      "url": "https://www.youtube.com/watch?v=1c7rZq2VZlo",
+      "duration_seconds": 2024,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "ce84bd9a236f356d1466f906e5a41536d0c725cce08a6f7114d9c6eeccd2c064",
+      "normalized_sha256": "46dc48405913653ef74edeb667d89e34554c1e7d0b0748abd3c01b0d28d881bf",
+      "event_count": 232,
+      "word_count": 4185,
+      "caption_first_seconds": 22.91,
+      "caption_last_seconds": 1983.3,
+      "local_archive": "work/captions/17-1c7rZq2VZlo.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "cIFM7hhpG9I",
+      "playlist_position": 18,
+      "lecture": 17,
+      "title": "Lec 17: Atmospheric Thermodynamics",
+      "url": "https://www.youtube.com/watch?v=cIFM7hhpG9I",
+      "duration_seconds": 1825,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "5e21e0ab01afbdd5f6d1640cc6b37bd81278deadce83f883edb0959d7f1cc5d7",
+      "normalized_sha256": "7faa00f5400f1e8bcf652902483c1910f6f3b1adc585aea3c1c6b0dde867982a",
+      "event_count": 274,
+      "word_count": 4503,
+      "caption_first_seconds": 22.91,
+      "caption_last_seconds": 1785.23,
+      "local_archive": "work/captions/18-cIFM7hhpG9I.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "k0pQpW4HB9U",
+      "playlist_position": 19,
+      "lecture": 18,
+      "title": "Lec 18: Thermodynamics - Dry Air",
+      "url": "https://www.youtube.com/watch?v=k0pQpW4HB9U",
+      "duration_seconds": 1454,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "2ba5471807668031f73b3f78c30baaa38ce324837b2e2f57092ccb0b811e2e0d",
+      "normalized_sha256": "cfbaafd0e21b87fcd9df17f1833ec62cebfa4b331b0d1d0720faac0ab3053e8d",
+      "event_count": 198,
+      "word_count": 3538,
+      "caption_first_seconds": 22.97,
+      "caption_last_seconds": 1414.29,
+      "local_archive": "work/captions/19-k0pQpW4HB9U.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "SxvJiB2LnCU",
+      "playlist_position": 20,
+      "lecture": 19,
+      "title": "Lec 19: Thermodynamics - Moist Air",
+      "url": "https://www.youtube.com/watch?v=SxvJiB2LnCU",
+      "duration_seconds": 1737,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "48f87dfc24cb7e11aa27232b21c29f16ca694b954b2f9802d199e17c5b27264d",
+      "normalized_sha256": "45cfca9f3d4c72418ec9904d23dde70315728c9b17dd3616af94717a4d4847e1",
+      "event_count": 259,
+      "word_count": 4544,
+      "caption_first_seconds": 22.91,
+      "caption_last_seconds": 1697.64,
+      "local_archive": "work/captions/20-SxvJiB2LnCU.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "_GV1zMivihM",
+      "playlist_position": 21,
+      "lecture": 20,
+      "title": "Lec 20: Geopotential and Scale Height",
+      "url": "https://www.youtube.com/watch?v=_GV1zMivihM",
+      "duration_seconds": 1470,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "9a7d5d798e63b79b9159819db0c49169d14475fc0dc7d9b02a6956c5a5b21f17",
+      "normalized_sha256": "97513fdeccc558d5784b47d123885e1b922ec8084fae06caa0f4f8e1b88c5889",
+      "event_count": 209,
+      "word_count": 3704,
+      "caption_first_seconds": 22.91,
+      "caption_last_seconds": 1430.56,
+      "local_archive": "work/captions/21-_GV1zMivihM.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "sWDYjZ6T_NA",
+      "playlist_position": 22,
+      "lecture": 21,
+      "title": "Lec 21: Specific Heats",
+      "url": "https://www.youtube.com/watch?v=sWDYjZ6T_NA",
+      "duration_seconds": 1763,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "adc5cfa4f09320a45db29075d2be978d9da404db28a6058b0b561dc004c38351",
+      "normalized_sha256": "54068c478b30f5bad9a09dbd18e625b9d4ce23fc55c784ffddf0a9ebb8b93d6e",
+      "event_count": 238,
+      "word_count": 4175,
+      "caption_first_seconds": 22.94,
+      "caption_last_seconds": 1723.64,
+      "local_archive": "work/captions/22-sWDYjZ6T_NA.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "TVY9xaRFY4Y",
+      "playlist_position": 23,
+      "lecture": 22,
+      "title": "Lec 22: Air Parcel and Potential Temperature",
+      "url": "https://www.youtube.com/watch?v=TVY9xaRFY4Y",
+      "duration_seconds": 1702,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "c469e10078b143636626f8862cdd4decae4f9082948612b3cd3b9465db99121c",
+      "normalized_sha256": "fba974968d15814f8a235a4101df064e67db58f7f7cfb07918a12c5eeba63d4e",
+      "event_count": 249,
+      "word_count": 4243,
+      "caption_first_seconds": 22.91,
+      "caption_last_seconds": 1662.25,
+      "local_archive": "work/captions/23-TVY9xaRFY4Y.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "W6F15kMISiU",
+      "playlist_position": 24,
+      "lecture": 23,
+      "title": "Lec 23: Moisture Parameters",
+      "url": "https://www.youtube.com/watch?v=W6F15kMISiU",
+      "duration_seconds": 1837,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "acb5bd700eb54a8aa4cb3179e437c9abed007814302ebdbec5b4453687dcb25d",
+      "normalized_sha256": "1322a001cf0ea4ce99986339b9d28bde313eae26b325dbb68f445fe141c0275c",
+      "event_count": 264,
+      "word_count": 4500,
+      "caption_first_seconds": 22.91,
+      "caption_last_seconds": 1797.1499999999999,
+      "local_archive": "work/captions/24-W6F15kMISiU.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "rMO3o8AOQoc",
+      "playlist_position": 25,
+      "lecture": 24,
+      "title": "Lec 24: Saturation Mixing Ratio and Relative Humidity",
+      "url": "https://www.youtube.com/watch?v=rMO3o8AOQoc",
+      "duration_seconds": 1782,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "59abbd284f48239a4c8afe374b130911d120afa8d387d460ec11012adb586fea",
+      "normalized_sha256": "f5068acd95787ab802991bd1a37f91fcb257ba28b9227d16b6fd002f377f2ea8",
+      "event_count": 280,
+      "word_count": 4517,
+      "caption_first_seconds": 22.91,
+      "caption_last_seconds": 1742.12,
+      "local_archive": "work/captions/25-rMO3o8AOQoc.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "XdoW_7_pD2M",
+      "playlist_position": 26,
+      "lecture": 25,
+      "title": "Lec 25: Pseudo-Adiabatic Processes",
+      "url": "https://www.youtube.com/watch?v=XdoW_7_pD2M",
+      "duration_seconds": 1571,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "ff9155082f762c5e39a9350d0280ed60d20d160dcc522fa2138c9c96caaa4797",
+      "normalized_sha256": "cd7e2e0d1bebcf83ed81f5f0c85fef28bdd75bf1a10d9c7646a74e6d25ca6eb5",
+      "event_count": 217,
+      "word_count": 3705,
+      "caption_first_seconds": 22.91,
+      "caption_last_seconds": 1530.3,
+      "local_archive": "work/captions/26-XdoW_7_pD2M.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "jrbSaxeUhvw",
+      "playlist_position": 27,
+      "lecture": 26,
+      "title": "Lec 26: Convection of Air",
+      "url": "https://www.youtube.com/watch?v=jrbSaxeUhvw",
+      "duration_seconds": 1709,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "860fbbb8999bf83f21505fa6f712dd1d8bd8272894dbc3098b41c194c783edf1",
+      "normalized_sha256": "bbe0c8e1bb5d30fc1fbc6016e912bef37b3b7b4f321e62952d8337f43cc7651b",
+      "event_count": 259,
+      "word_count": 4231,
+      "caption_first_seconds": 22.91,
+      "caption_last_seconds": 1668.3999999999999,
+      "local_archive": "work/captions/27-jrbSaxeUhvw.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "YcvqRhqG_3c",
+      "playlist_position": 28,
+      "lecture": 27,
+      "title": "Lec 27: Atmospheric Stability and Cloud Formation",
+      "url": "https://www.youtube.com/watch?v=YcvqRhqG_3c",
+      "duration_seconds": 1778,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "cfb978d20947ca00f919d2488b1b53ded30ca25252060ff126b7b8d1f20501f5",
+      "normalized_sha256": "19d9159d0a36adc9bfe6b978d083c41f3a219e78e7806f207592184a96d970a7",
+      "event_count": 277,
+      "word_count": 4474,
+      "caption_first_seconds": 22.94,
+      "caption_last_seconds": 1738.6699999999998,
+      "local_archive": "work/captions/28-YcvqRhqG_3c.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "mqxH3U43sak",
+      "playlist_position": 29,
+      "lecture": 28,
+      "title": "Lec 28: Cloud Formation",
+      "url": "https://www.youtube.com/watch?v=mqxH3U43sak",
+      "duration_seconds": 1454,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "367a43135685ef279130fefaefd29ef289d356f65b0388a979998306940b2469",
+      "normalized_sha256": "58a773ffb4a2e9e02289fa74e569215853345f3f9ff84965cc29239e55f12a90",
+      "event_count": 316,
+      "word_count": 3764,
+      "caption_first_seconds": 12.32,
+      "caption_last_seconds": 1448.96,
+      "local_archive": "work/captions/29-mqxH3U43sak.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "t4vptdL8PIE",
+      "playlist_position": 30,
+      "lecture": 29,
+      "title": "Lec 29: Cloud Formation and Lifting",
+      "url": "https://www.youtube.com/watch?v=t4vptdL8PIE",
+      "duration_seconds": 2426,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "02d8291a32456982707e46bd54de72150670fd93a8f3d37e4cc5e17806322137",
+      "normalized_sha256": "c61fb2a63a6437ebee8e6198c113b2b8e06344d625defc2302be0430575c4e51",
+      "event_count": 379,
+      "word_count": 6121,
+      "caption_first_seconds": 22.94,
+      "caption_last_seconds": 2388.69,
+      "local_archive": "work/captions/30-t4vptdL8PIE.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "M4xMMkIwIQY",
+      "playlist_position": 31,
+      "lecture": 30,
+      "title": "Lec 30: Cloud Morphology",
+      "url": "https://www.youtube.com/watch?v=M4xMMkIwIQY",
+      "duration_seconds": 2444,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "f47d014c911fc7c5e830710c662f1a66cb85262df294c67175333f1a31482033",
+      "normalized_sha256": "d2d34f3c3fe32b15b5f1d2530b6a0c45254e518c862331422c88d0706eb96e9c",
+      "event_count": 366,
+      "word_count": 6025,
+      "caption_first_seconds": 22.91,
+      "caption_last_seconds": 2403.6099999999997,
+      "local_archive": "work/captions/31-M4xMMkIwIQY.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "fcQGLvcJimE",
+      "playlist_position": 32,
+      "lecture": 31,
+      "title": "Lec 31: Secondary Cloud Classification and Fog",
+      "url": "https://www.youtube.com/watch?v=fcQGLvcJimE",
+      "duration_seconds": 2005,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "179a1316ff9105864780d956c347eb5e148c26eb7b85eda63cc00dee56728f46",
+      "normalized_sha256": "41669d1174761574a84641abe330634ccb056a9b564e7b23a082aefa55e66fc4",
+      "event_count": 303,
+      "word_count": 4833,
+      "caption_first_seconds": 22.94,
+      "caption_last_seconds": 1965.8799999999999,
+      "local_archive": "work/captions/32-fcQGLvcJimE.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "uoAXVHQRVxo",
+      "playlist_position": 33,
+      "lecture": 32,
+      "title": "Lec 32: Atmospheric Stability",
+      "url": "https://www.youtube.com/watch?v=uoAXVHQRVxo",
+      "duration_seconds": 1573,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "1869e987acb7ad4f54ce8b2b99d7d1fe13c933e39954a9e9745394f9d9ca7388",
+      "normalized_sha256": "f98c4b26f756067a8a31d3df021d574a7f92ba2552e31cae76417460ddd8a3da",
+      "event_count": 189,
+      "word_count": 3359,
+      "caption_first_seconds": 22.94,
+      "caption_last_seconds": 1532.42,
+      "local_archive": "work/captions/33-uoAXVHQRVxo.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "XUvfCQFwjKk",
+      "playlist_position": 34,
+      "lecture": 33,
+      "title": "Lec 33: Atmospheric Stability Conditions",
+      "url": "https://www.youtube.com/watch?v=XUvfCQFwjKk",
+      "duration_seconds": 1757,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "6a0c93de817d90eae57dd9b2f7e6a60d582387f9d17f8decb0daefb4e8696ebf",
+      "normalized_sha256": "dbe6076fb9dd004364aa8a0a5a870abd94b5ab5e56027ca8327389776faf6559",
+      "event_count": 257,
+      "word_count": 4422,
+      "caption_first_seconds": 22.94,
+      "caption_last_seconds": 1717.83,
+      "local_archive": "work/captions/34-XUvfCQFwjKk.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "3IRknqo9-oc",
+      "playlist_position": 35,
+      "lecture": 34,
+      "title": "Lec 34: Stable Unstable and Neutral Atmosphere",
+      "url": "https://www.youtube.com/watch?v=3IRknqo9-oc",
+      "duration_seconds": 1716,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "a349d60f76a2eb442d6c81ba1c73b4b7cfbde3ee7bd25619b78c5f4e8209c42b",
+      "normalized_sha256": "8047417fe6d8e2658c07ea5d97b1b2f51dd10c3a1c4117deb78d58938b71ba2a",
+      "event_count": 203,
+      "word_count": 3516,
+      "caption_first_seconds": 22.94,
+      "caption_last_seconds": 1675.95,
+      "local_archive": "work/captions/35-3IRknqo9-oc.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "1RNOf0liDUo",
+      "playlist_position": 36,
+      "lecture": 35,
+      "title": "Lec 35: Cloud Seeding and Precipitation",
+      "url": "https://www.youtube.com/watch?v=1RNOf0liDUo",
+      "duration_seconds": 1770,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "9e2f9aa8b2fca90bb971b736b063c92a67f6737e0d4a66098b99cad8b6a2b431",
+      "normalized_sha256": "46ab53471ffb59fd8e776465589851deca4810e2b02fc80b2f0aa4ea78236a0a",
+      "event_count": 269,
+      "word_count": 4340,
+      "caption_first_seconds": 22.88,
+      "caption_last_seconds": 1730.28,
+      "local_archive": "work/captions/36-1RNOf0liDUo.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "cqafKB6rS24",
+      "playlist_position": 37,
+      "lecture": 36,
+      "title": "Lec 36: Measuring Precipitation",
+      "url": "https://www.youtube.com/watch?v=cqafKB6rS24",
+      "duration_seconds": 1728,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "124b956dd81c094643668e7d5299b4eca39f54fa688d471008922ade5d5bfe8c",
+      "normalized_sha256": "3c31de09985b33129b37fa218abcd8d72323fa189c32aa31de7d426e2840b6c3",
+      "event_count": 268,
+      "word_count": 4335,
+      "caption_first_seconds": 22.91,
+      "caption_last_seconds": 1688.51,
+      "local_archive": "work/captions/37-cqafKB6rS24.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "O-eWsO21FbY",
+      "playlist_position": 38,
+      "lecture": 37,
+      "title": "Lec 37: Droplet Growth and Curvature Effect",
+      "url": "https://www.youtube.com/watch?v=O-eWsO21FbY",
+      "duration_seconds": 1696,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "4cec2aa2645141d05ecbcf9374fc01f803085967d45d13eba43a65a54962bbaa",
+      "normalized_sha256": "9300376d799a4f3beb670596667d7cdba51154e2db1805b681c34da0b45319c6",
+      "event_count": 220,
+      "word_count": 3845,
+      "caption_first_seconds": 0.0,
+      "caption_last_seconds": 1656.18,
+      "local_archive": "work/captions/38-O-eWsO21FbY.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "EjwuGTdW2g8",
+      "playlist_position": 39,
+      "lecture": 38,
+      "title": "Lec 38: Droplet Growth and Solute Effect",
+      "url": "https://www.youtube.com/watch?v=EjwuGTdW2g8",
+      "duration_seconds": 1398,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "c31c42451aba4925e4afdf98b22c5317085fc72a7acdca2d5153d4cd9f12af90",
+      "normalized_sha256": "83bc2042876e6d70da90b97dbfd5440aaf33df262857fd91eab1a5f9b95ffe5c",
+      "event_count": 186,
+      "word_count": 3212,
+      "caption_first_seconds": 22.91,
+      "caption_last_seconds": 1358.18,
+      "local_archive": "work/captions/39-EjwuGTdW2g8.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "HyNTymAniqY",
+      "playlist_position": 40,
+      "lecture": 39,
+      "title": "Lec 39: Radial Growth of Droplets by Diffusion",
+      "url": "https://www.youtube.com/watch?v=HyNTymAniqY",
+      "duration_seconds": 1694,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "7fe818d90363f70de395541da12db6988f3de40e551e33202998ee37cc440ff4",
+      "normalized_sha256": "b8e4257809853a7e3ad851f3aeb2c1d2066f671c93873c7a5744a039639620c6",
+      "event_count": 168,
+      "word_count": 3041,
+      "caption_first_seconds": 22.91,
+      "caption_last_seconds": 1653.97,
+      "local_archive": "work/captions/40-HyNTymAniqY.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "cNj6Io8xbHg",
+      "playlist_position": 41,
+      "lecture": 40,
+      "title": "Lec 40: Radial Growth of Droplets by Diffusion-Continued",
+      "url": "https://www.youtube.com/watch?v=cNj6Io8xbHg",
+      "duration_seconds": 1584,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "3bc58d19e3a59dc4429c6595f535844b3a762c2a5360ea370407bbc61be34bf7",
+      "normalized_sha256": "2df22590fa681ef2ddba6285b36950cb5ecb175748d2c357c447c1aa2157c138",
+      "event_count": 154,
+      "word_count": 2860,
+      "caption_first_seconds": 22.94,
+      "caption_last_seconds": 1543.612,
+      "local_archive": "work/captions/41-cNj6Io8xbHg.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "IppFlxNN82U",
+      "playlist_position": 42,
+      "lecture": 41,
+      "title": "Lec 41: Ionospheric Layers and Photochemistry",
+      "url": "https://www.youtube.com/watch?v=IppFlxNN82U",
+      "duration_seconds": 2289,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "feb7d53a65c9e857d6bf6f320707384fd020342b992d5ad832e73abef7495832",
+      "normalized_sha256": "88b0d66eca7c4785a163f2e0143a7341b55352d610c0d4f8972569f9f0166650",
+      "event_count": 340,
+      "word_count": 5505,
+      "caption_first_seconds": 22.91,
+      "caption_last_seconds": 2250.01,
+      "local_archive": "work/captions/42-IppFlxNN82U.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "nYOBzgmvYeI",
+      "playlist_position": 43,
+      "lecture": 42,
+      "title": "Lec 42: Ionization Processes",
+      "url": "https://www.youtube.com/watch?v=nYOBzgmvYeI",
+      "duration_seconds": 1635,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "07cee233dd29e0c368bdb687bc60d8903d58ed03a23b1f5731499f5a7a537750",
+      "normalized_sha256": "91db777ab64a6a950fca367f6ca36f0c8af16e3e20cd1f6ca77683c635b51761",
+      "event_count": 244,
+      "word_count": 3970,
+      "caption_first_seconds": 22.94,
+      "caption_last_seconds": 1594.47,
+      "local_archive": "work/captions/43-nYOBzgmvYeI.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "uxBHyzUNR98",
+      "playlist_position": 44,
+      "lecture": 43,
+      "title": "Lec 43: Ionospheric Chemical Reactions and Layers",
+      "url": "https://www.youtube.com/watch?v=uxBHyzUNR98",
+      "duration_seconds": 1701,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "195a527fb883abcc306dfe780d17c1922cf5572c06cfdcfce72542482d46042e",
+      "normalized_sha256": "5fb75f848399561ebbda2116303a713d09938585795cb24084e6039f6d333c6f",
+      "event_count": 257,
+      "word_count": 4181,
+      "caption_first_seconds": 22.94,
+      "caption_last_seconds": 1659.62,
+      "local_archive": "work/captions/44-uxBHyzUNR98.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "js-C8xeDvtw",
+      "playlist_position": 45,
+      "lecture": 44,
+      "title": "Lec 44: Chapman's Theory of Layer Production",
+      "url": "https://www.youtube.com/watch?v=js-C8xeDvtw",
+      "duration_seconds": 1862,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "a5591d0d154b16f9c27b7adfe7d0aace6891d40138ea8dd9ce19a500e8ac09ec",
+      "normalized_sha256": "2b736766ac4cb55c1fde906a367a2b69df8efede2d542d98f14ca1fb5127485d",
+      "event_count": 258,
+      "word_count": 4316,
+      "caption_first_seconds": 22.91,
+      "caption_last_seconds": 1822.65,
+      "local_archive": "work/captions/45-js-C8xeDvtw.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "pXmuXvCjz-k",
+      "playlist_position": 46,
+      "lecture": 45,
+      "title": "Lec 45: Chapman's Theory of Layer Production-Continued",
+      "url": "https://www.youtube.com/watch?v=pXmuXvCjz-k",
+      "duration_seconds": 1886,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "bf6462f82d2688caab98a0d16e01c2225175aeac4718628aa62b64fd0c22c4d8",
+      "normalized_sha256": "ff0a20f21133041676735de6275ffd779ad57b09b8f5e280a4c6b66efdc37131",
+      "event_count": 199,
+      "word_count": 3341,
+      "caption_first_seconds": 0.16,
+      "caption_last_seconds": 1881.8200000000002,
+      "local_archive": "work/captions/46-pXmuXvCjz-k.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "0R4l96VzOpQ",
+      "playlist_position": 47,
+      "lecture": 46,
+      "title": "Lec 46: Chapman's Alpha Layer",
+      "url": "https://www.youtube.com/watch?v=0R4l96VzOpQ",
+      "duration_seconds": 1604,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "1eb9e6f28d57e06b71d22534417e4be78e06793d4f1f9f351903172b4260b049",
+      "normalized_sha256": "a82bec21f05b4d8789f7c358dd35cbd572100678b830a0da7e2499ec93144469",
+      "event_count": 186,
+      "word_count": 3161,
+      "caption_first_seconds": 22.91,
+      "caption_last_seconds": 1563.1,
+      "local_archive": "work/captions/47-0R4l96VzOpQ.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "0VpjyG323io",
+      "playlist_position": 48,
+      "lecture": 47,
+      "title": "Lec 47: Hydrogen in Ionosphere",
+      "url": "https://www.youtube.com/watch?v=0VpjyG323io",
+      "duration_seconds": 1925,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "554539208c578ffe1d47cb5ea0645ba648d7576d1a39831d7ce8812d0a50b601",
+      "normalized_sha256": "6d598f44c8df68078fc35d7105f8317fe4432efa9cfde275a71e2400c114f8f3",
+      "event_count": 230,
+      "word_count": 3991,
+      "caption_first_seconds": 22.94,
+      "caption_last_seconds": 1884.03,
+      "local_archive": "work/captions/48-0VpjyG323io.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "XiQXcaXFqoU",
+      "playlist_position": 49,
+      "lecture": 48,
+      "title": "Lec 48: Debye's Shielding",
+      "url": "https://www.youtube.com/watch?v=XiQXcaXFqoU",
+      "duration_seconds": 1918,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "3c1150368ccc5dadfa3ac4ef55899dc302a38898f0cba34e75bcb2322a8a51d1",
+      "normalized_sha256": "53baa37ce0af692fb81d01007458f8bedd799684815f049710063853348baaa9",
+      "event_count": 277,
+      "word_count": 4657,
+      "caption_first_seconds": 22.91,
+      "caption_last_seconds": 1877.71,
+      "local_archive": "work/captions/49-XiQXcaXFqoU.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "eSQBiaCIH3s",
+      "playlist_position": 50,
+      "lecture": 49,
+      "title": "Lec 49: Debye's Shielding and Debye's Potential",
+      "url": "https://www.youtube.com/watch?v=eSQBiaCIH3s",
+      "duration_seconds": 1561,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "95c79aaf488d1266c490bd1a685dd2f34b59f65ec649eb3130f4a3eb5bff8ea0",
+      "normalized_sha256": "53a7d3b4d34e98f27b5ba856c1adae031c389712d40dc982d3a03801efbeadee",
+      "event_count": 187,
+      "word_count": 3188,
+      "caption_first_seconds": 22.91,
+      "caption_last_seconds": 1521.69,
+      "local_archive": "work/captions/50-eSQBiaCIH3s.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "d7HIBrb8Mqg",
+      "playlist_position": 51,
+      "lecture": 50,
+      "title": "Lec 50: Debye's Potential-Continued",
+      "url": "https://www.youtube.com/watch?v=d7HIBrb8Mqg",
+      "duration_seconds": 2790,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "f20cac38d5a162f6ac6d2ca428d89436ad212bf7b86da218a884b6343d36e4ae",
+      "normalized_sha256": "051a3e603b5751a957f988440c0cb3255259a95f8da16762487e1d830929061f",
+      "event_count": 343,
+      "word_count": 6004,
+      "caption_first_seconds": 22.94,
+      "caption_last_seconds": 2749.6499999999996,
+      "local_archive": "work/captions/51-d7HIBrb8Mqg.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "m716g9NPyEM",
+      "playlist_position": 52,
+      "lecture": 51,
+      "title": "Lec 51: Particle Motion in Uniform Electric Field",
+      "url": "https://www.youtube.com/watch?v=m716g9NPyEM",
+      "duration_seconds": 2079,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "1d755b5c1693a71ac02f1bf950012c9bbfdd33b2ebc2acbdb5eaf70ec51d7d88",
+      "normalized_sha256": "07d4e4ce0b4390f1174776f5f19baed8a76f1a3eebb49f4eeab9afa761496092",
+      "event_count": 247,
+      "word_count": 4263,
+      "caption_first_seconds": 22.91,
+      "caption_last_seconds": 2039.68,
+      "local_archive": "work/captions/52-m716g9NPyEM.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "Z2GDQDs6jj4",
+      "playlist_position": 53,
+      "lecture": 52,
+      "title": "Lec 52: Particle Motion in Uniform Magnetic Field",
+      "url": "https://www.youtube.com/watch?v=Z2GDQDs6jj4",
+      "duration_seconds": 1859,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "b11bdae5a0c1b34e14ccf9ce12881e70dcc9f4c6bc4d950b78299582bf025467",
+      "normalized_sha256": "687b0caee99bdefcc85b3adcf78cce94c30d5a44bd893337cd199e59c9a86ed5",
+      "event_count": 176,
+      "word_count": 3276,
+      "caption_first_seconds": 22.94,
+      "caption_last_seconds": 1819.4199999999998,
+      "local_archive": "work/captions/53-Z2GDQDs6jj4.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "eIILR9cax3Q",
+      "playlist_position": 54,
+      "lecture": 53,
+      "title": "Lec 53: Particle Motion in Uniform Magnetic Field and Guiding Center",
+      "url": "https://www.youtube.com/watch?v=eIILR9cax3Q",
+      "duration_seconds": 1748,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "10d4b048de7d7461a46359728079144aace30b409773cb820eff9a6d04010c08",
+      "normalized_sha256": "d59246968728b1ff79f8af768f45c866a8e670514b0da8ee82be2485780be6e7",
+      "event_count": 178,
+      "word_count": 3294,
+      "caption_first_seconds": 22.91,
+      "caption_last_seconds": 1708.54,
+      "local_archive": "work/captions/54-eIILR9cax3Q.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "D6hJOOljGJI",
+      "playlist_position": 55,
+      "lecture": 54,
+      "title": "Lec 54: Particle Motion in Uniform Electric and Magnetic Fields",
+      "url": "https://www.youtube.com/watch?v=D6hJOOljGJI",
+      "duration_seconds": 2656,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "02783d3602489a3ad99a4f2c62d716861596dd5c07ca2b65edb4c1fdbfd3d67d",
+      "normalized_sha256": "080e6a433c01a9bd54ba21268ffd0d6f767bab39b6579f7a9b8d5ec35de741d3",
+      "event_count": 302,
+      "word_count": 5522,
+      "caption_first_seconds": 22.91,
+      "caption_last_seconds": 2616.31,
+      "local_archive": "work/captions/55-D6hJOOljGJI.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "bGVHTlXvfJ4",
+      "playlist_position": 56,
+      "lecture": 55,
+      "title": "Lec 55: Gradient Magnetic Field",
+      "url": "https://www.youtube.com/watch?v=bGVHTlXvfJ4",
+      "duration_seconds": 1984,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "415bfef1cd4e000b6b59d7e098ce5d655e9e522c71414bc23b9392650843e587",
+      "normalized_sha256": "825e61c7e38df2b9253c43dd78223f388883d0cf4c298056829e5ef2cca57399",
+      "event_count": 263,
+      "word_count": 4677,
+      "caption_first_seconds": 22.91,
+      "caption_last_seconds": 1943.06,
+      "local_archive": "work/captions/56-bGVHTlXvfJ4.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "zX0x6b7h4Vg",
+      "playlist_position": 57,
+      "lecture": 56,
+      "title": "Lec 56: Gradient Drift and Curvature Drift",
+      "url": "https://www.youtube.com/watch?v=zX0x6b7h4Vg",
+      "duration_seconds": 1839,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "3fc500d4702f9b6aab6db642a66a3e2df8ef7212ffaab9a6f7a5e6ad2e9e5424",
+      "normalized_sha256": "586c9ee808858441bbfa96353f8add5b88770d43567ec4b4e405c4686023c601",
+      "event_count": 215,
+      "word_count": 3682,
+      "caption_first_seconds": 22.91,
+      "caption_last_seconds": 1799.53,
+      "local_archive": "work/captions/57-zX0x6b7h4Vg.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "k9WDmER2RTA",
+      "playlist_position": 58,
+      "lecture": 57,
+      "title": "Lec 57: Vacuum Drift and Planetary Ring Current",
+      "url": "https://www.youtube.com/watch?v=k9WDmER2RTA",
+      "duration_seconds": 1872,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "58c3fbfb5b71e3b78e442ae43359cc3680da2bb45f1c92cd208227ed0cff55ae",
+      "normalized_sha256": "064e168239052d5e89ef2cef23a5670735d08edd8bb1d797cf4285cca32c4c86",
+      "event_count": 204,
+      "word_count": 3593,
+      "caption_first_seconds": 22.97,
+      "caption_last_seconds": 1830.78,
+      "local_archive": "work/captions/58-k9WDmER2RTA.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "KyHWBi-vKP8",
+      "playlist_position": 59,
+      "lecture": 58,
+      "title": "Lec 58: Magnetic Mirroring",
+      "url": "https://www.youtube.com/watch?v=KyHWBi-vKP8",
+      "duration_seconds": 1832,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "c7fcbd84e11db7f39527b3dd1974c8c321fe59df32f5bc6441356f6dbf263487",
+      "normalized_sha256": "fa45326fa3b3711f0a564ae6377dc6c41bbe2e3d5b5d1ea543f681c5ab00dc1b",
+      "event_count": 207,
+      "word_count": 3682,
+      "caption_first_seconds": 22.94,
+      "caption_last_seconds": 1792.33,
+      "local_archive": "work/captions/59-KyHWBi-vKP8.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "CgV8cDcnoFQ",
+      "playlist_position": 60,
+      "lecture": 59,
+      "title": "Lec 59: Magnetic Mirroring and Loss Cone",
+      "url": "https://www.youtube.com/watch?v=CgV8cDcnoFQ",
+      "duration_seconds": 1508,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "bedeb60f5338b41193f43014509bec22ffc7b085fc67e73a6861728dc8f43516",
+      "normalized_sha256": "4366d3158c6e1add1b743bad060478ffa19c4175eebc7abf4bc7cddc8e273d1b",
+      "event_count": 189,
+      "word_count": 3254,
+      "caption_first_seconds": 22.94,
+      "caption_last_seconds": 1467.83,
+      "local_archive": "work/captions/60-CgV8cDcnoFQ.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "PjV66H6EKIs",
+      "playlist_position": 61,
+      "lecture": 60,
+      "title": "Lec 60: Airglow and Aurora",
+      "url": "https://www.youtube.com/watch?v=PjV66H6EKIs",
+      "duration_seconds": 2728,
+      "role": "lecture",
+      "status": "acquired",
+      "caption_kind": "manual",
+      "caption_language": "en-6UJrWS5jR_I",
+      "raw_sha256": "3ce8cfef8790541759c8fb4f7a5ec34bdcc19228f18181f10775e8fc51c3b4b3",
+      "normalized_sha256": "128f77f2e50417ccd4557a9746b3efab102a3cb9edbbd0d7da2b397353c2deb2",
+      "event_count": 419,
+      "word_count": 6489,
+      "caption_first_seconds": 22.91,
+      "caption_last_seconds": 2688.84,
+      "local_archive": "work/captions/61-PjV66H6EKIs.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    },
+    {
+      "id": "BP6364tjsYQ",
+      "playlist_position": 62,
+      "lecture": null,
+      "title": "Introduction to Atmospheric and Space Sciences Promo",
+      "url": "https://www.youtube.com/watch?v=BP6364tjsYQ",
+      "duration_seconds": 175,
+      "role": "promo",
+      "status": "acquired",
+      "caption_kind": "automatic",
+      "caption_language": "en",
+      "raw_sha256": "488aa8f68b78843e4e09a3e9896f8ff50604d039e24595dd8f0417b614919291",
+      "normalized_sha256": "e7df37f2c81c1511d608652ccd4ee8d6b5cbc1f9ab64f8bba533b67597c8c94f",
+      "event_count": 69,
+      "word_count": 399,
+      "caption_first_seconds": 2.5,
+      "caption_last_seconds": 171.0,
+      "local_archive": "work/captions/62-BP6364tjsYQ.json.gz",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "9YOhWw5at6A",
+      "input": "https://www.youtube.com/watch?v=9YOhWw5at6A",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "promo"
+    },
+    {
+      "id": "ZKgSU0f2tmY",
+      "input": "https://www.youtube.com/watch?v=ZKgSU0f2tmY",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "o3PHRq16UR8",
+      "input": "https://www.youtube.com/watch?v=o3PHRq16UR8",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "YKM6xhBK738",
+      "input": "https://www.youtube.com/watch?v=YKM6xhBK738",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "CmzHCB7YdeQ",
+      "input": "https://www.youtube.com/watch?v=CmzHCB7YdeQ",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "GV7q8rRXjNk",
+      "input": "https://www.youtube.com/watch?v=GV7q8rRXjNk",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "493kRhypV4M",
+      "input": "https://www.youtube.com/watch?v=493kRhypV4M",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "A7nD35zJsic",
+      "input": "https://www.youtube.com/watch?v=A7nD35zJsic",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "DIQtNjUcSe8",
+      "input": "https://www.youtube.com/watch?v=DIQtNjUcSe8",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "YeWcLtpeBxk",
+      "input": "https://www.youtube.com/watch?v=YeWcLtpeBxk",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "TPosUChdlXo",
+      "input": "https://www.youtube.com/watch?v=TPosUChdlXo",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "PI3zKqlGi-s",
+      "input": "https://www.youtube.com/watch?v=PI3zKqlGi-s",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "lEttZ1ckPhw",
+      "input": "https://www.youtube.com/watch?v=lEttZ1ckPhw",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "4ubK-uvA5Fk",
+      "input": "https://www.youtube.com/watch?v=4ubK-uvA5Fk",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "8ms558guvXk",
+      "input": "https://www.youtube.com/watch?v=8ms558guvXk",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "QC-oC7QifHo",
+      "input": "https://www.youtube.com/watch?v=QC-oC7QifHo",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "1c7rZq2VZlo",
+      "input": "https://www.youtube.com/watch?v=1c7rZq2VZlo",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "cIFM7hhpG9I",
+      "input": "https://www.youtube.com/watch?v=cIFM7hhpG9I",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "k0pQpW4HB9U",
+      "input": "https://www.youtube.com/watch?v=k0pQpW4HB9U",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "SxvJiB2LnCU",
+      "input": "https://www.youtube.com/watch?v=SxvJiB2LnCU",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "_GV1zMivihM",
+      "input": "https://www.youtube.com/watch?v=_GV1zMivihM",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "sWDYjZ6T_NA",
+      "input": "https://www.youtube.com/watch?v=sWDYjZ6T_NA",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "TVY9xaRFY4Y",
+      "input": "https://www.youtube.com/watch?v=TVY9xaRFY4Y",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "W6F15kMISiU",
+      "input": "https://www.youtube.com/watch?v=W6F15kMISiU",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "rMO3o8AOQoc",
+      "input": "https://www.youtube.com/watch?v=rMO3o8AOQoc",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "XdoW_7_pD2M",
+      "input": "https://www.youtube.com/watch?v=XdoW_7_pD2M",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "jrbSaxeUhvw",
+      "input": "https://www.youtube.com/watch?v=jrbSaxeUhvw",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "YcvqRhqG_3c",
+      "input": "https://www.youtube.com/watch?v=YcvqRhqG_3c",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "mqxH3U43sak",
+      "input": "https://www.youtube.com/watch?v=mqxH3U43sak",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "t4vptdL8PIE",
+      "input": "https://www.youtube.com/watch?v=t4vptdL8PIE",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "M4xMMkIwIQY",
+      "input": "https://www.youtube.com/watch?v=M4xMMkIwIQY",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "fcQGLvcJimE",
+      "input": "https://www.youtube.com/watch?v=fcQGLvcJimE",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "uoAXVHQRVxo",
+      "input": "https://www.youtube.com/watch?v=uoAXVHQRVxo",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "XUvfCQFwjKk",
+      "input": "https://www.youtube.com/watch?v=XUvfCQFwjKk",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "3IRknqo9-oc",
+      "input": "https://www.youtube.com/watch?v=3IRknqo9-oc",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "1RNOf0liDUo",
+      "input": "https://www.youtube.com/watch?v=1RNOf0liDUo",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "cqafKB6rS24",
+      "input": "https://www.youtube.com/watch?v=cqafKB6rS24",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "O-eWsO21FbY",
+      "input": "https://www.youtube.com/watch?v=O-eWsO21FbY",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "EjwuGTdW2g8",
+      "input": "https://www.youtube.com/watch?v=EjwuGTdW2g8",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "HyNTymAniqY",
+      "input": "https://www.youtube.com/watch?v=HyNTymAniqY",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "cNj6Io8xbHg",
+      "input": "https://www.youtube.com/watch?v=cNj6Io8xbHg",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "IppFlxNN82U",
+      "input": "https://www.youtube.com/watch?v=IppFlxNN82U",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "nYOBzgmvYeI",
+      "input": "https://www.youtube.com/watch?v=nYOBzgmvYeI",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "uxBHyzUNR98",
+      "input": "https://www.youtube.com/watch?v=uxBHyzUNR98",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "js-C8xeDvtw",
+      "input": "https://www.youtube.com/watch?v=js-C8xeDvtw",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "pXmuXvCjz-k",
+      "input": "https://www.youtube.com/watch?v=pXmuXvCjz-k",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "0R4l96VzOpQ",
+      "input": "https://www.youtube.com/watch?v=0R4l96VzOpQ",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "0VpjyG323io",
+      "input": "https://www.youtube.com/watch?v=0VpjyG323io",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "XiQXcaXFqoU",
+      "input": "https://www.youtube.com/watch?v=XiQXcaXFqoU",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "eSQBiaCIH3s",
+      "input": "https://www.youtube.com/watch?v=eSQBiaCIH3s",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "d7HIBrb8Mqg",
+      "input": "https://www.youtube.com/watch?v=d7HIBrb8Mqg",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "m716g9NPyEM",
+      "input": "https://www.youtube.com/watch?v=m716g9NPyEM",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "Z2GDQDs6jj4",
+      "input": "https://www.youtube.com/watch?v=Z2GDQDs6jj4",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "eIILR9cax3Q",
+      "input": "https://www.youtube.com/watch?v=eIILR9cax3Q",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "D6hJOOljGJI",
+      "input": "https://www.youtube.com/watch?v=D6hJOOljGJI",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "bGVHTlXvfJ4",
+      "input": "https://www.youtube.com/watch?v=bGVHTlXvfJ4",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "zX0x6b7h4Vg",
+      "input": "https://www.youtube.com/watch?v=zX0x6b7h4Vg",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "k9WDmER2RTA",
+      "input": "https://www.youtube.com/watch?v=k9WDmER2RTA",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "KyHWBi-vKP8",
+      "input": "https://www.youtube.com/watch?v=KyHWBi-vKP8",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "CgV8cDcnoFQ",
+      "input": "https://www.youtube.com/watch?v=CgV8cDcnoFQ",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "PjV66H6EKIs",
+      "input": "https://www.youtube.com/watch?v=PjV66H6EKIs",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "lecture"
+    },
+    {
+      "id": "BP6364tjsYQ",
+      "input": "https://www.youtube.com/watch?v=BP6364tjsYQ",
+      "status": "acquired",
+      "coverage": {
+        "identity": "full",
+        "textual": "substantial",
+        "visual": "not-reviewed",
+        "audio": "not-reviewed",
+        "citation": "timestamp-addressable"
+      },
+      "role": "promo"
+    }
+  ]
+}

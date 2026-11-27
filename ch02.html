@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Independent IIT Roorkee NPTEL study notes: 60 lectures, derivations, worked exercises, and executable laboratories.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'">
+<title>Vertical structure and radiation coupling · Atmospheric and Space Sciences</title>
+<link rel="stylesheet" href="assets/reader.css"><script defer src="assets/math-config.js"></script>
+<script defer src="assets/mathjax-tex-svg.js"></script><script defer src="assets/reader.js"></script>
+</head><body><a class="skip" href="#main">Skip to content</a><div class="shell">
+<aside><a class="brand" href="index.html">Atmosphere <br>&amp; space</a><p>IIT Roorkee / NPTEL<br>Independent study edition</p>
+<button id="menu" aria-controls="navigation" aria-expanded="false">Contents</button>
+<nav id="navigation" aria-label="Study edition"><a href="index.html">Start and find a chapter</a><a href="source-map.html">Lecture and evidence map</a>
+<a href="study-guide.html">Study guide and notation</a><a href="laboratory.html">Interactive laboratories</a><a href="references.html">References and scope</a><a href="ch01.html" ><span>01</span> Solar energy and the making of an atmosphere</a><a href="ch02.html" aria-current=page><span>02</span> Vertical structure and radiation coupling</a><a href="ch03.html" ><span>03</span> Forces in a rotating atmosphere</a><a href="ch04.html" ><span>04</span> Hydrostatic columns, thickness, and geopotential</a><a href="ch05.html" ><span>05</span> Thermodynamics of dry and moist air</a><a href="ch06.html" ><span>06</span> Humidity, saturation, and pseudoadiabatic ascent</a><a href="ch07.html" ><span>07</span> Convection, cloud formation, and lifting</a><a href="ch08.html" ><span>08</span> Cloud morphology and fog</a><a href="ch09.html" ><span>09</span> Stability, buoyancy oscillations, and convection thresholds</a><a href="ch10.html" ><span>10</span> Precipitation processes and measurement</a><a href="ch11.html" ><span>11</span> Droplet activation and diffusional growth</a><a href="ch12.html" ><span>12</span> Ionospheric layers and reaction networks</a><a href="ch13.html" ><span>13</span> Chapman production and electron-density layers</a><a href="ch14.html" ><span>14</span> Hydrogen, plasma screening, and Debye potential</a><a href="ch15.html" ><span>15</span> Single-particle motion and electric drift</a><a href="ch16.html" ><span>16</span> Magnetic gradients, curvature, and ring current</a><a href="ch17.html" ><span>17</span> Magnetic mirrors and loss cones</a><a href="ch18.html" ><span>18</span> Airglow, aurora, and optical inference</a></nav>
+</aside><main id="main"><p class="meta">Chapter 2 / Lectures <a href="https://www.youtube.com/watch?v=493kRhypV4M">6</a>, <a href="https://www.youtube.com/watch?v=A7nD35zJsic">7</a>, <a href="https://www.youtube.com/watch?v=DIQtNjUcSe8">8</a>, <a href="https://www.youtube.com/watch?v=YeWcLtpeBxk">9</a></p><h1>Vertical structure and radiation coupling</h1><div class="objectives"><strong>What you will learn</strong><ul><li>Distinguish thermal, compositional, and electrical classifications</li><li>Derive optical depth and the altitude of energy deposition</li><li>Explain why high temperature need not mean high heat content</li></ul><p><strong>Prerequisites:</strong> Chapter 1 and the ideal gas law.</p></div><div class="toolbar"><button id="solutions">Open solutions and code</button><button id="print">Print / save PDF</button><a href="chapters/ch02.md">Editable notes</a></div><details class="toc"><summary>In this chapter</summary><ul><li><a href="#composition-is-a-mixture-with-variable-and-trace-constituents-lecture-6-0525">Composition is a mixture, with variable and trace constituents Lecture 6, 05:25</a></li><li><a href="#thermal-layers-describe-the-sign-of-a-temperature-gradient-lecture-7-0924">Thermal layers describe the sign of a temperature gradient Lecture 7, 09:24</a></li><li><a href="#electrical-layers-overlap-thermal-layers-lecture-8-0036">Electrical layers overlap thermal layers Lecture 8, 00:36</a></li><li><a href="#absorption-depends-on-cross-section-and-column-abundance-lecture-9-1008">Absorption depends on cross section and column abundance Lecture 9, 10:08</a></li><li><a href="#shortwave-input-and-longwave-output-have-different-spectra-lecture-9-1943">Shortwave input and longwave output have different spectra Lecture 9, 19:43</a></li><li><a href="#a-vertical-profile-is-a-coupled-dynamical-outcome">A vertical profile is a coupled dynamical outcome</a></li><li><a href="#six-worked-problems">Six worked problems</a></li><li><a href="#source-and-model-boundaries">Source and model boundaries</a></li></ul></details><article>
+<p>A spacecraft moving through thermospheric gas can encounter a kinetic temperature much larger than a surface air temperature while receiving little collisional heat from that gas. Meanwhile, a small trace-gas concentration can strongly alter a particular wavelength's transmission. Both situations defeat the idea that temperature or abundance alone describes atmospheric influence.</p>
+<p>Follow an incoming beam through a column with number density $n(z)$, then ask how its absorption changes the temperature and electrical state of the material. The persistent objects are the gas profile, the radiation field, and the species-dependent interaction cross section. Each classification of atmospheric layers emphasizes a different part of that model.</p>
+<h2 id="composition-is-a-mixture-with-variable-and-trace-constituents-lecture-6-0525">Composition is a mixture, with variable and trace constituents <a href="https://www.youtube.com/watch?v=493kRhypV4M&amp;t=325s">Lecture 6, 05:25</a></h2>
+<p>The lower dry atmosphere is dominated by molecular nitrogen and oxygen, with argon and smaller constituents. Water vapor varies strongly across location and time. An aerosol is a suspended solid or liquid particle, not a gas molecule. Its size, composition, and optical properties can matter for cloud nucleation, radiation, chemistry, and health. Calling all aerosols beneficial or all aerosols pollution suppresses the distinctions needed for each problem.</p>
+<p>A <strong>mole fraction</strong> $x_i=N_i/\sum_jN_j$ counts particles or moles of a gas species relative to the mixture. A <strong>mass fraction</strong> $Y_i=m_i/\sum_jm_j$ weights species by mass. For molecular masses $M_i$, they obey $Y_i=x_iM_i/\sum_jx_jM_j$. Equal mole fractions need not mean equal mass fractions. Parts per million for an atmospheric gas usually mean a mole fraction multiplied by $10^6$; the convention must be stated.</p>
+<p>Present-day trace-gas concentrations should come from dated observations rather than be copied from an older course slide. <a href="https://www.gml.noaa.gov/ccgg/">NOAA's Global Monitoring Laboratory</a> maintains the relevant greenhouse-gas measurements. This edition does not treat a historical lecture value as a current measurement.</p>
+<p>Turbulent mixing can maintain approximately uniform mole fractions over a substantial lower-atmospheric region. At sufficiently high altitudes, molecular diffusion becomes comparatively important and species separate according to mass and temperature. A <strong>homosphere</strong> emphasizes strong compositional mixing; a <strong>heterosphere</strong> emphasizes separation. These names do not correspond exactly to the temperature-defined layer boundaries.</p>
+<h2 id="thermal-layers-describe-the-sign-of-a-temperature-gradient-lecture-7-0924">Thermal layers describe the sign of a temperature gradient <a href="https://www.youtube.com/watch?v=A7nD35zJsic&amp;t=564s">Lecture 7, 09:24</a></h2>
+<p>Let $T(z)$ be the local kinetic temperature and define lapse rate $\Gamma=-dT/dz$. A positive lapse rate means cooling with increasing altitude. The troposphere generally cools upward; the stratosphere generally warms upward over much of its depth; the mesosphere cools upward; the thermosphere warms upward toward an altitude-dependent upper value. The intervening pauses identify transition regions in the profile.</p>
+<p>These are typical structures, not immutable global altitude fences. Latitude, season, dynamics, composition, and solar conditions alter them. Most familiar weather occupies the troposphere, but a statement that all atmospheric weather ends at exactly 10 km is too strong. Tropopause height itself varies, and stratospheric dynamics has observable consequences.</p>
+<p>Temperature is not heat content per unit volume. For a monatomic ideal gas, translational internal-energy density is $u=(3/2)nk_BT$. Raising $T$ by a factor of ten while reducing $n$ by a factor of a million reduces this energy density by a factor of 100,000. Other internal degrees of freedom modify the heat capacity, but the dependence on number density remains central.</p>
+<p>The collision rate and energy transfer to a surface also depend on relative velocity, particle flux, accommodation, and the object's own radiation and motion. A fast spacecraft may experience substantial aerodynamic heating despite the low ambient density. Low gas energy density by itself is not a complete spacecraft heat balance.</p>
+<h2 id="electrical-layers-overlap-thermal-layers-lecture-8-0036">Electrical layers overlap thermal layers <a href="https://www.youtube.com/watch?v=DIQtNjUcSe8&amp;t=36s">Lecture 8, 00:36</a></h2>
+<p>An <strong>ionosphere</strong> is a region containing enough ions and electrons to have important electrical and radio-propagation properties. It is not a separate gaseous shell placed above all neutral matter. The ionized fraction may be small while charged particles still control conductivity and electromagnetic-wave response. Neutral and charged species coexist.</p>
+<p>Thermal, compositional, and electrical classifications ask different questions. The thermosphere is defined by a temperature trend. The ionosphere is characterized by charge populations and their response. The exobase concerns the transition toward collisionless particle motion. Their boundaries need not coincide, and none should be substituted for another merely because an introductory diagram stacks them together.</p>
+<p>The later ionosphere chapters develop density profiles rather than assigning a single electron density to the entire region. A charged-particle population also need not have one common temperature: electrons, ions, and neutrals may exchange energy too slowly to remain in thermal equilibrium. A multi-temperature description can therefore be necessary.</p>
+<h2 id="absorption-depends-on-cross-section-and-column-abundance-lecture-9-1008">Absorption depends on cross section and column abundance <a href="https://www.youtube.com/watch?v=YeWcLtpeBxk&amp;t=608s">Lecture 9, 10:08</a></h2>
+<p>For a narrow beam at a fixed wavelength, let $I$ be its intensity and $\sigma$ the absorption cross section of a species, in square metres per particle. Traversing a path increment $ds$ through number density $n$ removes a fraction $n\sigma ds$ of the beam in the independent-absorber approximation:</p>
+<p>$$dI=-n\sigma I\,ds,\qquad I(s)=I(0)e^{-\tau(s)},\qquad \tau=\int n\sigma\,ds.$$</p>
+<p>The dimensionless quantity $\tau$ is <strong>optical depth</strong>. With multiple absorbers the extinction coefficients add; scattering adds extinction of the direct beam while introducing radiation into other directions. The simple exponential by itself does not solve the diffuse radiation field.</p>
+<p>Transmission depends on $n\sigma$ integrated along the path. A trace gas with a strong cross section at a particular wavelength can dominate absorption there, while a much more abundant gas with a weak cross section has little effect. Wavelength-selective absorption is the reason a composition table alone cannot determine the vertical heating profile.</p>
+<p>Let the vertical absorber density be $n(z)=n_0e^{-z/H}$ with constant scale height $H$. For vertical incoming radiation and constant $\sigma$, the overhead optical depth is $\tau(z)=\sigma Hn(z)$. The local absorbed power per unit volume is proportional to $\sigma n(z)I_\infty e^{-\tau(z)}$. Because $\sigma n=\tau/H$, its height dependence is proportional to $\tau e^{-\tau}$. Differentiating with respect to $\tau$ gives $e^{-\tau}(1-\tau)$, so the maximum occurs at $\tau=1$.</p>
+<p>This result explains an interior deposition maximum: high up there are few absorbers; far down the beam has already been depleted. It requires an exponential absorber profile, constant cross section, and the specified beam geometry. An optical-depth-one maximum is not a theorem for every arbitrary atmospheric profile. Chapter 13 generalizes the same calculation to slant illumination and ion production.</p>
+<h2 id="shortwave-input-and-longwave-output-have-different-spectra-lecture-9-1943">Shortwave input and longwave output have different spectra <a href="https://www.youtube.com/watch?v=YeWcLtpeBxk&amp;t=1183s">Lecture 9, 19:43</a></h2>
+<p>A blackbody's spectral peak shifts approximately according to Wien's displacement law, $\lambda_{\max}T=b$, with $b\approx2.898\times10^{-3}\ \mathrm{m\,K}$. At 5800 K this wavelength is about $0.50\ \mu$m; at 255 K it is about $11.4\ \mu$m. These are peak locations for the wavelength-form spectrum. A peak defined per unit frequency is a different maximization and cannot be converted by merely relabeling its horizontal axis.</p>
+<p>Solar and terrestrial emission spectra have broad tails and some overlap. “Shortwave” and “longwave” are useful energy-budget categories, not perfectly disjoint physical substances. Absorption can excite molecular rotations and vibrations, dissociate a molecule, ionize it, or transfer energy through subsequent collisions. Whether absorbed energy becomes local sensible heat depends on competing processes.</p>
+<p>A minimal greenhouse model makes the surface–emission distinction explicit. Suppose a surface absorbs global mean solar power $F$, and an ideal atmospheric layer is transparent to sunlight but absorbs all surface infrared emission. The layer emits infrared equally upward and downward. Let surface and layer temperatures be $T_s$ and $T_a$. Steady budgets give</p>
+<p>$$F+\sigma T_a^4=\sigma T_s^4,\qquad \sigma T_s^4=2\sigma T_a^4.$$</p>
+<p>Combining gives $\sigma T_a^4=F$ and $T_s=2^{1/4}T_a$. With $F=238.175\ \mathrm{W\,m^{-2}}$, the layer temperature is about 254.6 K and the surface about 302.7 K. These are consequences of an intentionally extreme one-layer model, not a fit to Earth's surface temperature.</p>
+<p>The physical hinge is the upward-emission budget at the top and the additional downward infrared flux at the surface. A material greenhouse also suppresses convection by enclosing air; that mechanism should not be silently equated with planetary radiative transfer. Real atmospheres require spectral opacity, convection, clouds, and vertical structure. A one-layer result cannot determine their separate contributions.</p>
+<h2 id="a-vertical-profile-is-a-coupled-dynamical-outcome">A vertical profile is a coupled dynamical outcome</h2>
+<p>Return to the spacecraft and beam. Temperature alone does not specify collisional heating; species abundance alone does not specify optical absorption; ionization alone does not replace neutral dynamics. Each prediction requires the relevant transport coefficient, density, geometry, and timescale.</p>
+<p>For a layer with heat capacity per area $C_A$ in J m$^{-2}$ K$^{-1}$, a local linearized heat budget can be written $C_A\,d\delta T/dt=\delta F-\lambda_T\delta T$, where $\lambda_T$ is a positive radiative-restoring coefficient in W m$^{-2}$ K$^{-1}$. The relaxation timescale is $C_A/\lambda_T$. Equal forcing changes can produce different transient responses in layers with different heat capacities. This original model supplies a timescale that an equilibrium temperature calculation omits.</p>
+<p>The <a href="labs/ch02.py">chapter laboratory</a> checks Beer–Lambert transmission, locates the exponential-column deposition maximum, compares kinetic-energy densities, and verifies the one-layer energy budgets. Its fixed idealizations exclude scattering, spectral integration, and real atmospheric circulation.</p>
+<h2 id="six-worked-problems">Six worked problems</h2>
+<h3 id="exercise-1-equal-temperature-unequal-energy-density">Exercise 1: Equal temperature, unequal energy density</h3>
+<p>Two monatomic gases have the same temperature but number densities differing by $10^5$. Compare their translational energy densities.</p>
+<details>
+<summary>Worked solution</summary>
+<p>Since $u=3nk_BT/2$, the denser gas has $10^5$ times the energy per unit volume. Temperature describes energy per degree of freedom per particle; it does not count how many particles occupy the volume.</p>
+</details>
+<h3 id="exercise-2-an-optical-depth-check">Exercise 2: An optical-depth check</h3>
+<p>What fractions of a direct beam remain at optical depths zero, one, and three?</p>
+<details>
+<summary>Worked solution</summary>
+<p>Transmission is $e^{-\tau}$, giving 1, approximately 0.368, and approximately 0.0498. These are direct-beam fractions. Scattered light can still contribute to the total radiation field even where the unscattered beam is weak.</p>
+</details>
+<h3 id="exercise-3-trace-gas-leverage">Exercise 3: Trace-gas leverage</h3>
+<p>Species A is 100 times less abundant than B but has a cross section 1000 times greater at one wavelength. Which has the larger local absorption coefficient?</p>
+<details>
+<summary>Worked solution</summary>
+<p>The ratio is $(n_A\sigma_A)/(n_B\sigma_B)=1000/100=10$. A has ten times the absorption coefficient there. The conclusion is wavelength-specific and assumes the same path region and independent absorption.</p>
+</details>
+<h3 id="exercise-4-layer-labels">Exercise 4: Layer labels</h3>
+<p>Does identifying a gas as thermospheric establish that it is completely ionized?</p>
+<details>
+<summary>Worked solution</summary>
+<p>No. Thermospheric classification concerns a temperature profile. Ionization fraction is a separate state variable determined by production, loss, and transport. Neutrals and plasma can coexist in the same volume.</p>
+</details>
+<h3 id="exercise-5-a-model-greenhouse">Exercise 5: A model greenhouse</h3>
+<p>Derive the outgoing flux from the one-layer model and check that the surface does not create energy.</p>
+<details>
+<summary>Worked solution</summary>
+<p>The atmosphere emits $\sigma T_a^4=F$ upward to space and the same downward. The surface emits $2F$ after receiving $F$ of sunlight plus $F$ from the atmosphere. Its larger gross emission recycles energy internally; net outgoing flux remains $F$, equal to the external input.</p>
+</details>
+<h3 id="exercise-6-deposition-maximum">Exercise 6: Deposition maximum</h3>
+<p>Why does $\tau=1$ maximize absorption per volume in the exponential column but not follow from Beer–Lambert transmission alone?</p>
+<details>
+<summary>Worked solution</summary>
+<p>The local deposition is $n\sigma I$. The exponential profile makes $n\sigma=\tau/H$, reducing it to a constant times $\tau e^{-\tau}$. Without that relationship, differentiating with height also involves a different absorber gradient, so the maximum need not occur at unit optical depth.</p>
+</details>
+<h2 id="source-and-model-boundaries">Source and model boundaries</h2>
+<p>Lectures 6–9 provide composition, thermal and electrical classifications, radiation coupling, and greenhouse context. Selected timed spans were inspected. The exponential deposition calculation, one-layer energy balance, and relaxation model are original derivations under stated assumptions. Approximate layer descriptions do not certify exact heights or present-day trace-gas values.</p><details class="lab"><summary>Executable Python laboratory</summary><p><a href="labs/ch02.py">Download source</a>. Python 3.11+; standard library only.</p><pre><code>&quot;&quot;&quot;Direct transmission, deposition, and one-layer energy budgets.&quot;&quot;&quot;
+import json
+import math
+
+
+def main():
+    transmissions = [math.exp(-tau) for tau in (0, 1, 3)]
+    assert transmissions[0] == 1 and transmissions[2] &lt; 0.05
+    samples = [(i / 10000, (i / 10000) * math.exp(-i / 10000))
+               for i in range(1, 50001)]
+    peak, _ = max(samples, key=lambda point: point[1])
+    assert abs(peak - 1) &lt; 1e-8
+    sigma, flux = 5.670374419e-8, 238.175
+    layer = (flux / sigma) ** 0.25
+    surface = (2 * flux / sigma) ** 0.25
+    assert math.isclose(sigma * surface**4, 2 * sigma * layer**4)
+    assert math.isclose(flux + sigma * layer**4, sigma * surface**4)
+    energy_ratio = (1000 / 100) / 1e6
+    assert math.isclose(energy_ratio, 1e-5)
+    print(json.dumps(dict(transmission=transmissions,
+                          deposition_peak_optical_depth=peak,
+                          layer_temperature_K=layer,
+                          surface_temperature_K=surface,
+                          rare_hot_gas_energy_density_ratio=energy_ratio)))
+
+
+if __name__ == &#x27;__main__&#x27;:
+    main()
+</code></pre></details></article><div class="pager"><a rel="prev" href="ch01.html">Previous</a><a rel="next" href="ch03.html">Next</a></div><footer><p>Original study notes. Course and recordings: Prof. M. V. Sunil Krishna, IIT Roorkee / NPTEL.</p>
+<p><a href="source-map.html">Evidence and coverage</a> · <a href="https://github.com/az9713/nptel-atmospheric-space-sciences-notes">Source repository</a></p></footer></main></div></body></html>

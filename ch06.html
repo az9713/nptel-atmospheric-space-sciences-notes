@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Independent IIT Roorkee NPTEL study notes: 60 lectures, derivations, worked exercises, and executable laboratories.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'">
+<title>Humidity, saturation, and pseudoadiabatic ascent · Atmospheric and Space Sciences</title>
+<link rel="stylesheet" href="assets/reader.css"><script defer src="assets/math-config.js"></script>
+<script defer src="assets/mathjax-tex-svg.js"></script><script defer src="assets/reader.js"></script>
+</head><body><a class="skip" href="#main">Skip to content</a><div class="shell">
+<aside><a class="brand" href="index.html">Atmosphere <br>&amp; space</a><p>IIT Roorkee / NPTEL<br>Independent study edition</p>
+<button id="menu" aria-controls="navigation" aria-expanded="false">Contents</button>
+<nav id="navigation" aria-label="Study edition"><a href="index.html">Start and find a chapter</a><a href="source-map.html">Lecture and evidence map</a>
+<a href="study-guide.html">Study guide and notation</a><a href="laboratory.html">Interactive laboratories</a><a href="references.html">References and scope</a><a href="ch01.html" ><span>01</span> Solar energy and the making of an atmosphere</a><a href="ch02.html" ><span>02</span> Vertical structure and radiation coupling</a><a href="ch03.html" ><span>03</span> Forces in a rotating atmosphere</a><a href="ch04.html" ><span>04</span> Hydrostatic columns, thickness, and geopotential</a><a href="ch05.html" ><span>05</span> Thermodynamics of dry and moist air</a><a href="ch06.html" aria-current=page><span>06</span> Humidity, saturation, and pseudoadiabatic ascent</a><a href="ch07.html" ><span>07</span> Convection, cloud formation, and lifting</a><a href="ch08.html" ><span>08</span> Cloud morphology and fog</a><a href="ch09.html" ><span>09</span> Stability, buoyancy oscillations, and convection thresholds</a><a href="ch10.html" ><span>10</span> Precipitation processes and measurement</a><a href="ch11.html" ><span>11</span> Droplet activation and diffusional growth</a><a href="ch12.html" ><span>12</span> Ionospheric layers and reaction networks</a><a href="ch13.html" ><span>13</span> Chapman production and electron-density layers</a><a href="ch14.html" ><span>14</span> Hydrogen, plasma screening, and Debye potential</a><a href="ch15.html" ><span>15</span> Single-particle motion and electric drift</a><a href="ch16.html" ><span>16</span> Magnetic gradients, curvature, and ring current</a><a href="ch17.html" ><span>17</span> Magnetic mirrors and loss cones</a><a href="ch18.html" ><span>18</span> Airglow, aurora, and optical inference</a></nav>
+</aside><main id="main"><p class="meta">Chapter 6 / Lectures <a href="https://www.youtube.com/watch?v=W6F15kMISiU">23</a>, <a href="https://www.youtube.com/watch?v=rMO3o8AOQoc">24</a>, <a href="https://www.youtube.com/watch?v=XdoW_7_pD2M">25</a></p><h1>Humidity, saturation, and pseudoadiabatic ascent</h1><div class="objectives"><strong>What you will learn</strong><ul><li>Convert consistently among humidity variables</li><li>Derive the temperature sensitivity of saturation</li><li>Distinguish reversible moist ascent from precipitation fallout</li></ul><p><strong>Prerequisites:</strong> Chapter 5, partial pressures, and latent heat.</p></div><div class="toolbar"><button id="solutions">Open solutions and code</button><button id="print">Print / save PDF</button><a href="chapters/ch06.md">Editable notes</a></div><details class="toc"><summary>In this chapter</summary><ul><li><a href="#mixing-ratio-specific-humidity-and-relative-humidity-differ-lecture-23-0726">Mixing ratio, specific humidity, and relative humidity differ Lecture 23, 07:26</a></li><li><a href="#saturation-pressure-follows-a-phase-equilibrium-constraint-lecture-23-1427">Saturation pressure follows a phase-equilibrium constraint Lecture 23, 14:27</a></li><li><a href="#dew-point-is-an-inverse-saturation-calculation-lecture-24-0713">Dew point is an inverse saturation calculation Lecture 24, 07:13</a></li><li><a href="#latent-heat-changes-the-parcel-path-after-condensation-lecture-25-0037">Latent heat changes the parcel path after condensation Lecture 25, 00:37</a></li><li><a href="#equivalent-potential-temperature-needs-a-process-convention-lecture-25-2337">Equivalent potential temperature needs a process convention Lecture 25, 23:37</a></li><li><a href="#six-worked-problems">Six worked problems</a></li><li><a href="#source-and-model-boundaries">Source and model boundaries</a></li></ul></details><article>
+<p>A parcel can reach saturation without receiving a single extra water molecule. Cooling lowers the equilibrium vapor pressure. Conversely, warming a humid parcel can lower its relative humidity without removing vapor. A weather calculation must therefore track water amount and thermodynamic state separately.</p>
+<p>Use a parcel at $T=293.15$ K, $p=100000$ Pa, and vapor pressure $e=1000$ Pa as a running example. The approximate saturation model below gives $e_s\approx2365$ Pa at that temperature, so its relative humidity is about 42%. We will calculate its mass-based humidity, dew point, and the change in its ascent path after condensation begins. The model uses a constant latent heat and is an instructional approximation, not a precision humidity standard.</p>
+<h2 id="mixing-ratio-specific-humidity-and-relative-humidity-differ-lecture-23-0726">Mixing ratio, specific humidity, and relative humidity differ <a href="https://www.youtube.com/watch?v=W6F15kMISiU&amp;t=446s">Lecture 23, 07:26</a></h2>
+<p>Let dry-air and vapor masses be $m_d$ and $m_v$. The mixing ratio $r=m_v/m_d$ and specific humidity $q_v=m_v/(m_d+m_v)$ measure water mass with different denominators. Dalton's law and the ideal component equations give</p>
+<p>$$r=\epsilon\frac{e}{p-e},\qquad q_v=\frac{r}{1+r},\qquad \epsilon=R_d/R_v.$$</p>
+<p>At the opening state, $r\approx0.00628$ kg kg$^{-1}$, or 6.28 g per kg dry air, and $q_v\approx0.00624$ kg kg$^{-1}$. These are water-amount variables. They remain fixed for an unmixed, unsaturated parcel with no water source or sink.</p>
+<p>Let $e_s(T)$ be equilibrium vapor pressure above a flat surface of pure liquid water. Define saturation ratio $S=e/e_s(T)$ and <strong>relative humidity</strong> $\mathrm{RH}=100S$ percent. The saturation mixing ratio at total pressure $p$ is</p>
+<p>$$r_s(T,p)=\epsilon\frac{e_s(T)}{p-e_s(T)}.$$</p>
+<p>Only when $e,e_s\ll p$ is $r/r_s\approx e/e_s$. Their exact ratio includes a pressure-denominator correction. A humidity calculation should specify whether its saturation reference is liquid water or ice. The two equilibrium vapor pressures differ below freezing, enabling vapor transfer from supercooled water droplets to ice in a mixed-phase cloud.</p>
+<p>The phrase “air holds water” is a shorthand that can mislead. Saturation is an equilibrium between phases at specified temperature and pressure, not a fixed storage capacity of nitrogen and oxygen. Supersaturation, $S&gt;1$, is physically possible when cooling outpaces condensation or when a nucleation barrier delays phase change.</p>
+<h2 id="saturation-pressure-follows-a-phase-equilibrium-constraint-lecture-23-1427">Saturation pressure follows a phase-equilibrium constraint <a href="https://www.youtube.com/watch?v=W6F15kMISiU&amp;t=867s">Lecture 23, 14:27</a></h2>
+<p>At liquid–vapor equilibrium, the two phases have equal specific Gibbs free energy. Along the coexistence curve, their differentials satisfy $-s_l\,dT+\alpha_l\,de_s=-s_v\,dT+\alpha_v\,de_s$. Here $s_l,s_v$ are specific entropies and $\alpha_l,\alpha_v$ specific volumes. Rearranging and using latent heat $L_v=T(s_v-s_l)$ gives the Clapeyron relation</p>
+<p>$$\frac{de_s}{dT}=\frac{L_v}{T(\alpha_v-\alpha_l)}.$$</p>
+<p>Approximate vapor as ideal, $\alpha_v=R_vT/e_s$, and neglect liquid specific volume compared with vapor. Then</p>
+<p>$$\frac{d\ln e_s}{dT}=\frac{L_v}{R_vT^2}.$$</p>
+<p>The crucial assumptions are phase equilibrium, a chosen phase pair, ideal vapor, and the specific-volume approximation. A constant $L_v$ additionally permits the integrated expression</p>
+<p>$$e_s(T)=e_{s0}\exp\left[\frac{L_v}{R_v}\left(\frac1{T_0}-\frac1T\right)\right].$$</p>
+<p>Use $e_{s0}=611.2$ Pa at $T_0=273.15$ K, $R_v=461.5$ J kg$^{-1}$ K$^{-1}$, and $L_v=2.5\times10^6$ J kg$^{-1}$. This fixed-latent-heat approximation gives about 2365 Pa at 293.15 K. At 300 K its logarithmic temperature sensitivity is about $0.0602\ \mathrm{K^{-1}}$, or 6.0% per kelvin for a small change.</p>
+<p>That sensitivity is not a universal statement that actual atmospheric vapor must increase by that percentage. Actual humidity depends on moisture supply, transport, and condensation. <a href="https://courses.ems.psu.edu/meteo300/book/export/html/2">Penn State's Clausius–Clapeyron section</a> gives the same equilibrium derivative; the distinction between equilibrium capacity and actual vapor is essential when interpreting it.</p>
+<h2 id="dew-point-is-an-inverse-saturation-calculation-lecture-24-0713">Dew point is an inverse saturation calculation <a href="https://www.youtube.com/watch?v=rMO3o8AOQoc&amp;t=433s">Lecture 24, 07:13</a></h2>
+<p>The <strong>dew-point temperature</strong> $T_d$ satisfies $e_s(T_d)=e$ using the liquid-water reference. Under the constant-latent-heat approximation,</p>
+<p>$$\frac1{T_d}=\frac1{T_0}-\frac{R_v}{L_v}\ln\frac{e}{e_{s0}}.$$</p>
+<p>For $e=1000$ Pa, this gives $T_d\approx280.1$ K, about 7°C. Cooling the opening parcel at fixed pressure without changing vapor mass brings its temperature to that value when it reaches saturation. The <strong>frost point</strong> instead uses saturation over ice; substituting a liquid-water formula below freezing without qualification mixes reference phases.</p>
+<p>During unsaturated ascent at fixed mixing ratio, vapor pressure falls as total pressure falls because $e=rp/(\epsilon+r)$. Dew point therefore also falls. A surface dew point is not a conserved parcel temperature along ascent. The parcel temperature generally falls faster, so the two can meet at the lifting condensation level developed in Chapter 7.</p>
+<h2 id="latent-heat-changes-the-parcel-path-after-condensation-lecture-25-0037">Latent heat changes the parcel path after condensation <a href="https://www.youtube.com/watch?v=XdoW_7_pD2M&amp;t=37s">Lecture 25, 00:37</a></h2>
+<p>When vapor condenses, its latent enthalpy difference is released into the remaining material and environment according to the system budget. A rising saturated parcel typically cools more slowly than an otherwise comparable unsaturated parcel. It need not become warmer than it was before rising: latent release partially offsets expansion cooling.</p>
+<p>A <strong>reversible moist adiabat</strong> retains condensate in the parcel. A <strong>pseudoadiabatic</strong> model removes newly formed condensate immediately, so the retained parcel is open to water mass. No heat is externally supplied, but enthalpy leaves with precipitation. Treating both paths as the same closed reversible system conceals their different heat capacities, loading, and entropy budgets.</p>
+<p>For a dilute-water, saturated parcel with constant dry-air heat capacity, negligible condensate loading, ideal gas, and immediate fallout, a useful approximate first-law form per unit dry-air mass is</p>
+<p>$$c_{pd}\,dT-\frac{R_dT}{p}\,dp=-L_v\,dr_s.$$</p>
+<p>Condensation has $dr_s&lt;0$, making the right side positive. To expose the lapse-rate dependence, use $r_s\approx\epsilon e_s/p$, so</p>
+<p>$$dr_s\approx r_s\left[\frac{L_v}{R_vT^2}\,dT-\frac{dp}{p}\right].$$</p>
+<p>Substitute into the energy equation, collect $dT$ and $dp$, and use the dry-density hydrostatic approximation $dp/p\approx-g\,dz/(R_dT)$. The result is</p>
+<p>$$\Gamma_m\equiv-\frac{dT}{dz}\approx
+g\frac{1+L_vr_s/(R_dT)}{c_{pd}+L_v^2r_s/(R_vT^2)}.$$</p>
+<p>Both numerator and denominator contain latent-heat corrections, so keeping only a heating slogan misses the actual dependence. As $r_s\to0$, the formula tends to $g/c_{pd}=\Gamma_d$. In warm saturated air the denominator correction is large, lowering the lapse rate. As air becomes colder and drier, the moist rate approaches the dry rate. A universal fixed value of 6 K km$^{-1}$ is therefore inappropriate outside a rough illustrative example.</p>
+<p>For a teaching saturation mixing ratio $r_s=0.010$ kg kg$^{-1}$ at 280 K, the formula gives about 4.71 K km$^{-1}$ with the stated constants. Since $r_s$ itself depends on $T$ and $p$, a vertical path must update it as the parcel moves. The expression is a reduced pseudoadiabatic model; accurate calculations retain additional moist heat-capacity and composition terms and use temperature-dependent latent heat.</p>
+<h2 id="equivalent-potential-temperature-needs-a-process-convention-lecture-25-2337">Equivalent potential temperature needs a process convention <a href="https://www.youtube.com/watch?v=XdoW_7_pD2M&amp;t=1417s">Lecture 25, 23:37</a></h2>
+<p>One approximate way to summarize a parcel's latent and sensible contributions is</p>
+<p>$$\theta_e\approx\theta\exp\left(\frac{L_vr}{c_{pd}T_L}\right),$$</p>
+<p>where $\theta$ is dry potential temperature and $T_L$ is a characteristic temperature near condensation onset. The form follows by integrating an approximate relation $c_{pd}d\ln\theta\approx-(L_v/T)dr$ and treating the relevant temperature as nearly constant over the latent conversion. It is an approximation with a stated path, not a universal exact entropy formula for every moist mixture.</p>
+<p>Using total vapor at the initial state, retained condensate, or a saturation value in different places can define different approximate quantities. Operational formulas specify their conventions more carefully. An exponential expression is not automatically conserved through mixing, radiation, fallout, and composition changes. The chapter uses $\theta_e$ for conceptual comparison and bases quantitative ascent checks on the explicit differential model.</p>
+<p>The <a href="labs/ch06.py">laboratory</a> converts among humidity variables, inverts the saturation model to recover dew point, checks the Clausius–Clapeyron derivative numerically, and verifies the dry limit and latent-heat reduction of $\Gamma_m$. It is a deterministic model check with no observations or network effects.</p>
+<h2 id="six-worked-problems">Six worked problems</h2>
+<h3 id="exercise-1-relative-humidity-after-warming">Exercise 1: Relative humidity after warming</h3>
+<p>At constant pressure and unchanged vapor amount, does increasing temperature generally increase or decrease relative humidity?</p>
+<details>
+<summary>Worked solution</summary>
+<p>Vapor pressure stays fixed for this gas-mixture constraint, while $e_s(T)$ increases. Thus $S=e/e_s$ decreases. The amount of water has not fallen; the equilibrium reference has changed. If pressure or water mass also changes, they must be included separately.</p>
+</details>
+<h3 id="exercise-2-pressure-dependence">Exercise 2: Pressure dependence</h3>
+<p>At fixed temperature, why does saturation mixing ratio increase as total pressure decreases, within $p&gt;e_s$?</p>
+<details>
+<summary>Worked solution</summary>
+<p>$r_s=\epsilon e_s/(p-e_s)$ has a fixed numerator and a decreasing positive denominator. Its derivative with respect to $p$ is negative. This is a mass-ratio statement; saturation vapor pressure itself is approximately a function of temperature for the specified flat phase equilibrium.</p>
+</details>
+<h3 id="exercise-3-supersaturation">Exercise 3: Supersaturation</h3>
+<p>Is a relative humidity of 101% logically impossible?</p>
+<details>
+<summary>Worked solution</summary>
+<p>No. It means $e=1.01e_s$ relative to the specified phase reference. The state is supersaturated and can drive condensation, but finite nucleation and growth rates permit such departures from equilibrium. Saturation is not an absolute ceiling imposed instantaneously.</p>
+</details>
+<h3 id="exercise-4-a-derivative-estimate">Exercise 4: A derivative estimate</h3>
+<p>Use the constant-latent-heat model to estimate the small-change fractional rise of $e_s$ for a 2 K warming at 300 K.</p>
+<details>
+<summary>Worked solution</summary>
+<p>$d\ln e_s\approx[L_v/(R_vT^2)]dT\approx0.0602\times2=0.1204$. The first-order fractional estimate is about 12%; exponentiating the logarithmic approximation gives about 12.8%. A finite calculation should use the integrated formula and acknowledge constant-$L_v$ error.</p>
+</details>
+<h3 id="exercise-5-the-dry-limit">Exercise 5: The dry limit</h3>
+<p>Check the saturated-lapse expression as $r_s\to0$.</p>
+<details>
+<summary>Worked solution</summary>
+<p>Both water-dependent terms vanish, leaving $\Gamma_m\to g/c_{pd}$. A candidate moist formula that does not recover the dry limit under this model is inconsistent. Passing this limit alone does not establish accuracy at large humidity.</p>
+</details>
+<h3 id="exercise-6-condensate-fallout">Exercise 6: Condensate fallout</h3>
+<p>Why cannot the retained parcel in pseudoadiabatic ascent be treated as closed to matter?</p>
+<details>
+<summary>Worked solution</summary>
+<p>New liquid or ice leaves as precipitation, carrying water mass and enthalpy across the boundary. Dry-air mass can remain fixed while total parcel mass changes. Its budget must account for the outgoing material even when no external heat is supplied.</p>
+</details>
+<h2 id="source-and-model-boundaries">Source and model boundaries</h2>
+<p>Lectures 23–25 supply humidity variables, saturation, dew and frost points, latent heat, pseudoadiabatic ascent, and equivalent potential temperature. Inspected spans motivate the sequence. The coexistence derivation and numerical examples are original; approximate formulas are labeled locally. The text does not reproduce claims that supersaturation is impossible or that every saturated parcel cools at one fixed rate.</p><details class="lab"><summary>Executable Python laboratory</summary><p><a href="labs/ch06.py">Download source</a>. Python 3.11+; standard library only.</p><pre><code>&quot;&quot;&quot;Humidity and dilute pseudoadiabatic model checks.&quot;&quot;&quot;
+import json
+import math
+
+
+def saturation(temperature):
+    return 611.2 * math.exp(2.5e6 / 461.5 * (1 / 273.15 - 1 / temperature))
+
+
+def moist_lapse(temperature, mixing):
+    return 9.81 * (1 + 2.5e6 * mixing / (287 * temperature)) / (
+        1004 + 2.5e6**2 * mixing / (461.5 * temperature**2))
+
+
+def main():
+    temperature, pressure, vapor = 293.15, 100000.0, 1000.0
+    mixing = (287 / 461.5) * vapor / (pressure - vapor)
+    recovered = mixing * pressure / (287 / 461.5 + mixing)
+    assert math.isclose(recovered, vapor)
+    dewpoint = 1 / (1 / 273.15 - 461.5 / 2.5e6 * math.log(vapor / 611.2))
+    assert math.isclose(saturation(dewpoint), vapor, rel_tol=1e-13)
+    increment = 0.001
+    derivative = (math.log(saturation(300 + increment))
+                  - math.log(saturation(300 - increment))) / (2 * increment)
+    assert math.isclose(derivative, 2.5e6 / (461.5 * 300**2), rel_tol=1e-9)
+    assert math.isclose(moist_lapse(280, 0), 9.81 / 1004)
+    assert 0 &lt; moist_lapse(280, 0.010) &lt; moist_lapse(280, 0)
+    print(json.dumps(dict(saturation_293K_Pa=saturation(temperature),
+                          relative_humidity_percent=100 * vapor / saturation(temperature),
+                          mixing_ratio_g_kg=1000 * mixing,
+                          dewpoint_K=dewpoint,
+                          saturation_log_derivative_K_inverse=derivative,
+                          moist_lapse_K_km=1000 * moist_lapse(280, 0.010))))
+
+
+if __name__ == &#x27;__main__&#x27;:
+    main()
+</code></pre></details></article><div class="pager"><a rel="prev" href="ch05.html">Previous</a><a rel="next" href="ch07.html">Next</a></div><footer><p>Original study notes. Course and recordings: Prof. M. V. Sunil Krishna, IIT Roorkee / NPTEL.</p>
+<p><a href="source-map.html">Evidence and coverage</a> · <a href="https://github.com/az9713/nptel-atmospheric-space-sciences-notes">Source repository</a></p></footer></main></div></body></html>

@@ -1,0 +1,185 @@
+[
+  {
+    "url": "https://astrobiology.nasa.gov/news/clues-to-oxygen-on-earth-before-the-great-oxidation-event/",
+    "retrieved_utc": "2026-11-27T07:31:15.095360+00:00",
+    "status": 200,
+    "final_url": "https://astrobiology.nasa.gov/news/clues-to-oxygen-on-earth-before-the-great-oxidation-event/",
+    "sha256": "e01b374ebfc327de0823900671cb517caba12b127e55ec54b5fffcb2b78f9760",
+    "title": "Clues to Oxygen on Earth before the Great Oxidation Event | News | Astrobiology"
+  },
+  {
+    "url": "https://cloudatlas.wmo.int/en/clouds-genera.html",
+    "retrieved_utc": "2026-11-27T07:31:15.095880+00:00",
+    "status": 200,
+    "final_url": "https://cloudatlas.wmo.int/en/clouds-genera.html",
+    "sha256": "1d33ef81e10c59a04c82fcba0dbbb625b1cdbfa15bdd2858b34d2f722639ce91",
+    "title": "Genera | International Cloud Atlas"
+  },
+  {
+    "url": "https://cloudatlas.wmo.int/en/home.html",
+    "retrieved_utc": "2026-11-27T07:31:15.096393+00:00",
+    "status": 200,
+    "final_url": "https://cloudatlas.wmo.int/en/home.html",
+    "sha256": "b48562f01c52d64ac468193cee82c5a9c01c152b25bab6b7efd26b7f1df42d5a",
+    "title": "Home | International Cloud Atlas"
+  },
+  {
+    "url": "https://courses.ems.psu.edu/meteo300/book/export/html/2",
+    "retrieved_utc": "2026-11-27T07:31:15.096748+00:00",
+    "status": 200,
+    "final_url": "https://courses.ems.psu.edu/meteo300/book/export/html/2",
+    "sha256": "1d5feae1914f5edd64eabec01a3c88e79bc54cd2c7514ff9b134e56f5d63d96c",
+    "title": "METEO 300: Fundamentals of Atmospheric Science"
+  },
+  {
+    "url": "https://courses.ems.psu.edu/meteo300/book/export/html/6",
+    "retrieved_utc": "2026-11-27T07:31:15.136989+00:00",
+    "status": 200,
+    "final_url": "https://courses.ems.psu.edu/meteo300/book/export/html/6",
+    "sha256": "845c4ba24f3b937edb3d23f83d1bcdbbcfb8a17171d91fb09cff7ab07f9bc698",
+    "title": "Lesson 2: Thermodynamics"
+  },
+  {
+    "url": "https://courses.ems.psu.edu/meteo300/node/538",
+    "retrieved_utc": "2026-11-27T07:31:15.654333+00:00",
+    "status": 200,
+    "final_url": "https://courses.ems.psu.edu/meteo300/node/538",
+    "sha256": "56d38b205530201f8e949385f1a505a554c0f7f0394270e755c0824669362e7e",
+    "title": "5.2 What are the requirements for forming a cloud drop? | METEO 300: Fundamentals of Atmospheric Science"
+  },
+  {
+    "url": "https://farside.ph.utexas.edu/teaching/plasma/Plasma/node15.html",
+    "retrieved_utc": "2026-11-27T07:31:15.813574+00:00",
+    "status": 200,
+    "final_url": "https://farside.ph.utexas.edu/teaching/plasma/Plasma/node15.html",
+    "sha256": "86d0ece79bacedb214ecdc321ad29fb4ac95c7527822d03117396615113fbdca",
+    "title": "Motion in Uniform Fields"
+  },
+  {
+    "url": "https://farside.ph.utexas.edu/teaching/plasma/Plasmahtml/node23.html",
+    "retrieved_utc": "2026-11-27T07:31:15.833593+00:00",
+    "status": 200,
+    "final_url": "https://farside.ph.utexas.edu/teaching/plasma/Plasmahtml/node23.html",
+    "sha256": "c6a00969d14d2c45ce0c7b3293be1f96d10ae5b64c09dd03c80ccdf1a7c27912",
+    "title": "Magnetic Mirrors"
+  },
+  {
+    "url": "https://farside.ph.utexas.edu/teaching/plasma/lectures/index.html",
+    "retrieved_utc": "2026-11-27T07:31:16.205305+00:00",
+    "status": 200,
+    "final_url": "https://farside.ph.utexas.edu/teaching/plasma/lectures/index.html",
+    "sha256": "8c35265e94c1863a114d667abca176be003cd2a7d8d81188dfdc307445b7c374",
+    "title": "Plasma Physics"
+  },
+  {
+    "url": "https://farside.ph.utexas.edu/teaching/plasma/lectures/node7.html",
+    "retrieved_utc": "2026-11-27T07:31:16.300919+00:00",
+    "status": 200,
+    "final_url": "https://farside.ph.utexas.edu/teaching/plasma/lectures/node7.html",
+    "sha256": "f2cdfa7e7f2308222939ca3b1eb19ddf4a0a994e3a16c8bc0e69f4064c6b7f95",
+    "title": "Debye Shielding"
+  },
+  {
+    "url": "https://farside.ph.utexas.edu/teaching/plasma/lectures1/node19.html",
+    "retrieved_utc": "2026-11-27T07:31:16.508658+00:00",
+    "status": 200,
+    "final_url": "https://farside.ph.utexas.edu/teaching/plasma/lectures1/node19.html",
+    "sha256": "44129b31da034b0296d4899de7d314a1b5e76b6e6db5c90cbff1a9bd6c91b779",
+    "title": "Magnetic Drifts"
+  },
+  {
+    "url": "https://heliophysics.ucar.edu/sites/default/files/heliophysics/resources/presentations/2014_Lab_4.pdf",
+    "retrieved_utc": "2026-11-27T07:31:16.567119+00:00",
+    "status": 200,
+    "final_url": "https://heliophysics.ucar.edu/sites/default/files/heliophysics/resources/presentations/2014_Lab_4.pdf",
+    "sha256": "7ba4d6c1c0c864e06f872edc75cb770db854fc1613c5800d10bb354db8ac34e1"
+  },
+  {
+    "url": "https://personal.ems.psu.edu/~brune/m300f99/m300l4.html",
+    "retrieved_utc": "2026-11-27T07:31:16.803973+00:00",
+    "status": 200,
+    "final_url": "https://personal.ems.psu.edu/~brune/m300f99/m300l4.html",
+    "sha256": "a8862a784aa579568675d4f6bea715104b5b29a3e2346fd4da0c85241ed5ad48",
+    "title": "m300l4"
+  },
+  {
+    "url": "https://public.wmo.int/content/wmo-statement-weather-modification",
+    "retrieved_utc": "2026-11-27T07:31:17.165597+00:00",
+    "status": 200,
+    "final_url": "https://public.wmo.int/content/wmo-statement-weather-modification",
+    "sha256": "02f57fbe7439059bfcd6c8f32a6b6aed2169233338a1cbcf3c18feafd53461a1",
+    "title": "WMO Statement on Weather Modification"
+  },
+  {
+    "url": "https://scied.ucar.edu/learning-zone/atmosphere/ionosphere",
+    "retrieved_utc": "2026-11-27T07:31:17.200027+00:00",
+    "status": 200,
+    "final_url": "https://scied.ucar.edu/learning-zone/atmosphere/ionosphere",
+    "sha256": "653dc7c9e2030bcb2c459bd8a42505c1906503065ce3d5379e4d268af6959898",
+    "title": "The Ionosphere | Center for Science Education"
+  },
+  {
+    "url": "https://science.nasa.gov/learn/heat/big-ideas/big-idea-3-2/",
+    "retrieved_utc": "2026-11-27T07:31:17.431663+00:00",
+    "status": 200,
+    "final_url": "https://science.nasa.gov/learn/heat/big-ideas/big-idea-3-2/",
+    "sha256": "d042992eab8a66238916d1298a8821808e3a89f25ebf3cc4701a1365508d3daf",
+    "title": "Heliophysics Big Idea 3.2 - NASA Science"
+  },
+  {
+    "url": "https://sws.bom.gov.au/Educational/5/2/2",
+    "retrieved_utc": "2026-11-27T07:31:17.843974+00:00",
+    "status": 200,
+    "final_url": "https://sws.bom.gov.au/Educational/5/2/2",
+    "sha256": "b87ae46289b8010f36f3b773a5efd1f81016bc5a0437a85e56a3d33f5a160166",
+    "title": "SWS - Other Topics - Introduction to HF Radio Propagation"
+  },
+  {
+    "url": "https://www.gml.noaa.gov/ccgg/",
+    "retrieved_utc": "2026-11-27T07:31:17.902618+00:00",
+    "status": 200,
+    "final_url": "https://www.gml.noaa.gov/ccgg/",
+    "sha256": "fb402f238fbdbc975c52968bec51d795552e4e7d2680b1037cf8ae99397d9fe2",
+    "title": "Carbon Cycle Greenhouse Gases - NOAA Global Monitoring Laboratory"
+  },
+  {
+    "url": "https://www.iitr.ac.in/elc/courses_jan-apr_2023.html",
+    "retrieved_utc": "2026-11-27T07:31:18.276102+00:00",
+    "status": 200,
+    "final_url": "https://www.iitr.ac.in/elc/courses_jan-apr_2023.html",
+    "sha256": "b8eb076b68691e4be1efeb3cb8deda4665ba8c6c40da9addad12337280df328f",
+    "title": "E-Learning Centre IIT Roorkee"
+  },
+  {
+    "url": "https://www.nasa.gov/solar-system/why-nasa-watches-airglow-the-colors-of-the-upper-atmospheric-wind/",
+    "retrieved_utc": "2026-11-27T07:31:18.904096+00:00",
+    "status": 200,
+    "final_url": "https://www.nasa.gov/solar-system/why-nasa-watches-airglow-the-colors-of-the-upper-atmospheric-wind/",
+    "sha256": "ec08ac5cff7bff3554aad9679087fd073ff8f566bcf607eea492e2c8039b187d",
+    "title": "Why NASA Watches Airglow, the Colors of the (Upper Atmospheric) Wind - NASA"
+  },
+  {
+    "url": "https://www.spaceweather.gov/content/aurora-tutorial",
+    "retrieved_utc": "2026-11-27T07:31:18.904537+00:00",
+    "status": 200,
+    "final_url": "https://www.spaceweather.gov/content/aurora-tutorial",
+    "sha256": "cba0d4242b27ee1ff1a0f72bc83197b952fcdff643c69af443193069201b7fa2",
+    "title": "Aurora Tutorial | NOAA / NWS Space Weather Prediction Center"
+  },
+  {
+    "url": "https://www.star.nesdis.noaa.gov/portfolio/detail_Visibility.php",
+    "retrieved_utc": "2026-11-27T07:31:19.045886+00:00",
+    "status": 200,
+    "final_url": "https://www.star.nesdis.noaa.gov/portfolio/detail_Visibility.php",
+    "sha256": "4f436bc3c0a9f117f2259f8e7660844d380496762fe0c4a35434a11288fe1b37",
+    "title": "Product Overview - Visibility - STAR Product Catalog"
+  },
+  {
+    "url": "https://www.weather.gov/iwx/wsr_88d",
+    "retrieved_utc": "2026-11-27T07:31:19.787971+00:00",
+    "status": 200,
+    "final_url": "https://www.weather.gov/iwx/wsr_88d",
+    "sha256": "e9ff73461eb7941a546f1f013a7468dc4f65a8b991addec412db658c85e0a1c4",
+    "title": "About our WSR 88-D Radar"
+  }
+]

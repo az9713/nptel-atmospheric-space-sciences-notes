@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Independent IIT Roorkee NPTEL study notes: 60 lectures, derivations, worked exercises, and executable laboratories.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'">
+<title>Hydrogen, plasma screening, and Debye potential · Atmospheric and Space Sciences</title>
+<link rel="stylesheet" href="assets/reader.css"><script defer src="assets/math-config.js"></script>
+<script defer src="assets/mathjax-tex-svg.js"></script><script defer src="assets/reader.js"></script>
+</head><body><a class="skip" href="#main">Skip to content</a><div class="shell">
+<aside><a class="brand" href="index.html">Atmosphere <br>&amp; space</a><p>IIT Roorkee / NPTEL<br>Independent study edition</p>
+<button id="menu" aria-controls="navigation" aria-expanded="false">Contents</button>
+<nav id="navigation" aria-label="Study edition"><a href="index.html">Start and find a chapter</a><a href="source-map.html">Lecture and evidence map</a>
+<a href="study-guide.html">Study guide and notation</a><a href="laboratory.html">Interactive laboratories</a><a href="references.html">References and scope</a><a href="ch01.html" ><span>01</span> Solar energy and the making of an atmosphere</a><a href="ch02.html" ><span>02</span> Vertical structure and radiation coupling</a><a href="ch03.html" ><span>03</span> Forces in a rotating atmosphere</a><a href="ch04.html" ><span>04</span> Hydrostatic columns, thickness, and geopotential</a><a href="ch05.html" ><span>05</span> Thermodynamics of dry and moist air</a><a href="ch06.html" ><span>06</span> Humidity, saturation, and pseudoadiabatic ascent</a><a href="ch07.html" ><span>07</span> Convection, cloud formation, and lifting</a><a href="ch08.html" ><span>08</span> Cloud morphology and fog</a><a href="ch09.html" ><span>09</span> Stability, buoyancy oscillations, and convection thresholds</a><a href="ch10.html" ><span>10</span> Precipitation processes and measurement</a><a href="ch11.html" ><span>11</span> Droplet activation and diffusional growth</a><a href="ch12.html" ><span>12</span> Ionospheric layers and reaction networks</a><a href="ch13.html" ><span>13</span> Chapman production and electron-density layers</a><a href="ch14.html" aria-current=page><span>14</span> Hydrogen, plasma screening, and Debye potential</a><a href="ch15.html" ><span>15</span> Single-particle motion and electric drift</a><a href="ch16.html" ><span>16</span> Magnetic gradients, curvature, and ring current</a><a href="ch17.html" ><span>17</span> Magnetic mirrors and loss cones</a><a href="ch18.html" ><span>18</span> Airglow, aurora, and optical inference</a></nav>
+</aside><main id="main"><p class="meta">Chapter 14 / Lectures <a href="https://www.youtube.com/watch?v=0VpjyG323io">47</a>, <a href="https://www.youtube.com/watch?v=XiQXcaXFqoU">48</a>, <a href="https://www.youtube.com/watch?v=eSQBiaCIH3s">49</a>, <a href="https://www.youtube.com/watch?v=d7HIBrb8Mqg">50</a></p><h1>Hydrogen, plasma screening, and Debye potential</h1><div class="objectives"><strong>What you will learn</strong><ul><li>Relate hydrogen scale height to composition and escape</li><li>Derive linear electrostatic screening</li><li>Check the kinetic and collective conditions for plasma approximations</li></ul><p><strong>Prerequisites:</strong> Chapter 12, Poisson&#x27;s equation, and Boltzmann factors.</p></div><div class="toolbar"><button id="solutions">Open solutions and code</button><button id="print">Print / save PDF</button><a href="chapters/ch14.md">Editable notes</a></div><details class="toc"><summary>In this chapter</summary><ul><li><a href="#a-two-stage-reaction-can-control-electron-lifetime-lecture-47-1513">A two-stage reaction can control electron lifetime Lecture 47, 15:13</a></li><li><a href="#lighter-species-have-larger-neutral-scale-heights-an-extension">Lighter species have larger neutral scale heights: an extension</a></li><li><a href="#a-positive-test-charge-attracts-electrons-lecture-48-2223">A positive test charge attracts electrons Lecture 48, 22:23</a></li><li><a href="#poissons-equation-gives-a-screening-length-lecture-49-1815">Poisson&#x27;s equation gives a screening length Lecture 49, 18:15</a></li><li><a href="#collective-screening-requires-enough-particles-and-enough-time-lecture-50-3235">Collective screening requires enough particles and enough time Lecture 50, 32:35</a></li><li><a href="#plasma-oscillations-supply-a-response-frequency-lecture-50-4152">Plasma oscillations supply a response frequency Lecture 50, 41:52</a></li><li><a href="#six-worked-problems">Six worked problems</a></li><li><a href="#source-and-model-boundaries">Source and model boundaries</a></li></ul></details><article>
+<p>A plasma can remain nearly neutral over macroscopic distances while supporting electric fields, chemistry, and collective oscillations. The right description depends on spatial and temporal scale. A test-charge potential far from its source can be screened, yet the same linear approximation fails close to that source. Before deriving screening, we also need to recognize that a lecture title may conceal a different substantive reaction calculation.</p>
+<p>The title of Lecture 47 refers to hydrogen, but its inspected discussion develops a two-stage atomic-to-molecular ion loss model. We treat that model first. A short hydrogen scale-height comparison is a clearly identified extension; the Debye calculation then describes a different, collective response of the charged medium.</p>
+<h2 id="a-two-stage-reaction-can-control-electron-lifetime-lecture-47-1513">A two-stage reaction can control electron lifetime <a href="https://www.youtube.com/watch?v=0VpjyG323io&amp;t=913s">Lecture 47, 15:13</a></h2>
+<p>Let $n_a$ be an atomic positive-ion density and $n_m$ a molecular positive-ion density. Suppose ionization produces atomic ions at rate $P$, conversion to molecular ions occurs at effective first-order rate $\beta n_a$, and molecular ions recombine at rate $\alpha n_mn_e$. Quasineutrality gives $n_e=n_a+n_m$ when negative ions are negligible.</p>
+<p>At local steady state with no transport,</p>
+<p>$$n_a=\frac{P}{\beta},\qquad n_m=\frac{P}{\alpha n_e},\qquad
+n_e=\frac{P}{\beta}+\frac{P}{\alpha n_e}.$$</p>
+<p>The positive solution is</p>
+<p>$$n_e=\frac12\left[\frac{P}{\beta}+\sqrt{\left(\frac{P}{\beta}\right)^2+\frac{4P}{\alpha}}\right].$$</p>
+<p>The two contributions have different controls. If $P/\beta\ll\sqrt{P/\alpha}$, molecular recombination dominates and $n_e\approx\sqrt{P/\alpha}$. If $P/\beta\gg\sqrt{P/\alpha}$, slow atomic conversion dominates and $n_e\approx P/\beta$. Both coefficients must remain positive for these stated limits.</p>
+<p>When $\beta=k n_N$ depends on a neutral reactant density $n_N$ decreasing upward, conversion slows upward. A density maximum can then be displaced from the production maximum. This mechanism is already more informative than equating every electron profile with a square root of local production. It still neglects atomic radiative recombination, multiple channels, temperature dependence, and transport; those omissions matter where their rates are comparable.</p>
+<p>For $P=10^{10}$ m$^{-3}$ s$^{-1}$, $\alpha=10^{-12}$ m$^3$ s$^{-1}$, and $\beta=0.1$ s$^{-1}$, $P/\beta=10^{11}$ m$^{-3}$ and the positive root is about $1.618\times10^{11}$ m$^{-3}$. Substitution into both species balances checks the calculation. These are synthetic values chosen to make both pathways relevant.</p>
+<h2 id="lighter-species-have-larger-neutral-scale-heights-an-extension">Lighter species have larger neutral scale heights: an extension</h2>
+<p>For a neutral species of particle mass $m_s$ in isothermal diffusive equilibrium under constant gravity, $dp_s/dz=-n_sm_sg$ and $p_s=n_sk_BT$ imply</p>
+<p>$$n_s(z)=n_s(0)e^{-z/H_s},\qquad H_s=\frac{k_BT}{m_sg}.$$</p>
+<p>At equal temperature and gravity, neutral atomic hydrogen has a scale height about 16 times that of neutral atomic oxygen. This supports a tendency toward relative enrichment of lighter species aloft when diffusion can separate them. It does not specify the actual ionospheric hydrogen abundance.</p>
+<p>Ions and electrons are constrained by charge coupling and ambipolar electric fields. A charged-species equilibrium includes electric potential energy as well as gravity. Applying the neutral formula independently to every charged species would generally violate quasineutrality. Hydrogen chemistry, escape, and coupling must be included for a quantitative topside model. The neutral comparison is an added physical connection, not a reconstruction of a missing hydrogen derivation from the lecture title.</p>
+<h2 id="a-positive-test-charge-attracts-electrons-lecture-48-2223">A positive test charge attracts electrons <a href="https://www.youtube.com/watch?v=XiQXcaXFqoU&amp;t=1343s">Lecture 48, 22:23</a></h2>
+<p>Consider a homogeneous plasma with equilibrium electron and singly charged ion densities $n_0$. Let ions be fixed on the response timescale and electrons be in thermal equilibrium at temperature $T_e$. Introduce electrostatic potential $\phi$ relative to zero far away. Electron charge is $-e$, where $e&gt;0$ is the elementary charge magnitude. Its potential energy is $-e\phi$.</p>
+<p>The Boltzmann electron response is</p>
+<p>$$n_e=n_0\exp\left(\frac{e\phi}{k_BT_e}\right).$$</p>
+<p>A positive potential increases electron density, as attraction requires. Getting the exponent's sign wrong would predict electrons fleeing a positive test charge. The Boltzmann response assumes the stated equilibrium distribution; it is not a universal description of beams, strongly nonthermal distributions, or rapidly varying fields.</p>
+<p>For small potential energy, $|e\phi|\ll k_BT_e$, linearize: $n_e\approx n_0[1+e\phi/(k_BT_e)]$. The induced charge density is</p>
+<p>$$\rho_q=e n_0-e n_e\approx-\frac{n_0e^2}{k_BT_e}\phi.$$</p>
+<p>Positive potential thus creates negative screening charge. The sign is fixed by the response, not by assigning the test charge's sign to the electrons.</p>
+<h2 id="poissons-equation-gives-a-screening-length-lecture-49-1815">Poisson's equation gives a screening length <a href="https://www.youtube.com/watch?v=eSQBiaCIH3s&amp;t=1095s">Lecture 49, 18:15</a></h2>
+<p>Poisson's equation is $\nabla^2\phi=-\rho_q/\epsilon_0$ away from the imposed point charge, with $\epsilon_0$ vacuum permittivity. Substituting the linear response gives</p>
+<p>$$\nabla^2\phi=\frac{\phi}{\lambda_{De}^2},\qquad
+\lambda_{De}=\sqrt{\frac{\epsilon_0k_BT_e}{n_0e^2}}.$$</p>
+<p>This is the electron <strong>Debye length</strong> with immobile ions. Hotter electrons resist concentration more strongly and increase the shielding length; higher density supplies more screening charge and decreases it.</p>
+<p>For a spherically symmetric test charge $Q_t$, write $u(r)=r\phi(r)$. The radial equation reduces to $u''=u/\lambda_{De}^2$, with solutions proportional to $e^{\pm r/\lambda_{De}}$. Reject the growing solution at infinity and match the Coulomb source normalization. The resulting linear screened potential is</p>
+<p>$$\phi(r)=\frac{Q_t}{4\pi\epsilon_0r}e^{-r/\lambda_{De}}.$$</p>
+<p>It has a Coulomb factor and an exponential suppression. At $r=\lambda_{De}$ its ratio to the vacuum Coulomb potential is $e^{-1}$. Close to a finite point charge, however, $e\phi/(k_BT_e)$ becomes large and violates the linearization. The formula is a far-field linear response, not a self-consistent nonlinear solution down to $r=0$.</p>
+<p><a href="https://farside.ph.utexas.edu/teaching/plasma/lectures/node7.html">Fitzpatrick's Debye-shielding treatment</a> develops the equilibrium screening response. If several mobile species respond with temperatures $T_s$, the inverse squared screening lengths add: $\lambda_D^{-2}=\sum_sn_sQ_s^2/(\epsilon_0k_BT_s)$. The ion response changes the result when the timescale allows it. One must state which species are mobile.</p>
+<h2 id="collective-screening-requires-enough-particles-and-enough-time-lecture-50-3235">Collective screening requires enough particles and enough time <a href="https://www.youtube.com/watch?v=d7HIBrb8Mqg&amp;t=1955s">Lecture 50, 32:35</a></h2>
+<p>For a continuum weak-coupling description, the number of particles in a Debye sphere,</p>
+<p>$$N_D=\frac{4\pi}{3}n_0\lambda_{De}^3,$$</p>
+<p>should be large. Macroscopic dimensions should also exceed the screening length for a quasineutral bulk region to exist. Neither a low ionization fraction nor a low absolute density alone decides whether collective plasma effects matter; the dimensionless length, particle-count, and timescale comparisons do.</p>
+<p>For $n_0=10^{11}$ m$^{-3}$ and $T_e=1000$ K, the electron Debye length is about 6.90 mm and $N_D\approx1.38\times10^5$. A metre-scale volume can contain a bulk region much larger than that length under these idealized conditions. A probe surface can still develop a nonneutral sheath nearby.</p>
+<p>Screening of a static electrostatic perturbation does not prove a plasma excludes all magnetic fields or all electric fields in every frame. Moving magnetized plasma can have a motional electric field. Waves, sheaths, and parallel fields require their own dynamical descriptions. Debye shielding is a defined response regime, not universal electromagnetic invisibility.</p>
+<h2 id="plasma-oscillations-supply-a-response-frequency-lecture-50-4152">Plasma oscillations supply a response frequency <a href="https://www.youtube.com/watch?v=d7HIBrb8Mqg&amp;t=2512s">Lecture 50, 41:52</a></h2>
+<p>Displace an electron fluid uniformly by a small distance $x$ relative to fixed ions in an ideal slab. The resulting charge separation produces a restoring electric field $E=n_0ex/\epsilon_0$ in the appropriate direction. Electron force then gives</p>
+<p>$$m_e\ddot x=-\frac{n_0e^2}{\epsilon_0}x,\qquad
+\omega_{pe}=\sqrt{\frac{n_0e^2}{\epsilon_0m_e}}.$$</p>
+<p>The ordinary frequency is $f_{pe}=\omega_{pe}/(2\pi)\approx8.98\sqrt{n_0[\mathrm{m^{-3}}]}$ Hz. With density expressed in cm$^{-3}$, the coefficient is approximately 8980. Forgetting the density unit changes the numerical frequency by a factor of 1000. At $10^{11}$ m$^{-3}$, $f_{pe}\approx2.84$ MHz.</p>
+<p>If $v_{te}=\sqrt{k_BT_e/m_e}$ is a specified one-dimensional thermal-speed scale, then $\lambda_{De}=v_{te}/\omega_{pe}$. This connects a thermal spreading length to a collective restoring time. Other thermal-speed conventions contain a factor $\sqrt2$ or $\sqrt3$; state the convention before comparing formulas.</p>
+<p>The <a href="labs/ch14.py">laboratory</a> checks both reaction balances, computes screening and plasma frequency, verifies the speed–frequency identity, and measures the screened-potential residual away from the singular source. It tests the linearized equations under fixed teaching inputs, not a real probe sheath.</p>
+<h2 id="six-worked-problems">Six worked problems</h2>
+<h3 id="exercise-1-chemical-limits">Exercise 1: Chemical limits</h3>
+<p>What happens to the two-stage equilibrium when atomic conversion becomes very fast?</p>
+<details>
+<summary>Worked solution</summary>
+<p>As $\beta$ grows, $P/\beta$ becomes small. The positive root tends to $\sqrt{P/\alpha}$, the molecular recombination balance. This limit retains the model's other loss and transport omissions.</p>
+</details>
+<h3 id="exercise-2-boltzmann-sign">Exercise 2: Boltzmann sign</h3>
+<p>Does a positive electrostatic potential increase or decrease equilibrium electron density?</p>
+<details>
+<summary>Worked solution</summary>
+<p>It increases density because electron potential energy is $-e\phi$ and the Boltzmann factor is $e^{+e\phi/(k_BT_e)}$. The opposite exponent would correspond to a positive species, not an electron.</p>
+</details>
+<h3 id="exercise-3-density-scaling">Exercise 3: Density scaling</h3>
+<p>If density increases by 100 at fixed temperature, how do Debye length and plasma frequency change?</p>
+<details>
+<summary>Worked solution</summary>
+<p>$\lambda_{De}\propto n_0^{-1/2}$ decreases by ten, while $\omega_{pe}\propto n_0^{1/2}$ increases by ten. Their product remains the chosen electron thermal speed when temperature is fixed.</p>
+</details>
+<h3 id="exercise-4-linearization-boundary">Exercise 4: Linearization boundary</h3>
+<p>Can the linear screened potential be used arbitrarily close to a nonzero point charge?</p>
+<details>
+<summary>Worked solution</summary>
+<p>No. Its Coulomb-like near-source growth eventually makes $|e\phi|/(k_BT_e)$ large. The expansion used to derive the screening equation then fails. The far-field form needs a nonlinear inner solution or another justified boundary model.</p>
+</details>
+<h3 id="exercise-5-units-in-plasma-frequency">Exercise 5: Units in plasma frequency</h3>
+<p>Compare the numerical coefficients when density is in m$^{-3}$ and cm$^{-3}$.</p>
+<details>
+<summary>Worked solution</summary>
+<p>One cm$^{-3}$ is $10^6$ m$^{-3}$. Taking the square root supplies a factor 1000, so $8.98\sqrt{n[\mathrm{m^{-3}}]}$ becomes $8980\sqrt{n[\mathrm{cm^{-3}}]}$ Hz. Both formulas describe the same physical frequency.</p>
+</details>
+<h3 id="exercise-6-collective-versus-single-particle-reasoning">Exercise 6: Collective versus single-particle reasoning</h3>
+<p>Does low density alone justify ignoring collective fields?</p>
+<details>
+<summary>Worked solution</summary>
+<p>No. Compare system size with Debye length, relevant times with plasma and collision times, and particle count in a Debye sphere. A dilute system can still have important collective behavior over its available scales. The regime is determined by ratios, not an isolated density adjective.</p>
+</details>
+<h2 id="source-and-model-boundaries">Source and model boundaries</h2>
+<p>Lecture 47's inspected content supplies the two-stage ion chemistry despite its hydrogen title. Lectures 48–50 supply shielding, Poisson–Boltzmann reasoning, screened potential, Debye length, and plasma oscillations. Neutral hydrogen scale height is an identified extension. The notes correct charge-sign, linearization, and electromagnetic-scope ambiguities rather than copying caption shorthand.</p><details class="lab"><summary>Executable Python laboratory</summary><p><a href="labs/ch14.py">Download source</a>. Python 3.11+; standard library only.</p><pre><code>&quot;&quot;&quot;Two-stage ion chemistry and linear collective plasma checks.&quot;&quot;&quot;
+import json
+import math
+
+
+def main():
+    production, recombination, conversion = 1e10, 1e-12, 0.1
+    atomic = production / conversion
+    electrons = (atomic + math.sqrt(atomic**2 + 4*production/recombination)) / 2
+    molecular = production / (recombination * electrons)
+    assert math.isclose(atomic + molecular, electrons)
+    assert math.isclose(conversion * atomic, recombination * molecular * electrons)
+    epsilon, boltzmann, charge, mass = 8.8541878128e-12, 1.380649e-23, 1.602176634e-19, 9.1093837139e-31
+    density, temperature = 1e11, 1000.0
+    debye = math.sqrt(epsilon * boltzmann * temperature / (density * charge**2))
+    angular = math.sqrt(density * charge**2 / (epsilon * mass))
+    thermal = math.sqrt(boltzmann * temperature / mass)
+    assert math.isclose(debye * angular, thermal, rel_tol=1e-14)
+    # In dimensionless r/lambda, u=r*phi is proportional to exp(-r/lambda).
+    x, step = 2.0, 0.001
+    second = (math.exp(-(x+step)) - 2*math.exp(-x) + math.exp(-(x-step))) / step**2
+    assert math.isclose(second, math.exp(-x), rel_tol=1e-6)
+    count = 4*math.pi/3 * density * debye**3
+    assert count &gt; 1e5
+    print(json.dumps(dict(two_stage_electrons_m3=electrons,
+                          Debye_length_m=debye,
+                          plasma_frequency_Hz=angular / (2 * math.pi),
+                          particles_per_Debye_sphere=count,
+                          thermal_speed_m_s=thermal)))
+
+
+if __name__ == &#x27;__main__&#x27;:
+    main()
+</code></pre></details></article><div class="pager"><a rel="prev" href="ch13.html">Previous</a><a rel="next" href="ch15.html">Next</a></div><footer><p>Original study notes. Course and recordings: Prof. M. V. Sunil Krishna, IIT Roorkee / NPTEL.</p>
+<p><a href="source-map.html">Evidence and coverage</a> · <a href="https://github.com/az9713/nptel-atmospheric-space-sciences-notes">Source repository</a></p></footer></main></div></body></html>

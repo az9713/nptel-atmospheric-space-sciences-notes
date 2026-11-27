@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Independent IIT Roorkee NPTEL study notes: 60 lectures, derivations, worked exercises, and executable laboratories.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'">
+<title>Magnetic mirrors and loss cones · Atmospheric and Space Sciences</title>
+<link rel="stylesheet" href="assets/reader.css"><script defer src="assets/math-config.js"></script>
+<script defer src="assets/mathjax-tex-svg.js"></script><script defer src="assets/reader.js"></script>
+</head><body><a class="skip" href="#main">Skip to content</a><div class="shell">
+<aside><a class="brand" href="index.html">Atmosphere <br>&amp; space</a><p>IIT Roorkee / NPTEL<br>Independent study edition</p>
+<button id="menu" aria-controls="navigation" aria-expanded="false">Contents</button>
+<nav id="navigation" aria-label="Study edition"><a href="index.html">Start and find a chapter</a><a href="source-map.html">Lecture and evidence map</a>
+<a href="study-guide.html">Study guide and notation</a><a href="laboratory.html">Interactive laboratories</a><a href="references.html">References and scope</a><a href="ch01.html" ><span>01</span> Solar energy and the making of an atmosphere</a><a href="ch02.html" ><span>02</span> Vertical structure and radiation coupling</a><a href="ch03.html" ><span>03</span> Forces in a rotating atmosphere</a><a href="ch04.html" ><span>04</span> Hydrostatic columns, thickness, and geopotential</a><a href="ch05.html" ><span>05</span> Thermodynamics of dry and moist air</a><a href="ch06.html" ><span>06</span> Humidity, saturation, and pseudoadiabatic ascent</a><a href="ch07.html" ><span>07</span> Convection, cloud formation, and lifting</a><a href="ch08.html" ><span>08</span> Cloud morphology and fog</a><a href="ch09.html" ><span>09</span> Stability, buoyancy oscillations, and convection thresholds</a><a href="ch10.html" ><span>10</span> Precipitation processes and measurement</a><a href="ch11.html" ><span>11</span> Droplet activation and diffusional growth</a><a href="ch12.html" ><span>12</span> Ionospheric layers and reaction networks</a><a href="ch13.html" ><span>13</span> Chapman production and electron-density layers</a><a href="ch14.html" ><span>14</span> Hydrogen, plasma screening, and Debye potential</a><a href="ch15.html" ><span>15</span> Single-particle motion and electric drift</a><a href="ch16.html" ><span>16</span> Magnetic gradients, curvature, and ring current</a><a href="ch17.html" aria-current=page><span>17</span> Magnetic mirrors and loss cones</a><a href="ch18.html" ><span>18</span> Airglow, aurora, and optical inference</a></nav>
+</aside><main id="main"><p class="meta">Chapter 17 / Lectures <a href="https://www.youtube.com/watch?v=KyHWBi-vKP8">58</a>, <a href="https://www.youtube.com/watch?v=CgV8cDcnoFQ">59</a></p><h1>Magnetic mirrors and loss cones</h1><div class="objectives"><strong>What you will learn</strong><ul><li>Derive the magnetic-moment mirror condition</li><li>Compute a pitch-angle loss cone and its solid angle</li><li>Distinguish ideal trapping from scattering and precipitation</li></ul><p><strong>Prerequisites:</strong> Chapters 15–16 and conservation of energy.</p></div><div class="toolbar"><button id="solutions">Open solutions and code</button><button id="print">Print / save PDF</button><a href="chapters/ch17.md">Editable notes</a></div><details class="toc"><summary>In this chapter</summary><ul><li><a href="#magnetic-moment-is-an-approximate-invariant-lecture-58-0043">Magnetic moment is an approximate invariant Lecture 58, 00:43</a></li><li><a href="#mirror-force-exchanges-parallel-and-perpendicular-energy-lecture-58-2733">Mirror force exchanges parallel and perpendicular energy Lecture 58, 27:33</a></li><li><a href="#the-pitch-angle-fixes-the-required-mirror-field-lecture-59-1740">The pitch angle fixes the required mirror field Lecture 59, 17:40</a></li><li><a href="#a-solid-angle-fraction-is-not-an-escape-flux-lecture-59-2246">A solid-angle fraction is not an escape flux Lecture 59, 22:46</a></li><li><a href="#pitch-angle-scattering-determines-continued-precipitation">Pitch-angle scattering determines continued precipitation</a></li><li><a href="#a-full-orbit-must-also-satisfy-the-global-geometry">A full orbit must also satisfy the global geometry</a></li><li><a href="#six-worked-problems">Six worked problems</a></li><li><a href="#source-and-model-boundaries">Source and model boundaries</a></li></ul></details><article>
+<p>A charged particle approaching a stronger magnetic field can reverse its parallel motion without the magnetic field doing net work. Its total speed remains fixed while kinetic energy moves between parallel and perpendicular components. The reflection is possible only when the field changes slowly enough along the orbit for an adiabatic invariant to apply.</p>
+<p>Consider a static magnetic bottle with minimum field $B_0$ at its center and stronger field $B_m=4B_0$ at each end. Launch particles from the center with different pitch angles, the angle between velocity and local magnetic field. We will determine which reflect, calculate the angular fraction that can escape, and distinguish that geometrical fraction from an actual precipitation rate.</p>
+<h2 id="magnetic-moment-is-an-approximate-invariant-lecture-58-0043">Magnetic moment is an approximate invariant <a href="https://www.youtube.com/watch?v=KyHWBi-vKP8&amp;t=43s">Lecture 58, 00:43</a></h2>
+<p>For nonrelativistic gyromotion, define</p>
+<p>$$\mu=\frac{mv_\perp^2}{2B}=\frac{W_\perp}{B}.$$</p>
+<p>Here $v_\perp$ is speed perpendicular to the local field and $W_\perp$ its kinetic energy. When the field changes little over one gyroradius and one gyroperiod, this first adiabatic invariant is approximately conserved. The word “adiabatic” here refers to slow change relative to the orbit, not the absence of thermodynamic heat transfer in a parcel.</p>
+<p>One way to expose the invariant is the cyclotron action $J=(1/2\pi)\oint\mathbf p\cdot d\mathbf q$, using canonical momentum on the periodic gyro-orbit. In the uniform-field limit, this action is proportional to $W_\perp/|\omega_c|$, hence to $\mu$ for fixed mass and charge. The adiabatic-invariance theorem preserves the action to leading order when parameters change slowly. This theorem is invoked here; the chapter derives its mirror consequences rather than claiming an exact invariant for arbitrary fields.</p>
+<p>The required length scale is large compared with the gyroradius, or equivalently fractional change over an orbit is small. Saying only that “the field change is large” reverses the useful criterion. Strong variation across one orbit, sharp boundaries, and resonant time-dependent fields can break the approximation.</p>
+<h2 id="mirror-force-exchanges-parallel-and-perpendicular-energy-lecture-58-2733">Mirror force exchanges parallel and perpendicular energy <a href="https://www.youtube.com/watch?v=KyHWBi-vKP8&amp;t=1653s">Lecture 58, 27:33</a></h2>
+<p>Let $s$ measure distance along a field line. With no electric field, total kinetic energy is constant because magnetic force does no work. In the guiding-center model,</p>
+<p>$$\mathcal E=\frac12mv_\parallel^2+\mu B(s).$$</p>
+<p>Treating $\mu$ as invariant, differentiate along motion:</p>
+<p>$$m v_\parallel\dot v_\parallel+\mu\frac{dB}{ds}v_\parallel=0.$$</p>
+<p>Away from a turning point this gives $m\dot v_\parallel=-\mu\,dB/ds$; continuity gives the same guiding-center mirror-force equation at the turning point. The particle slows along the field when traveling toward stronger $B$. Its perpendicular energy increases as $\mu B$ while parallel energy decreases by the same amount.</p>
+<p>This does not violate the instantaneous Lorentz force being perpendicular to the full velocity. In a nonuniform geometry, the decomposition into parallel and perpendicular motion changes along the orbit. The averaged parallel force is an effect of the full gyro-orbit in that geometry, not a new magnetic energy source.</p>
+<p>The <a href="https://farside.ph.utexas.edu/teaching/plasma/Plasmahtml/node23.html">Fitzpatrick magnetic-mirror discussion</a> develops the energy and magnetic-moment conditions for confinement. They apply under a prescribed static-field ordering; electric potential differences would add $Q\phi(s)$ to the effective energy and change the turning condition.</p>
+<h2 id="the-pitch-angle-fixes-the-required-mirror-field-lecture-59-1740">The pitch angle fixes the required mirror field <a href="https://www.youtube.com/watch?v=CgV8cDcnoFQ&amp;t=1060s">Lecture 59, 17:40</a></h2>
+<p>At the center define pitch angle $\alpha_0$ by $v_{\perp0}=v\sin\alpha_0$ and $v_{\parallel0}=v\cos\alpha_0$. Thus $\mu=\mathcal E\sin^2\alpha_0/B_0$. At a mirror point, $v_\parallel=0$ and $\mathcal E=\mu B_{\mathrm{turn}}$. Combining gives</p>
+<p>$$B_{\mathrm{turn}}=\frac{B_0}{\sin^2\alpha_0}.$$</p>
+<p>A $30^\circ$ particle needs $4B_0$ to turn. A $45^\circ$ particle turns at $2B_0$. A particle with $\alpha_0$ close to zero would need a very large field, and the exactly field-aligned ideal particle has $\mu=0$ and no magnetic mirror force in this model.</p>
+<p>For a finite maximum field $B_m$, reflection before the boundary requires $B_{\mathrm{turn}}\le B_m$, or $\sin^2\alpha_0\ge B_0/B_m$. Define mirror ratio $\mathcal R=B_m/B_0\ge1$. The <strong>loss-cone half-angle</strong> is</p>
+<p>$$\alpha_L=\arcsin(\mathcal R^{-1/2}).$$</p>
+<p>Pitch angles below this cone around the forward field direction reach that end instead of turning earlier. A symmetric bottle has another cone around the opposite direction. At exact equality, the ideal turning point coincides with the chosen boundary; physical loss depends on how that boundary is modeled.</p>
+<p><img alt="For an available mirror ratio of four, central pitch angles below 30 degrees require a stronger field than the boundary provides." src="assets/figures/mirror.svg"/></p>
+<p><em>Original invariant-orbit model. The shaded interval is part of one loss cone; the opposite field direction has a second cone in a symmetric bottle. The curve does not specify a particle loss rate. <a href="assets/figures/mirror.png">PNG</a>.</em></p>
+<h2 id="a-solid-angle-fraction-is-not-an-escape-flux-lecture-59-2246">A solid-angle fraction is not an escape flux <a href="https://www.youtube.com/watch?v=CgV8cDcnoFQ&amp;t=1366s">Lecture 59, 22:46</a></h2>
+<p>For an isotropic velocity-direction distribution, the solid angle of one cone is $2\pi(1-\cos\alpha_L)$. Dividing by $4\pi$ gives a one-cone population fraction $(1-\cos\alpha_L)/2$. Two symmetric cones give</p>
+<p>$$f_{\mathrm{two\ cones}}=1-\cos\alpha_L=1-\sqrt{1-1/\mathcal R}.$$</p>
+<p>For $\mathcal R=4$, $\alpha_L=30^\circ$ and the two-cone fraction is approximately 0.134, or 13.4%. The single-end fraction is about 6.7%. Using $\alpha_L/90^\circ$ as the fraction would ignore the spherical angle measure $\sin\alpha\,d\alpha$ and give a wrong answer.</p>
+<p>A flux through a plane weights particles by their velocity component normal to it. For an isotropic monoenergetic population, the fractional outward flux within one cone relative to the entire corresponding hemisphere is</p>
+<p>$$\frac{\int_0^{\alpha_L}\cos\alpha\sin\alpha\,d\alpha}{\int_0^{\pi/2}\cos\alpha\sin\alpha\,d\alpha}=\sin^2\alpha_L=1/\mathcal R.$$</p>
+<p>At mirror ratio four this flux fraction is 25%, a different denominator and weighting from the whole-population 13.4% two-cone fraction. Neither is an absolute loss rate without density, speed distribution, geometry, and replenishment. State what fraction is being reported.</p>
+<h2 id="pitch-angle-scattering-determines-continued-precipitation">Pitch-angle scattering determines continued precipitation</h2>
+<p>In an ideal initially isotropic bottle, particles inside a loss cone can leave, depleting that part of velocity space. The remaining distribution is no longer isotropic. Collisions and wave–particle interactions can scatter trapped particles into the cone and sustain losses. A geometrical cone exists even when the local distribution inside it is nearly empty.</p>
+<p>An approximate scattering description uses a pitch-angle diffusion coefficient. Its detailed equation requires the correct angular measure and boundary conditions. The rate at which the cone refills relative to bounce motion distinguishes weak and strong diffusion regimes. A larger mirror ratio narrows the geometric opening but does not guarantee unlimited confinement if scattering or other loss channels dominate.</p>
+<p>In Earth's magnetic environment, the field strengthens toward lower altitudes along many field lines. Particles with mirror points high enough can bounce; particles entering denser atmosphere can collide, deposit energy, and contribute to precipitation and optical emission. The atmosphere is a distributed collisional loss region, not a perfectly reflecting hard surface at one altitude.</p>
+<h2 id="a-full-orbit-must-also-satisfy-the-global-geometry">A full orbit must also satisfy the global geometry</h2>
+<p>Magnetic mirroring constrains motion along a field line, while gradient and curvature drifts move guiding centers across it. Electric fields, changing fields, boundaries, and waves can alter the global orbit. The first invariant can be valid locally without implying an eternal closed trajectory.</p>
+<p>The <a href="labs/ch17.py">laboratory</a> checks turn fields, samples isotropic directions deterministically to verify the solid-angle fraction, compares the flux weighting, and samples the energy partition up to an ideal mirror point. It explicitly separates a geometric population fraction from any physical loss-rate estimate.</p>
+<h2 id="six-worked-problems">Six worked problems</h2>
+<h3 id="exercise-1-turning-field">Exercise 1: Turning field</h3>
+<p>At $B_0$, a particle has pitch angle $45^\circ$. What field is needed to mirror it under the invariant model?</p>
+<details>
+<summary>Worked solution</summary>
+<p>$B_{\mathrm{turn}}=B_0/\sin^245^\circ=2B_0$. Its initial parallel and perpendicular energies are equal; doubling $B$ doubles perpendicular energy until it uses the entire fixed total energy.</p>
+</details>
+<h3 id="exercise-2-mirror-ratio">Exercise 2: Mirror ratio</h3>
+<p>Find the loss-cone half-angle for $\mathcal R=4$.</p>
+<details>
+<summary>Worked solution</summary>
+<p>$\sin\alpha_L=1/2$, so $\alpha_L=30^\circ$. This is the angle measured from the field direction at the minimum-field reference location, not at an arbitrary point along the orbit.</p>
+</details>
+<h3 id="exercise-3-population-fraction">Exercise 3: Population fraction</h3>
+<p>For an isotropic population and symmetric ratio-four bottle, calculate the total angular fraction in both cones.</p>
+<details>
+<summary>Worked solution</summary>
+<p>$f=1-\cos30^\circ=1-\sqrt3/2\approx0.134$. One cone contains half that fraction. The calculation uses solid angle, not a uniform pitch-angle distribution.</p>
+</details>
+<h3 id="exercise-4-no-magnetic-work">Exercise 4: No magnetic work</h3>
+<p>Why can $v_\parallel$ decrease while total speed remains unchanged?</p>
+<details>
+<summary>Worked solution</summary>
+<p>Conserved $\mu$ makes $W_\perp=\mu B$ increase as the particle reaches stronger field. Conservation of total kinetic energy reduces $W_\parallel$ by the same amount. Magnetic force redistributes direction and the energy partition without supplying net power.</p>
+</details>
+<h3 id="exercise-5-flux-versus-population">Exercise 5: Flux versus population</h3>
+<p>Why does the cone fraction for outward particle flux differ from the whole-population angular fraction?</p>
+<details>
+<summary>Worked solution</summary>
+<p>Flux weights each particle by its normal velocity, proportional to $\cos\alpha$ for fixed speed, while population count uses only solid angle. It also uses an outward-hemisphere denominator rather than the whole sphere. Different weights and denominators describe different observables.</p>
+</details>
+<h3 id="exercise-6-a-confinement-boundary">Exercise 6: A confinement boundary</h3>
+<p>Does a very large mirror ratio establish permanent trapping in a fluctuating plasma?</p>
+<details>
+<summary>Worked solution</summary>
+<p>No. Scattering can refill the cone, rapid field changes can break the first invariant, and cross-field drifts or other boundaries can remove particles. The mirror ratio describes one geometric aspect of a reduced orbit model.</p>
+</details>
+<h2 id="source-and-model-boundaries">Source and model boundaries</h2>
+<p>Lectures 58–59 supply magnetic moment, mirror force, pitch-angle condition, and loss cone. Selected captions were inspected. The action theorem is explicitly invoked rather than claimed as newly proved; its mirror consequences are derived. Solid-angle and flux fractions are original clarifications, and ideal mirroring is not equated with collisionless eternal confinement.</p><details class="lab"><summary>Executable Python laboratory</summary><p><a href="labs/ch17.py">Download source</a>. Python 3.11+; standard library only.</p><pre><code>&quot;&quot;&quot;Mirror turning fields, angular fractions, and flux weighting.&quot;&quot;&quot;
+import json
+import math
+
+
+def main():
+    ratio = 4.0
+    half_angle = math.asin(1 / math.sqrt(ratio))
+    fraction = 1 - math.cos(half_angle)
+    # Isotropic directions are uniform in cos(alpha), not alpha.
+    samples = 100000
+    count = sum(abs(-1 + 2 * (i + 0.5) / samples) &gt; math.cos(half_angle)
+                for i in range(samples))
+    sampled = count / samples
+    assert abs(sampled - fraction) &lt; 2 / samples
+    alpha = math.radians(45)
+    turning_ratio = 1 / math.sin(alpha)**2
+    assert math.isclose(turning_ratio, 2)
+    total_energy, central_field = 1.0, 1.0
+    moment = total_energy * math.sin(alpha)**2 / central_field
+    for index in range(101):
+        local_field = 1 + index * (turning_ratio - 1) / 100
+        perpendicular = moment * local_field
+        parallel = total_energy - perpendicular
+        assert parallel &gt; -1e-14
+        assert math.isclose(parallel + perpendicular, total_energy)
+    flux_fraction = math.sin(half_angle)**2
+    assert math.isclose(flux_fraction, 1 / ratio)
+    assert not math.isclose(flux_fraction, fraction)
+    print(json.dumps(dict(loss_cone_half_angle_degrees=math.degrees(half_angle),
+                          two_cone_population_fraction=fraction,
+                          deterministic_sample_fraction=sampled,
+                          outward_hemisphere_flux_fraction=flux_fraction,
+                          turning_field_ratio_for_45_degrees=turning_ratio)))
+
+
+if __name__ == &#x27;__main__&#x27;:
+    main()
+</code></pre></details></article><div class="pager"><a rel="prev" href="ch16.html">Previous</a><a rel="next" href="ch18.html">Next</a></div><footer><p>Original study notes. Course and recordings: Prof. M. V. Sunil Krishna, IIT Roorkee / NPTEL.</p>
+<p><a href="source-map.html">Evidence and coverage</a> · <a href="https://github.com/az9713/nptel-atmospheric-space-sciences-notes">Source repository</a></p></footer></main></div></body></html>

@@ -1,0 +1,2582 @@
+{
+  "reading_scope": "Selected distributed spans, not full sequential transcript reading.",
+  "lecture_maps": [
+    {
+      "lecture": 1,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "cfee6b0fee9cc29c5576921d4c7b7e25ad232d75c0544b40067c58e2248664d3",
+      "inspected_spans": [
+        {
+          "start_seconds": 43.04,
+          "end_seconds": 75.98
+        },
+        {
+          "start_seconds": 505.79,
+          "end_seconds": 537.3199999999999
+        },
+        {
+          "start_seconds": 985.4,
+          "end_seconds": 1025.0
+        },
+        {
+          "start_seconds": 1467.55,
+          "end_seconds": 1506.44
+        },
+        {
+          "start_seconds": 1879.63,
+          "end_seconds": 1917.43
+        }
+      ]
+    },
+    {
+      "lecture": 2,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "737d1cd058d739da244d3f41109ccf92be36bbcebf9f05a0aac3957c17fe3872",
+      "inspected_spans": [
+        {
+          "start_seconds": 59.87,
+          "end_seconds": 95.14999999999999
+        },
+        {
+          "start_seconds": 650.04,
+          "end_seconds": 677.97
+        },
+        {
+          "start_seconds": 1267.95,
+          "end_seconds": 1308.78
+        },
+        {
+          "start_seconds": 1890.59,
+          "end_seconds": 1924.08
+        },
+        {
+          "start_seconds": 2425.57,
+          "end_seconds": 2458.24
+        }
+      ]
+    },
+    {
+      "lecture": 3,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "bf6cccc20fc3c6afcc1a87daa9bc3d3d95ca357991a022cea281fffd10d6c20b",
+      "inspected_spans": [
+        {
+          "start_seconds": 42.89,
+          "end_seconds": 85.49
+        },
+        {
+          "start_seconds": 445.92,
+          "end_seconds": 488.79
+        },
+        {
+          "start_seconds": 870.79,
+          "end_seconds": 912.46
+        },
+        {
+          "start_seconds": 1295.79,
+          "end_seconds": 1332.8700000000001
+        },
+        {
+          "start_seconds": 1664.575,
+          "end_seconds": 1695.13
+        }
+      ]
+    },
+    {
+      "lecture": 4,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "fb32fe2cb146fb43db356fb7ea6223a16449ffd2d4f084b9f0bcb76ac0d1e518",
+      "inspected_spans": [
+        {
+          "start_seconds": 48.23,
+          "end_seconds": 86.42
+        },
+        {
+          "start_seconds": 552.32,
+          "end_seconds": 593.68
+        },
+        {
+          "start_seconds": 1068.82,
+          "end_seconds": 1106.98
+        },
+        {
+          "start_seconds": 1593.01,
+          "end_seconds": 1627.0600000000002
+        },
+        {
+          "start_seconds": 2049.01,
+          "end_seconds": 2082.4
+        }
+      ]
+    },
+    {
+      "lecture": 5,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "41360e407a4cb2cd18e1413946163232b5a7984bd97724cdcac20801817fa775",
+      "inspected_spans": [
+        {
+          "start_seconds": 34.39,
+          "end_seconds": 68.89
+        },
+        {
+          "start_seconds": 351.09,
+          "end_seconds": 385.65000000000003
+        },
+        {
+          "start_seconds": 692.41,
+          "end_seconds": 732.5
+        },
+        {
+          "start_seconds": 1025.4,
+          "end_seconds": 1056.169
+        },
+        {
+          "start_seconds": 1314.38,
+          "end_seconds": 1350.13
+        }
+      ]
+    },
+    {
+      "lecture": 6,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "17d4ac9dceb22137259d2cf9347b8d0890fd22abd7a8df0b6677fd38d8e3399e",
+      "inspected_spans": [
+        {
+          "start_seconds": 28.82,
+          "end_seconds": 64.7
+        },
+        {
+          "start_seconds": 325.0,
+          "end_seconds": 358.06
+        },
+        {
+          "start_seconds": 634.08,
+          "end_seconds": 670.56
+        },
+        {
+          "start_seconds": 947.26,
+          "end_seconds": 989.75
+        },
+        {
+          "start_seconds": 1215.21,
+          "end_seconds": 1249.54
+        }
+      ]
+    },
+    {
+      "lecture": 7,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "573d0665665244f21e777dca4958e3706d2ec2ffc759c7f68210fe35159a95a1",
+      "inspected_spans": [
+        {
+          "start_seconds": 47.78,
+          "end_seconds": 107.45
+        },
+        {
+          "start_seconds": 564.57,
+          "end_seconds": 593.73
+        },
+        {
+          "start_seconds": 1104.31,
+          "end_seconds": 1138.3
+        },
+        {
+          "start_seconds": 1642.43,
+          "end_seconds": 1680.59
+        },
+        {
+          "start_seconds": 2113.79,
+          "end_seconds": 2148.2900000000004
+        }
+      ]
+    },
+    {
+      "lecture": 8,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "e0836249acca5b198f37d72eb2fd4beb06f6b6fd9d3dfe57b76406e588959848",
+      "inspected_spans": [
+        {
+          "start_seconds": 35.99,
+          "end_seconds": 76.25
+        },
+        {
+          "start_seconds": 389.7,
+          "end_seconds": 432.37
+        },
+        {
+          "start_seconds": 755.14,
+          "end_seconds": 788.62
+        },
+        {
+          "start_seconds": 1124.14,
+          "end_seconds": 1158.46
+        },
+        {
+          "start_seconds": 1445.23,
+          "end_seconds": 1497.88
+        }
+      ]
+    },
+    {
+      "lecture": 9,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "bdef48d132c8301c42ae172edde108cb61f979e5a6b4b0cbbda8f6f305189f41",
+      "inspected_spans": [
+        {
+          "start_seconds": 54.26,
+          "end_seconds": 100.07000000000001
+        },
+        {
+          "start_seconds": 608.2,
+          "end_seconds": 655.4200000000001
+        },
+        {
+          "start_seconds": 1183.94,
+          "end_seconds": 1220.65
+        },
+        {
+          "start_seconds": 1762.89,
+          "end_seconds": 1797.66
+        },
+        {
+          "start_seconds": 2270.99,
+          "end_seconds": 2303.22
+        }
+      ]
+    },
+    {
+      "lecture": 10,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "455e990d00e0dc5c4d2c3f565a8b00f733ddf41c7dfeb224c15e5e7b513b69b3",
+      "inspected_spans": [
+        {
+          "start_seconds": 39.47,
+          "end_seconds": 75.86
+        },
+        {
+          "start_seconds": 427.8,
+          "end_seconds": 461.13
+        },
+        {
+          "start_seconds": 840.71,
+          "end_seconds": 878.45
+        },
+        {
+          "start_seconds": 1252.41,
+          "end_seconds": 1306.8600000000001
+        },
+        {
+          "start_seconds": 1604.26,
+          "end_seconds": 1657.42
+        }
+      ]
+    },
+    {
+      "lecture": 11,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "dbe39319272834cea395a31424944bd6f70af18d912696789dcca28dcb102134",
+      "inspected_spans": [
+        {
+          "start_seconds": 42.23,
+          "end_seconds": 73.25
+        },
+        {
+          "start_seconds": 462.57,
+          "end_seconds": 501.24
+        },
+        {
+          "start_seconds": 900.18,
+          "end_seconds": 938.34
+        },
+        {
+          "start_seconds": 1344.23,
+          "end_seconds": 1386.92
+        },
+        {
+          "start_seconds": 1729.97,
+          "end_seconds": 1767.08
+        }
+      ]
+    },
+    {
+      "lecture": 12,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "1d592840666e418033e63d8c1e339418c14bd5c6586a7225bc05d936115a44aa",
+      "inspected_spans": [
+        {
+          "start_seconds": 41.18,
+          "end_seconds": 86.36
+        },
+        {
+          "start_seconds": 371.43,
+          "end_seconds": 446.39
+        },
+        {
+          "start_seconds": 725.2,
+          "end_seconds": 769.9
+        },
+        {
+          "start_seconds": 1082.33,
+          "end_seconds": 1121.8400000000001
+        },
+        {
+          "start_seconds": 1387.4,
+          "end_seconds": 1396.25
+        }
+      ]
+    },
+    {
+      "lecture": 13,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "6a91fb2b79940d0e7cf213d8ad484a099c5ddebd20918f951ef64cdd011e740b",
+      "inspected_spans": [
+        {
+          "start_seconds": 34.94,
+          "end_seconds": 73.69999999999999
+        },
+        {
+          "start_seconds": 404.89,
+          "end_seconds": 435.22
+        },
+        {
+          "start_seconds": 789.99,
+          "end_seconds": 824.88
+        },
+        {
+          "start_seconds": 1176.15,
+          "end_seconds": 1235.58
+        },
+        {
+          "start_seconds": 1511.8,
+          "end_seconds": 1578.43
+        }
+      ]
+    },
+    {
+      "lecture": 14,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "3efc3376e7b8a6dd06f175c3b55a7c4706dbc9d4fd10dd69bcddb67e1d6575cc",
+      "inspected_spans": [
+        {
+          "start_seconds": 33.35,
+          "end_seconds": 77.03
+        },
+        {
+          "start_seconds": 382.64,
+          "end_seconds": 446.9
+        },
+        {
+          "start_seconds": 741.19,
+          "end_seconds": 777.22
+        },
+        {
+          "start_seconds": 1108.17,
+          "end_seconds": 1174.08
+        },
+        {
+          "start_seconds": 1404.95,
+          "end_seconds": 1436.09
+        }
+      ]
+    },
+    {
+      "lecture": 15,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "efab3fe9e3109831c8bb226dce7dd93fa6c2851b7c2bf3d22c4c1c9206571af2",
+      "inspected_spans": [
+        {
+          "start_seconds": 29.78,
+          "end_seconds": 70.64
+        },
+        {
+          "start_seconds": 284.21,
+          "end_seconds": 314.9
+        },
+        {
+          "start_seconds": 558.68,
+          "end_seconds": 621.2
+        },
+        {
+          "start_seconds": 834.63,
+          "end_seconds": 874.5
+        },
+        {
+          "start_seconds": 1070.45,
+          "end_seconds": 1100.6299999999999
+        }
+      ]
+    },
+    {
+      "lecture": 16,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "46dc48405913653ef74edeb667d89e34554c1e7d0b0748abd3c01b0d28d881bf",
+      "inspected_spans": [
+        {
+          "start_seconds": 44.03,
+          "end_seconds": 89.27
+        },
+        {
+          "start_seconds": 488.34,
+          "end_seconds": 536.12
+        },
+        {
+          "start_seconds": 963.567,
+          "end_seconds": 1040.17
+        },
+        {
+          "start_seconds": 1421.58,
+          "end_seconds": 1451.5800000000002
+        },
+        {
+          "start_seconds": 1828.17,
+          "end_seconds": 1887.27
+        }
+      ]
+    },
+    {
+      "lecture": 17,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "7faa00f5400f1e8bcf652902483c1910f6f3b1adc585aea3c1c6b0dde867982a",
+      "inspected_spans": [
+        {
+          "start_seconds": 40.67,
+          "end_seconds": 75.32000000000001
+        },
+        {
+          "start_seconds": 445.31,
+          "end_seconds": 484.04
+        },
+        {
+          "start_seconds": 860.78,
+          "end_seconds": 898.55
+        },
+        {
+          "start_seconds": 1283.9,
+          "end_seconds": 1318.49
+        },
+        {
+          "start_seconds": 1644.89,
+          "end_seconds": 1684.64
+        }
+      ]
+    },
+    {
+      "lecture": 18,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "cfbaafd0e21b87fcd9df17f1833ec62cebfa4b331b0d1d0720faac0ab3053e8d",
+      "inspected_spans": [
+        {
+          "start_seconds": 29.42,
+          "end_seconds": 71.42
+        },
+        {
+          "start_seconds": 353.42,
+          "end_seconds": 389.24
+        },
+        {
+          "start_seconds": 685.99,
+          "end_seconds": 722.6700000000001
+        },
+        {
+          "start_seconds": 1018.0,
+          "end_seconds": 1057.24
+        },
+        {
+          "start_seconds": 1313.34,
+          "end_seconds": 1345.98
+        }
+      ]
+    },
+    {
+      "lecture": 19,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "45cfca9f3d4c72418ec9904d23dde70315728c9b17dd3616af94717a4d4847e1",
+      "inspected_spans": [
+        {
+          "start_seconds": 42.44,
+          "end_seconds": 81.11
+        },
+        {
+          "start_seconds": 418.01,
+          "end_seconds": 454.8
+        },
+        {
+          "start_seconds": 820.03,
+          "end_seconds": 849.88
+        },
+        {
+          "start_seconds": 1218.0,
+          "end_seconds": 1249.59
+        },
+        {
+          "start_seconds": 1565.88,
+          "end_seconds": 1603.4099999999999
+        }
+      ]
+    },
+    {
+      "lecture": 20,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "97513fdeccc558d5784b47d123885e1b922ec8084fae06caa0f4f8e1b88c5889",
+      "inspected_spans": [
+        {
+          "start_seconds": 29.42,
+          "end_seconds": 63.050000000000004
+        },
+        {
+          "start_seconds": 355.29,
+          "end_seconds": 389.49
+        },
+        {
+          "start_seconds": 695.44,
+          "end_seconds": 734.83
+        },
+        {
+          "start_seconds": 1029.88,
+          "end_seconds": 1060.48
+        },
+        {
+          "start_seconds": 1325.47,
+          "end_seconds": 1357.8999999999999
+        }
+      ]
+    },
+    {
+      "lecture": 21,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "54068c478b30f5bad9a09dbd18e625b9d4ce23fc55c784ffddf0a9ebb8b93d6e",
+      "inspected_spans": [
+        {
+          "start_seconds": 35.57,
+          "end_seconds": 73.64
+        },
+        {
+          "start_seconds": 426.63,
+          "end_seconds": 469.8
+        },
+        {
+          "start_seconds": 832.63,
+          "end_seconds": 863.77
+        },
+        {
+          "start_seconds": 1238.27,
+          "end_seconds": 1276.8200000000002
+        },
+        {
+          "start_seconds": 1590.94,
+          "end_seconds": 1621.46
+        }
+      ]
+    },
+    {
+      "lecture": 22,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "fba974968d15814f8a235a4101df064e67db58f7f7cfb07918a12c5eeba63d4e",
+      "inspected_spans": [
+        {
+          "start_seconds": 39.11,
+          "end_seconds": 73.10000000000001
+        },
+        {
+          "start_seconds": 415.26,
+          "end_seconds": 454.77
+        },
+        {
+          "start_seconds": 805.73,
+          "end_seconds": 836.6899999999999
+        },
+        {
+          "start_seconds": 1194.5,
+          "end_seconds": 1232.9
+        },
+        {
+          "start_seconds": 1535.17,
+          "end_seconds": 1573.3600000000001
+        }
+      ]
+    },
+    {
+      "lecture": 23,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "1322a001cf0ea4ce99986339b9d28bde313eae26b325dbb68f445fe141c0275c",
+      "inspected_spans": [
+        {
+          "start_seconds": 44.63,
+          "end_seconds": 81.28999999999999
+        },
+        {
+          "start_seconds": 446.06,
+          "end_seconds": 489.56
+        },
+        {
+          "start_seconds": 866.96,
+          "end_seconds": 893.87
+        },
+        {
+          "start_seconds": 1290.19,
+          "end_seconds": 1330.51
+        },
+        {
+          "start_seconds": 1654.33,
+          "end_seconds": 1692.94
+        }
+      ]
+    },
+    {
+      "lecture": 24,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "f5068acd95787ab802991bd1a37f91fcb257ba28b9227d16b6fd002f377f2ea8",
+      "inspected_spans": [
+        {
+          "start_seconds": 40.13,
+          "end_seconds": 72.05
+        },
+        {
+          "start_seconds": 433.84,
+          "end_seconds": 472.39000000000004
+        },
+        {
+          "start_seconds": 845.09,
+          "end_seconds": 883.07
+        },
+        {
+          "start_seconds": 1247.45,
+          "end_seconds": 1290.44
+        },
+        {
+          "start_seconds": 1604.64,
+          "end_seconds": 1658.51
+        }
+      ]
+    },
+    {
+      "lecture": 25,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "cd7e2e0d1bebcf83ed81f5f0c85fef28bdd75bf1a10d9c7646a74e6d25ca6eb5",
+      "inspected_spans": [
+        {
+          "start_seconds": 37.34,
+          "end_seconds": 76.55
+        },
+        {
+          "start_seconds": 381.73,
+          "end_seconds": 416.44
+        },
+        {
+          "start_seconds": 742.75,
+          "end_seconds": 793.9599999999999
+        },
+        {
+          "start_seconds": 1101.56,
+          "end_seconds": 1144.25
+        },
+        {
+          "start_seconds": 1417.68,
+          "end_seconds": 1460.94
+        }
+      ]
+    },
+    {
+      "lecture": 26,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "bbe0c8e1bb5d30fc1fbc6016e912bef37b3b7b4f321e62952d8337f43cc7651b",
+      "inspected_spans": [
+        {
+          "start_seconds": 40.46,
+          "end_seconds": 78.67999999999999
+        },
+        {
+          "start_seconds": 415.01,
+          "end_seconds": 442.58000000000004
+        },
+        {
+          "start_seconds": 807.65,
+          "end_seconds": 843.5600000000001
+        },
+        {
+          "start_seconds": 1196.51,
+          "end_seconds": 1229.0
+        },
+        {
+          "start_seconds": 1543.78,
+          "end_seconds": 1579.9
+        }
+      ]
+    },
+    {
+      "lecture": 27,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "19d9159d0a36adc9bfe6b978d083c41f3a219e78e7806f207592184a96d970a7",
+      "inspected_spans": [
+        {
+          "start_seconds": 38.84,
+          "end_seconds": 79.46
+        },
+        {
+          "start_seconds": 430.99,
+          "end_seconds": 465.96999999999997
+        },
+        {
+          "start_seconds": 839.52,
+          "end_seconds": 872.8499999999999
+        },
+        {
+          "start_seconds": 1256.1,
+          "end_seconds": 1298.1
+        },
+        {
+          "start_seconds": 1603.44,
+          "end_seconds": 1649.5400000000002
+        }
+      ]
+    },
+    {
+      "lecture": 28,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "58a773ffb4a2e9e02289fa74e569215853345f3f9ff84965cc29239e55f12a90",
+      "inspected_spans": [
+        {
+          "start_seconds": 30.679,
+          "end_seconds": 56.53
+        },
+        {
+          "start_seconds": 351.51,
+          "end_seconds": 384.54
+        },
+        {
+          "start_seconds": 684.75,
+          "end_seconds": 717.21
+        },
+        {
+          "start_seconds": 1019.19,
+          "end_seconds": 1052.47
+        },
+        {
+          "start_seconds": 1310.44,
+          "end_seconds": 1344.779
+        }
+      ]
+    },
+    {
+      "lecture": 29,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "c61fb2a63a6437ebee8e6198c113b2b8e06344d625defc2302be0430575c4e51",
+      "inspected_spans": [
+        {
+          "start_seconds": 53.66,
+          "end_seconds": 83.75
+        },
+        {
+          "start_seconds": 588.86,
+          "end_seconds": 622.5200000000001
+        },
+        {
+          "start_seconds": 1144.43,
+          "end_seconds": 1176.3799999999999
+        },
+        {
+          "start_seconds": 1702.05,
+          "end_seconds": 1745.9699999999998
+        },
+        {
+          "start_seconds": 2186.49,
+          "end_seconds": 2228.8799999999997
+        }
+      ]
+    },
+    {
+      "lecture": 30,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "d2d34f3c3fe32b15b5f1d2530b6a0c45254e518c862331422c88d0706eb96e9c",
+      "inspected_spans": [
+        {
+          "start_seconds": 53.69,
+          "end_seconds": 92.03
+        },
+        {
+          "start_seconds": 588.75,
+          "end_seconds": 621.9
+        },
+        {
+          "start_seconds": 1149.22,
+          "end_seconds": 1189.6599999999999
+        },
+        {
+          "start_seconds": 1717.76,
+          "end_seconds": 1758.35
+        },
+        {
+          "start_seconds": 2201.36,
+          "end_seconds": 2237.0
+        }
+      ]
+    },
+    {
+      "lecture": 31,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "41669d1174761574a84641abe330634ccb056a9b564e7b23a082aefa55e66fc4",
+      "inspected_spans": [
+        {
+          "start_seconds": 42.47,
+          "end_seconds": 84.5
+        },
+        {
+          "start_seconds": 482.65,
+          "end_seconds": 521.23
+        },
+        {
+          "start_seconds": 943.98,
+          "end_seconds": 984.53
+        },
+        {
+          "start_seconds": 1406.02,
+          "end_seconds": 1443.19
+        },
+        {
+          "start_seconds": 1808.56,
+          "end_seconds": 1845.7
+        }
+      ]
+    },
+    {
+      "lecture": 32,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "f98c4b26f756067a8a31d3df021d574a7f92ba2552e31cae76417460ddd8a3da",
+      "inspected_spans": [
+        {
+          "start_seconds": 35.81,
+          "end_seconds": 70.73
+        },
+        {
+          "start_seconds": 380.06,
+          "end_seconds": 423.76
+        },
+        {
+          "start_seconds": 742.06,
+          "end_seconds": 776.4399999999999
+        },
+        {
+          "start_seconds": 1103.43,
+          "end_seconds": 1140.18
+        },
+        {
+          "start_seconds": 1419.89,
+          "end_seconds": 1460.1499999999999
+        }
+      ]
+    },
+    {
+      "lecture": 33,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "dbe6076fb9dd004364aa8a0a5a870abd94b5ab5e56027ca8327389776faf6559",
+      "inspected_spans": [
+        {
+          "start_seconds": 38.21,
+          "end_seconds": 80.63
+        },
+        {
+          "start_seconds": 426.84,
+          "end_seconds": 465.51
+        },
+        {
+          "start_seconds": 829.55,
+          "end_seconds": 868.22
+        },
+        {
+          "start_seconds": 1235.85,
+          "end_seconds": 1272.21
+        },
+        {
+          "start_seconds": 1584.09,
+          "end_seconds": 1620.6299999999999
+        }
+      ]
+    },
+    {
+      "lecture": 34,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "8047417fe6d8e2658c07ea5d97b1b2f51dd10c3a1c4117deb78d58938b71ba2a",
+      "inspected_spans": [
+        {
+          "start_seconds": 36.35,
+          "end_seconds": 72.71
+        },
+        {
+          "start_seconds": 417.5,
+          "end_seconds": 471.48
+        },
+        {
+          "start_seconds": 807.88,
+          "end_seconds": 846.82
+        },
+        {
+          "start_seconds": 1207.4,
+          "end_seconds": 1247.31
+        },
+        {
+          "start_seconds": 1552.59,
+          "end_seconds": 1605.99
+        }
+      ]
+    },
+    {
+      "lecture": 35,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "46ab53471ffb59fd8e776465589851deca4810e2b02fc80b2f0aa4ea78236a0a",
+      "inspected_spans": [
+        {
+          "start_seconds": 38.72,
+          "end_seconds": 72.2
+        },
+        {
+          "start_seconds": 426.89,
+          "end_seconds": 486.10999999999996
+        },
+        {
+          "start_seconds": 831.96,
+          "end_seconds": 860.28
+        },
+        {
+          "start_seconds": 1240.59,
+          "end_seconds": 1272.87
+        },
+        {
+          "start_seconds": 1597.46,
+          "end_seconds": 1638.21
+        }
+      ]
+    },
+    {
+      "lecture": 36,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "3c31de09985b33129b37fa218abcd8d72323fa189c32aa31de7d426e2840b6c3",
+      "inspected_spans": [
+        {
+          "start_seconds": 38.69,
+          "end_seconds": 84.38
+        },
+        {
+          "start_seconds": 421.95,
+          "end_seconds": 459.03000000000003
+        },
+        {
+          "start_seconds": 813.46,
+          "end_seconds": 854.16
+        },
+        {
+          "start_seconds": 1214.19,
+          "end_seconds": 1247.4299999999998
+        },
+        {
+          "start_seconds": 1564.3,
+          "end_seconds": 1598.44
+        }
+      ]
+    },
+    {
+      "lecture": 37,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "9300376d799a4f3beb670596667d7cdba51154e2db1805b681c34da0b45319c6",
+      "inspected_spans": [
+        {
+          "start_seconds": 37.64,
+          "end_seconds": 75.35
+        },
+        {
+          "start_seconds": 408.72,
+          "end_seconds": 458.11
+        },
+        {
+          "start_seconds": 801.76,
+          "end_seconds": 849.7
+        },
+        {
+          "start_seconds": 1189.49,
+          "end_seconds": 1240.04
+        },
+        {
+          "start_seconds": 1530.13,
+          "end_seconds": 1571.65
+        }
+      ]
+    },
+    {
+      "lecture": 38,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "83bc2042876e6d70da90b97dbfd5440aaf33df262857fd91eab1a5f9b95ffe5c",
+      "inspected_spans": [
+        {
+          "start_seconds": 28.52,
+          "end_seconds": 68.57
+        },
+        {
+          "start_seconds": 341.17,
+          "end_seconds": 373.48
+        },
+        {
+          "start_seconds": 657.07,
+          "end_seconds": 697.96
+        },
+        {
+          "start_seconds": 981.73,
+          "end_seconds": 1027.57
+        },
+        {
+          "start_seconds": 1270.94,
+          "end_seconds": 1326.4399999999998
+        }
+      ]
+    },
+    {
+      "lecture": 39,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "b8e4257809853a7e3ad851f3aeb2c1d2066f671c93873c7a5744a039639620c6",
+      "inspected_spans": [
+        {
+          "start_seconds": 38.96,
+          "end_seconds": 79.25
+        },
+        {
+          "start_seconds": 407.96,
+          "end_seconds": 456.74
+        },
+        {
+          "start_seconds": 797.58,
+          "end_seconds": 873.39
+        },
+        {
+          "start_seconds": 1192.96,
+          "end_seconds": 1257.67
+        },
+        {
+          "start_seconds": 1566.22,
+          "end_seconds": 1616.02
+        }
+      ]
+    },
+    {
+      "lecture": 40,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "2df22590fa681ef2ddba6285b36950cb5ecb175748d2c357c447c1aa2157c138",
+      "inspected_spans": [
+        {
+          "start_seconds": 35.66,
+          "end_seconds": 71.99000000000001
+        },
+        {
+          "start_seconds": 381.5,
+          "end_seconds": 441.41999999999996
+        },
+        {
+          "start_seconds": 749.02,
+          "end_seconds": 834.52
+        },
+        {
+          "start_seconds": 1115.55,
+          "end_seconds": 1146.84
+        },
+        {
+          "start_seconds": 1431.78,
+          "end_seconds": 1466.34
+        }
+      ]
+    },
+    {
+      "lecture": 41,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "88b0d66eca7c4785a163f2e0143a7341b55352d610c0d4f8972569f9f0166650",
+      "inspected_spans": [
+        {
+          "start_seconds": 49.01,
+          "end_seconds": 87.92
+        },
+        {
+          "start_seconds": 553.79,
+          "end_seconds": 591.6
+        },
+        {
+          "start_seconds": 1079.76,
+          "end_seconds": 1125.12
+        },
+        {
+          "start_seconds": 1609.89,
+          "end_seconds": 1642.27
+        },
+        {
+          "start_seconds": 2062.18,
+          "end_seconds": 2098.15
+        }
+      ]
+    },
+    {
+      "lecture": 42,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "91db777ab64a6a950fca367f6ca36f0c8af16e3e20cd1f6ca77683c635b51761",
+      "inspected_spans": [
+        {
+          "start_seconds": 38.42,
+          "end_seconds": 81.35000000000001
+        },
+        {
+          "start_seconds": 393.72,
+          "end_seconds": 431.43
+        },
+        {
+          "start_seconds": 770.24,
+          "end_seconds": 813.29
+        },
+        {
+          "start_seconds": 1148.5,
+          "end_seconds": 1181.98
+        },
+        {
+          "start_seconds": 1476.2,
+          "end_seconds": 1514.37
+        }
+      ]
+    },
+    {
+      "lecture": 43,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "5fb75f848399561ebbda2116303a713d09938585795cb24084e6039f6d333c6f",
+      "inspected_spans": [
+        {
+          "start_seconds": 37.61,
+          "end_seconds": 75.86
+        },
+        {
+          "start_seconds": 413.36,
+          "end_seconds": 453.21999999999997
+        },
+        {
+          "start_seconds": 806.23,
+          "end_seconds": 837.69
+        },
+        {
+          "start_seconds": 1195.55,
+          "end_seconds": 1237.1599999999999
+        },
+        {
+          "start_seconds": 1536.92,
+          "end_seconds": 1576.82
+        }
+      ]
+    },
+    {
+      "lecture": 44,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "2b736766ac4cb55c1fde906a367a2b69df8efede2d542d98f14ca1fb5127485d",
+      "inspected_spans": [
+        {
+          "start_seconds": 46.01,
+          "end_seconds": 79.94
+        },
+        {
+          "start_seconds": 457.25,
+          "end_seconds": 490.61
+        },
+        {
+          "start_seconds": 881.0,
+          "end_seconds": 941.88
+        },
+        {
+          "start_seconds": 1306.08,
+          "end_seconds": 1343.0
+        },
+        {
+          "start_seconds": 1680.01,
+          "end_seconds": 1720.8899999999999
+        }
+      ]
+    },
+    {
+      "lecture": 45,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "ff0a20f21133041676735de6275ffd779ad57b09b8f5e280a4c6b66efdc37131",
+      "inspected_spans": [
+        {
+          "start_seconds": 44.879,
+          "end_seconds": 86.11
+        },
+        {
+          "start_seconds": 453.19,
+          "end_seconds": 512.419
+        },
+        {
+          "start_seconds": 899.6,
+          "end_seconds": 987.7489999999999
+        },
+        {
+          "start_seconds": 1331.24,
+          "end_seconds": 1383.99
+        },
+        {
+          "start_seconds": 1703.491,
+          "end_seconds": 1763.74
+        }
+      ]
+    },
+    {
+      "lecture": 46,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "a82bec21f05b4d8789f7c358dd35cbd572100678b830a0da7e2499ec93144469",
+      "inspected_spans": [
+        {
+          "start_seconds": 34.64,
+          "end_seconds": 85.97
+        },
+        {
+          "start_seconds": 392.2,
+          "end_seconds": 447.76
+        },
+        {
+          "start_seconds": 754.23,
+          "end_seconds": 803.85
+        },
+        {
+          "start_seconds": 1124.78,
+          "end_seconds": 1170.3999999999999
+        },
+        {
+          "start_seconds": 1445.34,
+          "end_seconds": 1490.3400000000001
+        }
+      ]
+    },
+    {
+      "lecture": 47,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "6d598f44c8df68078fc35d7105f8317fe4432efa9cfde275a71e2400c114f8f3",
+      "inspected_spans": [
+        {
+          "start_seconds": 41.39,
+          "end_seconds": 83.6
+        },
+        {
+          "start_seconds": 464.55,
+          "end_seconds": 499.46999999999997
+        },
+        {
+          "start_seconds": 913.18,
+          "end_seconds": 974.8
+        },
+        {
+          "start_seconds": 1352.38,
+          "end_seconds": 1385.74
+        },
+        {
+          "start_seconds": 1754.13,
+          "end_seconds": 1801.08
+        }
+      ]
+    },
+    {
+      "lecture": 48,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "53baa37ce0af692fb81d01007458f8bedd799684815f049710063853348baaa9",
+      "inspected_spans": [
+        {
+          "start_seconds": 41.24,
+          "end_seconds": 95.57
+        },
+        {
+          "start_seconds": 462.77,
+          "end_seconds": 490.42999999999995
+        },
+        {
+          "start_seconds": 905.06,
+          "end_seconds": 936.98
+        },
+        {
+          "start_seconds": 1343.01,
+          "end_seconds": 1378.6699999999998
+        },
+        {
+          "start_seconds": 1732.54,
+          "end_seconds": 1767.52
+        }
+      ]
+    },
+    {
+      "lecture": 49,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "53a7d3b4d34e98f27b5ba856c1adae031c389712d40dc982d3a03801efbeadee",
+      "inspected_spans": [
+        {
+          "start_seconds": 34.19,
+          "end_seconds": 74.21
+        },
+        {
+          "start_seconds": 374.8,
+          "end_seconds": 409.84
+        },
+        {
+          "start_seconds": 736.21,
+          "end_seconds": 783.97
+        },
+        {
+          "start_seconds": 1095.83,
+          "end_seconds": 1156.25
+        },
+        {
+          "start_seconds": 1412.37,
+          "end_seconds": 1465.53
+        }
+      ]
+    },
+    {
+      "lecture": 50,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "051a3e603b5751a957f988440c0cb3255259a95f8da16762487e1d830929061f",
+      "inspected_spans": [
+        {
+          "start_seconds": 57.8,
+          "end_seconds": 105.41
+        },
+        {
+          "start_seconds": 672.38,
+          "end_seconds": 711.86
+        },
+        {
+          "start_seconds": 1315.53,
+          "end_seconds": 1386.79
+        },
+        {
+          "start_seconds": 1954.97,
+          "end_seconds": 1979.78
+        },
+        {
+          "start_seconds": 2512.22,
+          "end_seconds": 2565.45
+        }
+      ]
+    },
+    {
+      "lecture": 51,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "07d4e4ce0b4390f1174776f5f19baed8a76f1a3eebb49f4eeab9afa761496092",
+      "inspected_spans": [
+        {
+          "start_seconds": 47.51,
+          "end_seconds": 84.08
+        },
+        {
+          "start_seconds": 499.21,
+          "end_seconds": 526.63
+        },
+        {
+          "start_seconds": 979.04,
+          "end_seconds": 1039.364
+        },
+        {
+          "start_seconds": 1459.67,
+          "end_seconds": 1514.92
+        },
+        {
+          "start_seconds": 1872.42,
+          "end_seconds": 1925.1299999999999
+        }
+      ]
+    },
+    {
+      "lecture": 52,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "687b0caee99bdefcc85b3adcf78cce94c30d5a44bd893337cd199e59c9a86ed5",
+      "inspected_spans": [
+        {
+          "start_seconds": 39.02,
+          "end_seconds": 81.8
+        },
+        {
+          "start_seconds": 450.26,
+          "end_seconds": 500.33
+        },
+        {
+          "start_seconds": 876.62,
+          "end_seconds": 916.2800000000001
+        },
+        {
+          "start_seconds": 1314.28,
+          "end_seconds": 1371.4
+        },
+        {
+          "start_seconds": 1693.05,
+          "end_seconds": 1751.94
+        }
+      ]
+    },
+    {
+      "lecture": 53,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "d59246968728b1ff79f8af768f45c866a8e670514b0da8ee82be2485780be6e7",
+      "inspected_spans": [
+        {
+          "start_seconds": 38.75,
+          "end_seconds": 102.22999999999999
+        },
+        {
+          "start_seconds": 425.28,
+          "end_seconds": 476.03999999999996
+        },
+        {
+          "start_seconds": 838.24,
+          "end_seconds": 916.99
+        },
+        {
+          "start_seconds": 1224.89,
+          "end_seconds": 1271.15
+        },
+        {
+          "start_seconds": 1580.02,
+          "end_seconds": 1633.84
+        }
+      ]
+    },
+    {
+      "lecture": 54,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "080e6a433c01a9bd54ba21268ffd0d6f767bab39b6579f7a9b8d5ec35de741d3",
+      "inspected_spans": [
+        {
+          "start_seconds": 53.6,
+          "end_seconds": 97.58000000000001
+        },
+        {
+          "start_seconds": 644.077,
+          "end_seconds": 690.88
+        },
+        {
+          "start_seconds": 1262.96,
+          "end_seconds": 1304.39
+        },
+        {
+          "start_seconds": 1865.42,
+          "end_seconds": 1917.08
+        },
+        {
+          "start_seconds": 2393.78,
+          "end_seconds": 2429.87
+        }
+      ]
+    },
+    {
+      "lecture": 55,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "825e61c7e38df2b9253c43dd78223f388883d0cf4c298056829e5ef2cca57399",
+      "inspected_spans": [
+        {
+          "start_seconds": 42.59,
+          "end_seconds": 81.05
+        },
+        {
+          "start_seconds": 479.16,
+          "end_seconds": 536.9200000000001
+        },
+        {
+          "start_seconds": 933.71,
+          "end_seconds": 964.85
+        },
+        {
+          "start_seconds": 1390.01,
+          "end_seconds": 1430.18
+        },
+        {
+          "start_seconds": 1797.48,
+          "end_seconds": 1854.14
+        }
+      ]
+    },
+    {
+      "lecture": 56,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "586c9ee808858441bbfa96353f8add5b88770d43567ec4b4e405c4686023c601",
+      "inspected_spans": [
+        {
+          "start_seconds": 41.66,
+          "end_seconds": 83.51
+        },
+        {
+          "start_seconds": 448.2,
+          "end_seconds": 502.22999999999996
+        },
+        {
+          "start_seconds": 868.05,
+          "end_seconds": 911.1899999999999
+        },
+        {
+          "start_seconds": 1295.02,
+          "end_seconds": 1336.9599999999998
+        },
+        {
+          "start_seconds": 1657.27,
+          "end_seconds": 1698.58
+        }
+      ]
+    },
+    {
+      "lecture": 57,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "064e168239052d5e89ef2cef23a5670735d08edd8bb1d797cf4285cca32c4c86",
+      "inspected_spans": [
+        {
+          "start_seconds": 38.96,
+          "end_seconds": 82.88
+        },
+        {
+          "start_seconds": 452.85,
+          "end_seconds": 485.58000000000004
+        },
+        {
+          "start_seconds": 894.55,
+          "end_seconds": 964.2099999999999
+        },
+        {
+          "start_seconds": 1310.79,
+          "end_seconds": 1362.66
+        },
+        {
+          "start_seconds": 1690.53,
+          "end_seconds": 1755.6000000000001
+        }
+      ]
+    },
+    {
+      "lecture": 58,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "fa45326fa3b3711f0a564ae6377dc6c41bbe2e3d5b5d1ea543f681c5ab00dc1b",
+      "inspected_spans": [
+        {
+          "start_seconds": 43.79,
+          "end_seconds": 95.75
+        },
+        {
+          "start_seconds": 441.26,
+          "end_seconds": 488.99
+        },
+        {
+          "start_seconds": 863.77,
+          "end_seconds": 918.77
+        },
+        {
+          "start_seconds": 1285.32,
+          "end_seconds": 1323.12
+        },
+        {
+          "start_seconds": 1652.95,
+          "end_seconds": 1722.06
+        }
+      ]
+    },
+    {
+      "lecture": 59,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "4366d3158c6e1add1b743bad060478ffa19c4175eebc7abf4bc7cddc8e273d1b",
+      "inspected_spans": [
+        {
+          "start_seconds": 31.49,
+          "end_seconds": 72.26
+        },
+        {
+          "start_seconds": 367.24,
+          "end_seconds": 402.73
+        },
+        {
+          "start_seconds": 714.59,
+          "end_seconds": 751.5500000000001
+        },
+        {
+          "start_seconds": 1060.18,
+          "end_seconds": 1105.24
+        },
+        {
+          "start_seconds": 1366.69,
+          "end_seconds": 1410.37
+        }
+      ]
+    },
+    {
+      "lecture": 60,
+      "method": "distributed selected caption spans; not full sequential reading",
+      "caption_sha256": "128f77f2e50417ccd4557a9746b3efab102a3cb9edbbd0d7da2b397353c2deb2",
+      "inspected_spans": [
+        {
+          "start_seconds": 57.8,
+          "end_seconds": 93.14
+        },
+        {
+          "start_seconds": 662.7,
+          "end_seconds": 693.69
+        },
+        {
+          "start_seconds": 1286.01,
+          "end_seconds": 1314.75
+        },
+        {
+          "start_seconds": 1914.11,
+          "end_seconds": 1951.5200000000002
+        },
+        {
+          "start_seconds": 2456.12,
+          "end_seconds": 2495.06
+        }
+      ]
+    }
+  ],
+  "chapter_maps": [
+    {
+      "chapter": "ch01",
+      "lectures": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "objectives": [
+        "Derive the solar dilution and planetary energy budgets",
+        "Distinguish atmospheric sources, escape, and oxygen accumulation",
+        "Compare planetary atmospheres without confusing correlation with cause"
+      ],
+      "sections": [
+        {
+          "heading": "Three solar inputs have different coupling mechanisms",
+          "lecture": 1,
+          "video_id": "ZKgSU0f2tmY",
+          "navigation_seconds": 505,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "The Sun produces energy inside and releases it through its atmosphere",
+          "lecture": 2,
+          "video_id": "o3PHRq16UR8",
+          "navigation_seconds": 59,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "A spherical planet receives sunlight through a disk",
+          "lecture": 1,
+          "video_id": "ZKgSU0f2tmY",
+          "navigation_seconds": 1879,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "Atmospheric evolution is a reservoir problem",
+          "lecture": 3,
+          "video_id": "YKM6xhBK738",
+          "navigation_seconds": 870,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "Producing oxygen is different from accumulating it",
+          "lecture": 4,
+          "video_id": "CmzHCB7YdeQ",
+          "navigation_seconds": 1068,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "Planetary comparisons test mechanisms",
+          "lecture": 5,
+          "video_id": "GV7q8rRXjNk",
+          "navigation_seconds": 34,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        }
+      ],
+      "evidence_classes": [
+        "caption-topic association",
+        "derived model under assumptions",
+        "original numerical construction",
+        "finite implementation check"
+      ],
+      "review": "scientific self-review; no independent acceptance"
+    },
+    {
+      "chapter": "ch02",
+      "lectures": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "objectives": [
+        "Distinguish thermal, compositional, and electrical classifications",
+        "Derive optical depth and the altitude of energy deposition",
+        "Explain why high temperature need not mean high heat content"
+      ],
+      "sections": [
+        {
+          "heading": "Composition is a mixture, with variable and trace constituents",
+          "lecture": 6,
+          "video_id": "493kRhypV4M",
+          "navigation_seconds": 325,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "Thermal layers describe the sign of a temperature gradient",
+          "lecture": 7,
+          "video_id": "A7nD35zJsic",
+          "navigation_seconds": 564,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "Electrical layers overlap thermal layers",
+          "lecture": 8,
+          "video_id": "DIQtNjUcSe8",
+          "navigation_seconds": 36,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "Absorption depends on cross section and column abundance",
+          "lecture": 9,
+          "video_id": "YeWcLtpeBxk",
+          "navigation_seconds": 608,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "Shortwave input and longwave output have different spectra",
+          "lecture": 9,
+          "video_id": "YeWcLtpeBxk",
+          "navigation_seconds": 1183,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        }
+      ],
+      "evidence_classes": [
+        "caption-topic association",
+        "derived model under assumptions",
+        "original numerical construction",
+        "finite implementation check"
+      ],
+      "review": "scientific self-review; no independent acceptance"
+    },
+    {
+      "chapter": "ch03",
+      "lectures": [
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "objectives": [
+        "Construct the rotating-frame momentum budget",
+        "Derive Coriolis and centrifugal terms with consistent signs",
+        "Compare viscous, geostrophic, and curved-flow balances"
+      ],
+      "sections": [
+        {
+          "heading": "A pressure gradient produces acceleration",
+          "lecture": 10,
+          "video_id": "TPosUChdlXo",
+          "navigation_seconds": 1604,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "Viscosity transports momentum across velocity gradients",
+          "lecture": 12,
+          "video_id": "lEttZ1ckPhw",
+          "navigation_seconds": 371,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "Rotation changes the acceleration seen by an observer",
+          "lecture": 13,
+          "video_id": "4ubK-uvA5Fk",
+          "navigation_seconds": 404,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "Horizontal components determine the sign of the deflection",
+          "lecture": 14,
+          "video_id": "8ms558guvXk",
+          "navigation_seconds": 382,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        }
+      ],
+      "evidence_classes": [
+        "caption-topic association",
+        "derived model under assumptions",
+        "original numerical construction",
+        "finite implementation check"
+      ],
+      "review": "scientific self-review; no independent acceptance"
+    },
+    {
+      "chapter": "ch04",
+      "lectures": [
+        15,
+        16,
+        20
+      ],
+      "objectives": [
+        "Derive hydrostatic and hypsometric relations",
+        "Distinguish geometric and geopotential height",
+        "Quantify scale height and the limits of hydrostatic balance"
+      ],
+      "sections": [
+        {
+          "heading": "Pressure supports the overlying column",
+          "lecture": 15,
+          "video_id": "QC-oC7QifHo",
+          "navigation_seconds": 558,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "Geopotential measures work against gravity",
+          "lecture": 16,
+          "video_id": "1c7rZq2VZlo",
+          "navigation_seconds": 488,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "The hypsometric relation turns temperature into thickness",
+          "lecture": 16,
+          "video_id": "1c7rZq2VZlo",
+          "navigation_seconds": 963,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "A scale height is local unless its coefficients are constant",
+          "lecture": 20,
+          "video_id": "_GV1zMivihM",
+          "navigation_seconds": 1325,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        }
+      ],
+      "evidence_classes": [
+        "caption-topic association",
+        "derived model under assumptions",
+        "original numerical construction",
+        "finite implementation check"
+      ],
+      "review": "scientific self-review; no independent acceptance"
+    },
+    {
+      "chapter": "ch05",
+      "lectures": [
+        17,
+        18,
+        19,
+        21,
+        22
+      ],
+      "objectives": [
+        "Derive gas-mixture and virtual-temperature formulas",
+        "Build the first-law and specific-heat relations",
+        "Derive potential temperature and the dry adiabatic lapse rate"
+      ],
+      "sections": [
+        {
+          "heading": "Define the system before applying conservation",
+          "lecture": 17,
+          "video_id": "cIFM7hhpG9I",
+          "navigation_seconds": 445,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "Gas mixtures require consistent mass and mole weights",
+          "lecture": 18,
+          "video_id": "k0pQpW4HB9U",
+          "navigation_seconds": 686,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "Virtual temperature isolates the density effect of vapor",
+          "lecture": 19,
+          "video_id": "SxvJiB2LnCU",
+          "navigation_seconds": 1218,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "Heat and work enter through the first law",
+          "lecture": 21,
+          "video_id": "sWDYjZ6T_NA",
+          "navigation_seconds": 426,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "Potential temperature removes reversible pressure work",
+          "lecture": 22,
+          "video_id": "TVY9xaRFY4Y",
+          "navigation_seconds": 1535,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "The dry adiabatic lapse rate comes from expansion work",
+          "lecture": 22,
+          "video_id": "TVY9xaRFY4Y",
+          "navigation_seconds": 805,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        }
+      ],
+      "evidence_classes": [
+        "caption-topic association",
+        "derived model under assumptions",
+        "original numerical construction",
+        "finite implementation check"
+      ],
+      "review": "scientific self-review; no independent acceptance"
+    },
+    {
+      "chapter": "ch06",
+      "lectures": [
+        23,
+        24,
+        25
+      ],
+      "objectives": [
+        "Convert consistently among humidity variables",
+        "Derive the temperature sensitivity of saturation",
+        "Distinguish reversible moist ascent from precipitation fallout"
+      ],
+      "sections": [
+        {
+          "heading": "Mixing ratio, specific humidity, and relative humidity differ",
+          "lecture": 23,
+          "video_id": "W6F15kMISiU",
+          "navigation_seconds": 446,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "Saturation pressure follows a phase-equilibrium constraint",
+          "lecture": 23,
+          "video_id": "W6F15kMISiU",
+          "navigation_seconds": 867,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "Dew point is an inverse saturation calculation",
+          "lecture": 24,
+          "video_id": "rMO3o8AOQoc",
+          "navigation_seconds": 433,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "Latent heat changes the parcel path after condensation",
+          "lecture": 25,
+          "video_id": "XdoW_7_pD2M",
+          "navigation_seconds": 37,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "Equivalent potential temperature needs a process convention",
+          "lecture": 25,
+          "video_id": "XdoW_7_pD2M",
+          "navigation_seconds": 1417,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        }
+      ],
+      "evidence_classes": [
+        "caption-topic association",
+        "derived model under assumptions",
+        "original numerical construction",
+        "finite implementation check"
+      ],
+      "review": "scientific self-review; no independent acceptance"
+    },
+    {
+      "chapter": "ch07",
+      "lectures": [
+        26,
+        27,
+        28,
+        29
+      ],
+      "objectives": [
+        "Calculate parcel buoyancy and a lifting condensation level",
+        "Compare lifting mechanisms and parcel paths",
+        "Separate condensation from the onset of rainfall"
+      ],
+      "sections": [
+        {
+          "heading": "Buoyancy is a density comparison at approximately equal pressure",
+          "lecture": 26,
+          "video_id": "jrbSaxeUhvw",
+          "navigation_seconds": 40,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "Lifting cools an unsaturated parcel through expansion",
+          "lecture": 28,
+          "video_id": "mqxH3U43sak",
+          "navigation_seconds": 351,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "Lifting mechanisms change the trajectory, not the saturation law",
+          "lecture": 29,
+          "video_id": "t4vptdL8PIE",
+          "navigation_seconds": 588,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "Saturation does not guarantee that a parcel remains buoyant",
+          "lecture": 29,
+          "video_id": "t4vptdL8PIE",
+          "navigation_seconds": 2186,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "Droplets need an activation and growth pathway",
+          "lecture": 27,
+          "video_id": "YcvqRhqG_3c",
+          "navigation_seconds": 1256,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        }
+      ],
+      "evidence_classes": [
+        "caption-topic association",
+        "derived model under assumptions",
+        "original numerical construction",
+        "finite implementation check"
+      ],
+      "review": "scientific self-review; no independent acceptance"
+    },
+    {
+      "chapter": "ch08",
+      "lectures": [
+        30,
+        31
+      ],
+      "objectives": [
+        "Relate cloud names to observable morphology",
+        "Distinguish appearance from inferred dynamics",
+        "Explain fog through water and energy budgets"
+      ],
+      "sections": [
+        {
+          "heading": "Genera classify observable form",
+          "lecture": 30,
+          "video_id": "M4xMMkIwIQY",
+          "navigation_seconds": 1717,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "Structure suggests mechanisms without proving them",
+          "lecture": 30,
+          "video_id": "M4xMMkIwIQY",
+          "navigation_seconds": 2201,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "Fog is a cloud with a surface visibility consequence",
+          "lecture": 31,
+          "video_id": "fcQGLvcJimE",
+          "navigation_seconds": 944,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        }
+      ],
+      "evidence_classes": [
+        "caption-topic association",
+        "derived model under assumptions",
+        "original numerical construction",
+        "finite implementation check"
+      ],
+      "review": "scientific self-review; no independent acceptance"
+    },
+    {
+      "chapter": "ch09",
+      "lectures": [
+        32,
+        33,
+        34
+      ],
+      "objectives": [
+        "Derive the Brunt–Väisälä frequency",
+        "Classify dry and saturated stability consistently",
+        "Calculate CAPE while recognizing entrainment and inhibition"
+      ],
+      "sections": [
+        {
+          "heading": "Linear stability follows the displaced parcel",
+          "lecture": 32,
+          "video_id": "uoAXVHQRVxo",
+          "navigation_seconds": 380,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "Stable, unstable, and neutral states have different solutions",
+          "lecture": 33,
+          "video_id": "XUvfCQFwjKk",
+          "navigation_seconds": 426,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "Potential temperature gives an equivalent dry criterion",
+          "lecture": 34,
+          "video_id": "3IRknqo9-oc",
+          "navigation_seconds": 1552,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "Conditional instability depends on the parcel's phase path",
+          "lecture": 34,
+          "video_id": "3IRknqo9-oc",
+          "navigation_seconds": 1207,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        }
+      ],
+      "evidence_classes": [
+        "caption-topic association",
+        "derived model under assumptions",
+        "original numerical construction",
+        "finite implementation check"
+      ],
+      "review": "scientific self-review; no independent acceptance"
+    },
+    {
+      "chapter": "ch10",
+      "lectures": [
+        35,
+        36
+      ],
+      "objectives": [
+        "Distinguish warm-rain and ice-phase pathways",
+        "Relate a drop distribution to rain rate and radar reflectivity",
+        "Evaluate seeding and measurement claims with a counterfactual"
+      ],
+      "sections": [
+        {
+          "heading": "Precipitation requires growth and survival",
+          "lecture": 35,
+          "video_id": "1RNOf0liDUo",
+          "navigation_seconds": 38,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "The temperature profile helps distinguish surface forms",
+          "lecture": 35,
+          "video_id": "1RNOf0liDUo",
+          "navigation_seconds": 1240,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "Rain rate is a volume-flux moment",
+          "lecture": 36,
+          "video_id": "cqafKB6rS24",
+          "navigation_seconds": 38,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "Radar reflectivity weights large particles strongly",
+          "lecture": 36,
+          "video_id": "cqafKB6rS24",
+          "navigation_seconds": 421,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        }
+      ],
+      "evidence_classes": [
+        "caption-topic association",
+        "derived model under assumptions",
+        "original numerical construction",
+        "finite implementation check"
+      ],
+      "review": "scientific self-review; no independent acceptance"
+    },
+    {
+      "chapter": "ch11",
+      "lectures": [
+        37,
+        38,
+        39,
+        40
+      ],
+      "objectives": [
+        "Derive curvature and solute corrections",
+        "Find a Köhler activation threshold",
+        "Derive the radius-squared growth law and thermal resistance"
+      ],
+      "sections": [
+        {
+          "heading": "Curvature raises equilibrium vapor pressure",
+          "lecture": 37,
+          "video_id": "O-eWsO21FbY",
+          "navigation_seconds": 408,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "Solute lowers water activity",
+          "lecture": 38,
+          "video_id": "EjwuGTdW2g8",
+          "navigation_seconds": 341,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "A Köhler maximum defines activation",
+          "lecture": 38,
+          "video_id": "EjwuGTdW2g8",
+          "navigation_seconds": 1270,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "Diffusion supplies mass through a surrounding vapor field",
+          "lecture": 39,
+          "video_id": "HyNTymAniqY",
+          "navigation_seconds": 1193,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "Latent heating adds a second transport resistance",
+          "lecture": 40,
+          "video_id": "cNj6Io8xbHg",
+          "navigation_seconds": 749,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        }
+      ],
+      "evidence_classes": [
+        "caption-topic association",
+        "derived model under assumptions",
+        "original numerical construction",
+        "finite implementation check"
+      ],
+      "review": "scientific self-review; no independent acceptance"
+    },
+    {
+      "chapter": "ch12",
+      "lectures": [
+        41,
+        42,
+        43
+      ],
+      "objectives": [
+        "Construct a charge-conserving photochemical budget",
+        "Distinguish production, recombination, attachment, and transport",
+        "Explain layered ionization without fixed universal boundaries"
+      ],
+      "sections": [
+        {
+          "heading": "Ionized and neutral species coexist",
+          "lecture": 41,
+          "video_id": "IppFlxNN82U",
+          "navigation_seconds": 49,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "Photoionization requires an energetic photon and an available absorber",
+          "lecture": 42,
+          "video_id": "nYOBzgmvYeI",
+          "navigation_seconds": 393,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "Reaction names identify different charge consequences",
+          "lecture": 42,
+          "video_id": "nYOBzgmvYeI",
+          "navigation_seconds": 1148,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "Effective first-order removal behaves differently",
+          "lecture": 43,
+          "video_id": "uxBHyzUNR98",
+          "navigation_seconds": 1195,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        }
+      ],
+      "evidence_classes": [
+        "caption-topic association",
+        "derived model under assumptions",
+        "original numerical construction",
+        "finite implementation check"
+      ],
+      "review": "scientific self-review; no independent acceptance"
+    },
+    {
+      "chapter": "ch13",
+      "lectures": [
+        44,
+        45,
+        46
+      ],
+      "objectives": [
+        "Derive the Chapman production profile",
+        "Calculate solar-zenith peak shifts",
+        "Distinguish a production maximum from an alpha-layer electron maximum"
+      ],
+      "sections": [
+        {
+          "heading": "Optical depth combines geometry and absorber density",
+          "lecture": 44,
+          "video_id": "js-C8xeDvtw",
+          "navigation_seconds": 457,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "The production maximum occurs at unit slant optical depth",
+          "lecture": 45,
+          "video_id": "pXmuXvCjz-k",
+          "navigation_seconds": 899,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "A normalized height reveals the layer shape",
+          "lecture": 45,
+          "video_id": "pXmuXvCjz-k",
+          "navigation_seconds": 1703,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "The alpha layer uses a specific chemical equilibrium",
+          "lecture": 46,
+          "video_id": "0R4l96VzOpQ",
+          "navigation_seconds": 392,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        }
+      ],
+      "evidence_classes": [
+        "caption-topic association",
+        "derived model under assumptions",
+        "original numerical construction",
+        "finite implementation check"
+      ],
+      "review": "scientific self-review; no independent acceptance"
+    },
+    {
+      "chapter": "ch14",
+      "lectures": [
+        47,
+        48,
+        49,
+        50
+      ],
+      "objectives": [
+        "Relate hydrogen scale height to composition and escape",
+        "Derive linear electrostatic screening",
+        "Check the kinetic and collective conditions for plasma approximations"
+      ],
+      "sections": [
+        {
+          "heading": "A two-stage reaction can control electron lifetime",
+          "lecture": 47,
+          "video_id": "0VpjyG323io",
+          "navigation_seconds": 913,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "A positive test charge attracts electrons",
+          "lecture": 48,
+          "video_id": "XiQXcaXFqoU",
+          "navigation_seconds": 1343,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "Poisson's equation gives a screening length",
+          "lecture": 49,
+          "video_id": "eSQBiaCIH3s",
+          "navigation_seconds": 1095,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "Collective screening requires enough particles and enough time",
+          "lecture": 50,
+          "video_id": "d7HIBrb8Mqg",
+          "navigation_seconds": 1955,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "Plasma oscillations supply a response frequency",
+          "lecture": 50,
+          "video_id": "d7HIBrb8Mqg",
+          "navigation_seconds": 2512,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        }
+      ],
+      "evidence_classes": [
+        "caption-topic association",
+        "derived model under assumptions",
+        "original numerical construction",
+        "finite implementation check"
+      ],
+      "review": "scientific self-review; no independent acceptance"
+    },
+    {
+      "chapter": "ch15",
+      "lectures": [
+        51,
+        52,
+        53,
+        54
+      ],
+      "objectives": [
+        "Solve motion in uniform electric and magnetic fields",
+        "Define gyrofrequency, gyroradius, and guiding center",
+        "Derive the charge-independent electric drift and its energy budget"
+      ],
+      "sections": [
+        {
+          "heading": "Electric acceleration changes kinetic energy",
+          "lecture": 51,
+          "video_id": "m716g9NPyEM",
+          "navigation_seconds": 979,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "A uniform magnetic field produces signed gyromotion",
+          "lecture": 52,
+          "video_id": "Z2GDQDs6jj4",
+          "navigation_seconds": 876,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "The guiding center separates rapid orbit from slow motion",
+          "lecture": 53,
+          "video_id": "eIILR9cax3Q",
+          "navigation_seconds": 838,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "A perpendicular electric field moves both charge signs together",
+          "lecture": 54,
+          "video_id": "D6hJOOljGJI",
+          "navigation_seconds": 1865,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        }
+      ],
+      "evidence_classes": [
+        "caption-topic association",
+        "derived model under assumptions",
+        "original numerical construction",
+        "finite implementation check"
+      ],
+      "review": "scientific self-review; no independent acceptance"
+    },
+    {
+      "chapter": "ch16",
+      "lectures": [
+        55,
+        56,
+        57
+      ],
+      "objectives": [
+        "Derive force, gradient, and curvature drifts",
+        "State the ordering needed for guiding-center theory",
+        "Relate opposite particle drifts to a common current direction"
+      ],
+      "sections": [
+        {
+          "heading": "Guiding-center theory begins with an ordering",
+          "lecture": 55,
+          "video_id": "bGVHTlXvfJ4",
+          "navigation_seconds": 479,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "A gradient in field strength produces a magnetic drift",
+          "lecture": 56,
+          "video_id": "zX0x6b7h4Vg",
+          "navigation_seconds": 448,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "Curvature drift comes from motion along a bent field",
+          "lecture": 56,
+          "video_id": "zX0x6b7h4Vg",
+          "navigation_seconds": 1295,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "A current-free field relates gradient and curvature",
+          "lecture": 57,
+          "video_id": "k9WDmER2RTA",
+          "navigation_seconds": 894,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "Opposite particle drifts can reinforce charge current",
+          "lecture": 57,
+          "video_id": "k9WDmER2RTA",
+          "navigation_seconds": 1690,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        }
+      ],
+      "evidence_classes": [
+        "caption-topic association",
+        "derived model under assumptions",
+        "original numerical construction",
+        "finite implementation check"
+      ],
+      "review": "scientific self-review; no independent acceptance"
+    },
+    {
+      "chapter": "ch17",
+      "lectures": [
+        58,
+        59
+      ],
+      "objectives": [
+        "Derive the magnetic-moment mirror condition",
+        "Compute a pitch-angle loss cone and its solid angle",
+        "Distinguish ideal trapping from scattering and precipitation"
+      ],
+      "sections": [
+        {
+          "heading": "Magnetic moment is an approximate invariant",
+          "lecture": 58,
+          "video_id": "KyHWBi-vKP8",
+          "navigation_seconds": 43,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "Mirror force exchanges parallel and perpendicular energy",
+          "lecture": 58,
+          "video_id": "KyHWBi-vKP8",
+          "navigation_seconds": 1653,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "The pitch angle fixes the required mirror field",
+          "lecture": 59,
+          "video_id": "CgV8cDcnoFQ",
+          "navigation_seconds": 1060,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "A solid-angle fraction is not an escape flux",
+          "lecture": 59,
+          "video_id": "CgV8cDcnoFQ",
+          "navigation_seconds": 1366,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        }
+      ],
+      "evidence_classes": [
+        "caption-topic association",
+        "derived model under assumptions",
+        "original numerical construction",
+        "finite implementation check"
+      ],
+      "review": "scientific self-review; no independent acceptance"
+    },
+    {
+      "chapter": "ch18",
+      "lectures": [
+        60
+      ],
+      "objectives": [
+        "Distinguish chemical excitation from particle precipitation",
+        "Derive competition between radiative decay and collisional quenching",
+        "Connect measured brightness to an ill-conditioned line-of-sight inverse problem"
+      ],
+      "sections": [
+        {
+          "heading": "Airglow and aurora differ in excitation pathways",
+          "lecture": 60,
+          "video_id": "PjV66H6EKIs",
+          "navigation_seconds": 1914,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        },
+        {
+          "heading": "Spectral lines identify energy differences",
+          "lecture": 60,
+          "video_id": "PjV66H6EKIs",
+          "navigation_seconds": 2456,
+          "attribution": "Related inspected topic span; derivations and examples are original teaching constructions."
+        }
+      ],
+      "evidence_classes": [
+        "caption-topic association",
+        "derived model under assumptions",
+        "original numerical construction",
+        "finite implementation check"
+      ],
+      "review": "scientific self-review; no independent acceptance"
+    }
+  ]
+}

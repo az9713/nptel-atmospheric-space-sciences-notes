@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Independent IIT Roorkee NPTEL study notes: 60 lectures, derivations, worked exercises, and executable laboratories.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'">
+<title>Stability, buoyancy oscillations, and convection thresholds · Atmospheric and Space Sciences</title>
+<link rel="stylesheet" href="assets/reader.css"><script defer src="assets/math-config.js"></script>
+<script defer src="assets/mathjax-tex-svg.js"></script><script defer src="assets/reader.js"></script>
+</head><body><a class="skip" href="#main">Skip to content</a><div class="shell">
+<aside><a class="brand" href="index.html">Atmosphere <br>&amp; space</a><p>IIT Roorkee / NPTEL<br>Independent study edition</p>
+<button id="menu" aria-controls="navigation" aria-expanded="false">Contents</button>
+<nav id="navigation" aria-label="Study edition"><a href="index.html">Start and find a chapter</a><a href="source-map.html">Lecture and evidence map</a>
+<a href="study-guide.html">Study guide and notation</a><a href="laboratory.html">Interactive laboratories</a><a href="references.html">References and scope</a><a href="ch01.html" ><span>01</span> Solar energy and the making of an atmosphere</a><a href="ch02.html" ><span>02</span> Vertical structure and radiation coupling</a><a href="ch03.html" ><span>03</span> Forces in a rotating atmosphere</a><a href="ch04.html" ><span>04</span> Hydrostatic columns, thickness, and geopotential</a><a href="ch05.html" ><span>05</span> Thermodynamics of dry and moist air</a><a href="ch06.html" ><span>06</span> Humidity, saturation, and pseudoadiabatic ascent</a><a href="ch07.html" ><span>07</span> Convection, cloud formation, and lifting</a><a href="ch08.html" ><span>08</span> Cloud morphology and fog</a><a href="ch09.html" aria-current=page><span>09</span> Stability, buoyancy oscillations, and convection thresholds</a><a href="ch10.html" ><span>10</span> Precipitation processes and measurement</a><a href="ch11.html" ><span>11</span> Droplet activation and diffusional growth</a><a href="ch12.html" ><span>12</span> Ionospheric layers and reaction networks</a><a href="ch13.html" ><span>13</span> Chapman production and electron-density layers</a><a href="ch14.html" ><span>14</span> Hydrogen, plasma screening, and Debye potential</a><a href="ch15.html" ><span>15</span> Single-particle motion and electric drift</a><a href="ch16.html" ><span>16</span> Magnetic gradients, curvature, and ring current</a><a href="ch17.html" ><span>17</span> Magnetic mirrors and loss cones</a><a href="ch18.html" ><span>18</span> Airglow, aurora, and optical inference</a></nav>
+</aside><main id="main"><p class="meta">Chapter 9 / Lectures <a href="https://www.youtube.com/watch?v=uoAXVHQRVxo">32</a>, <a href="https://www.youtube.com/watch?v=XUvfCQFwjKk">33</a>, <a href="https://www.youtube.com/watch?v=3IRknqo9-oc">34</a></p><h1>Stability, buoyancy oscillations, and convection thresholds</h1><div class="objectives"><strong>What you will learn</strong><ul><li>Derive the Brunt–Väisälä frequency</li><li>Classify dry and saturated stability consistently</li><li>Calculate CAPE while recognizing entrainment and inhibition</li></ul><p><strong>Prerequisites:</strong> Chapters 5–7 and a second-order differential equation.</p></div><div class="toolbar"><button id="solutions">Open solutions and code</button><button id="print">Print / save PDF</button><a href="chapters/ch09.md">Editable notes</a></div><details class="toc"><summary>In this chapter</summary><ul><li><a href="#linear-stability-follows-the-displaced-parcel-lecture-32-0620">Linear stability follows the displaced parcel Lecture 32, 06:20</a></li><li><a href="#stable-unstable-and-neutral-states-have-different-solutions-lecture-33-0706">Stable, unstable, and neutral states have different solutions Lecture 33, 07:06</a></li><li><a href="#potential-temperature-gives-an-equivalent-dry-criterion-lecture-34-2552">Potential temperature gives an equivalent dry criterion Lecture 34, 25:52</a></li><li><a href="#conditional-instability-depends-on-the-parcels-phase-path-lecture-34-2007">Conditional instability depends on the parcel&#x27;s phase path Lecture 34, 20:07</a></li><li><a href="#integrated-buoyancy-connects-a-profile-to-an-energy-scale">Integrated buoyancy connects a profile to an energy scale</a></li><li><a href="#stability-connects-oscillations-and-threshold-problems">Stability connects oscillations and threshold problems</a></li><li><a href="#six-worked-problems">Six worked problems</a></li><li><a href="#source-and-model-boundaries">Source and model boundaries</a></li></ul></details><article>
+<p>A parcel displaced upward may return, accelerate away, or remain at its new height. The correct test compares how the parcel changes with displacement against how the environment changes with height. Merely knowing that the environmental temperature decreases upward does not establish instability.</p>
+<p>Consider dry air initially at 280 K in an environment whose temperature decreases at 6 K km$^{-1}$. An upward displacement cools the parcel near 9.77 K km$^{-1}$, making it colder than its new surroundings. We will derive its restoring acceleration, calculate an oscillation period, and then identify the changes needed for moist convection.</p>
+<h2 id="linear-stability-follows-the-displaced-parcel-lecture-32-0620">Linear stability follows the displaced parcel <a href="https://www.youtube.com/watch?v=uoAXVHQRVxo&amp;t=380s">Lecture 32, 06:20</a></h2>
+<p>Let the original equilibrium height be $z_0$ and the parcel displacement be $\xi=z-z_0$. Let $T_0$ be the common initial parcel and environmental temperature. Write their local profiles as $T_p\approx T_0-\Gamma_p\xi$ and $T_e\approx T_0-\Gamma_e\xi$, where positive $\Gamma$ denotes decreasing temperature upward.</p>
+<p>For dry air at approximately equal pressure, buoyancy is $b=g(T_p-T_e)/T_e$. Linearizing its denominator around $T_0$ gives</p>
+<p>$$\ddot\xi=-N^2\xi,\qquad N^2=\frac{g}{T_0}(\Gamma_p-\Gamma_e).$$</p>
+<p>Here $N$ is the <strong>Brunt–Väisälä angular frequency</strong> when $N^2&gt;0$. Its unit is inverse seconds. The sign is physically checkable: if the parcel cools faster than the environment, an upward displacement makes it colder and creates downward acceleration. Reversing that lapse-rate comparison would reverse the stability diagnosis.</p>
+<p>For a reversible dry-adiabatic parcel, $\Gamma_p\approx\Gamma_d=g/c_{pd}$. With the opening inputs, $N^2\approx1.32\times10^{-4}\ \mathrm{s^{-2}}$, $N\approx0.0115\ \mathrm{s^{-1}}$, and period $2\pi/N\approx547$ s, or about 9.1 minutes. This is a small-displacement parcel oscillation within a locally uniform background, not a universal atmospheric-wave period.</p>
+<h2 id="stable-unstable-and-neutral-states-have-different-solutions-lecture-33-0706">Stable, unstable, and neutral states have different solutions <a href="https://www.youtube.com/watch?v=XUvfCQFwjKk&amp;t=426s">Lecture 33, 07:06</a></h2>
+<p>For $N^2&gt;0$, the solution with initial displacement $\xi_0$ and velocity $w_0$ is</p>
+<p>$$\xi(t)=\xi_0\cos Nt+\frac{w_0}{N}\sin Nt.$$</p>
+<p>The parcel oscillates because buoyancy restores it toward its original level and inertia carries it through. In the ideal model, energy per unit mass $\tfrac12\dot\xi^2+\tfrac12N^2\xi^2$ is conserved. Friction, wave radiation, and mixing can damp the motion; stable does not mean motionless.</p>
+<p>For $N^2&lt;0$, define $\gamma=\sqrt{-N^2}$. The solution is a combination $Ae^{\gamma t}+Be^{-\gamma t}$. A generic perturbation contains a growing component. Exact zero displacement and velocity remain an equilibrium, but that equilibrium is unstable. Instability refers to sensitivity to perturbations, not spontaneous nonzero motion from mathematically exact zero initial data.</p>
+<p>For $N^2=0$, $\ddot\xi=0$ and $\xi=\xi_0+w_0t$. A displaced parcel stays at its new level only when its initial velocity is zero. If given a velocity, it continues in this force-free idealization. Neutral stability does not set the velocity to zero.</p>
+<p><img alt="A dry parcel displaced by 100 metres oscillates around its original height with a period near nine minutes." src="assets/figures/stability.svg"/></p>
+<p><em>Original linear model using the opening 280 K, 6 K km$^{-1}$ environment. The plotted undamped displacement assumes zero initial velocity and constant local stability. <a href="assets/figures/stability.png">PNG</a>.</em></p>
+<h2 id="potential-temperature-gives-an-equivalent-dry-criterion-lecture-34-2552">Potential temperature gives an equivalent dry criterion <a href="https://www.youtube.com/watch?v=3IRknqo9-oc&amp;t=1552s">Lecture 34, 25:52</a></h2>
+<p>For a dry atmosphere with $\theta=T(p_0/p)^{R_d/c_{pd}}$, differentiate logarithmically along the environment:</p>
+<p>$$\frac1\theta\frac{d\theta}{dz}=\frac1T\frac{dT}{dz}-\frac{R_d}{c_{pd}}\frac1p\frac{dp}{dz}.$$</p>
+<p>Using hydrostatic balance and $p=\rho R_dT$ gives</p>
+<p>$$\frac1\theta\frac{d\theta}{dz}=\frac{\Gamma_d-\Gamma_e}{T},\qquad
+N^2=\frac{g}{\theta}\frac{d\theta}{dz}.$$</p>
+<p>Potential temperature increasing upward is dry statically stable. A displaced parcel approximately conserves its own $\theta$ and encounters environmental air with a different $\theta$. That conserved-label comparison is another way to understand the restoring force.</p>
+<p>In a gas-only unsaturated moist environment, virtual potential temperature $\theta_v$ can incorporate compositional density differences under appropriate fixed-composition parcel assumptions. A saturated displacement changes vapor and condensate content and requires a moist stability calculation. Substituting $\theta_v$ mechanically into every moist-cloud problem can omit latent heating and water loading.</p>
+<p>The <a href="https://courses.ems.psu.edu/meteo300/book/export/html/2">Penn State thermodynamics and stability materials</a> provide the parcel framework. The derivation here states its dry hypotheses explicitly so the formula does not acquire an unearned saturated-air interpretation.</p>
+<h2 id="conditional-instability-depends-on-the-parcels-phase-path-lecture-34-2007">Conditional instability depends on the parcel's phase path <a href="https://www.youtube.com/watch?v=3IRknqo9-oc&amp;t=1207s">Lecture 34, 20:07</a></h2>
+<p>Let $\Gamma_m$ be the saturated parcel lapse rate from a specified moist model and assume $\Gamma_m&lt;\Gamma_d$ locally. If $\Gamma_e&lt;\Gamma_m$, both dry and saturated parcels cool faster than the environment during upward displacement: the layer is absolutely stable in this simple lapse-rate classification. If $\Gamma_e&gt;\Gamma_d$, both become relatively warmer: it is absolutely unstable. For $\Gamma_m&lt;\Gamma_e&lt;\Gamma_d$, dry parcels are stable but saturated parcels can be unstable: this is conditional instability.</p>
+<p>The condition does not guarantee initiation. An initially unsaturated parcel may accumulate a temperature deficit before reaching its LCL, as Chapter 7 shows. Additional forced lifting, surface heating, or moisture change may be needed to reach a level where it becomes positively buoyant. The environmental profile above that level also controls whether ascent continues.</p>
+<p>An inversion, where temperature increases upward and $\Gamma_e&lt;0$, is strongly stable to a dry small displacement. Yet stable inversions can coexist with horizontal advection, turbulence driven by shear, and waves. <strong>Static stability</strong> tests a buoyancy mechanism, not every possible dynamical instability.</p>
+<h2 id="integrated-buoyancy-connects-a-profile-to-an-energy-scale">Integrated buoyancy connects a profile to an energy scale</h2>
+<p>Let $b(z)$ be parcel buoyancy along a chosen trajectory. Ignoring drag, mixing, and pressure-work complications beyond the parcel model, vertical kinetic energy obeys</p>
+<p>$$\frac{d(w^2/2)}{dz}=b(z).$$</p>
+<p>Integrating positive buoyancy over an ascent region gives <strong>convective available potential energy</strong>, CAPE, in J kg$^{-1}$:</p>
+<p>$$\mathrm{CAPE}=\int_{z_{\mathrm{LFC}}}^{z_{\mathrm{EL}}}b(z)\,dz,$$</p>
+<p>where LFC is a level of free convection and EL an equilibrium level bounding the selected positive region. Profiles can contain multiple sign changes, so an implementation must state which intervals it integrates. The magnitude of a negative-buoyancy integral along a specified lower ascent path is a measure of convective inhibition, CIN, with sign conventions stated by the reporting system.</p>
+<p>For a teaching triangular buoyancy profile, zero at 1 and 5 km and peaking at 0.2 m s$^{-2}$ at 3 km, the positive area is $\tfrac12(4000)(0.2)=400$ J kg$^{-1}$. If all of that energy became vertical kinetic energy from rest, $w_{\max}=\sqrt{2\mathrm{CAPE}}\approx28.3$ m s$^{-1}$. This is an ideal energy ceiling for the specified budget, not a prediction of a measured updraft.</p>
+<p>Entrainment dilutes temperature and humidity, condensate adds weight, pressure perturbations redistribute energy, and precipitation can alter the parcel's mass. The parcel chosen from the surface may not represent the parcel that actually rises. Consequently CAPE values must be accompanied by their parcel definition and thermodynamic algorithm before comparing analyses.</p>
+<h2 id="stability-connects-oscillations-and-threshold-problems">Stability connects oscillations and threshold problems</h2>
+<p>The opening dry parcel is locally stable even though its environment cools upward. Its density-temperature contrast after displacement supplies the restoring term. In a cloud, latent heat changes the parcel path, so a layer can switch its response after saturation without changing the environmental lapse rate.</p>
+<p>The <a href="labs/ch09.py">laboratory</a> checks the stable solution and its conserved energy, verifies the unstable growth timescale, integrates the triangular CAPE profile, and compares potential-temperature and lapse-rate formulas. It uses analytic profiles and a finite quadrature check rather than claiming to predict storm initiation.</p>
+<h2 id="six-worked-problems">Six worked problems</h2>
+<h3 id="exercise-1-stable-despite-cooling-upward">Exercise 1: Stable despite cooling upward</h3>
+<p>Is an environment with $\Gamma_e=6$ K km$^{-1}$ unstable to a dry parcel with $\Gamma_d=9.77$ K km$^{-1}$?</p>
+<details>
+<summary>Worked solution</summary>
+<p>It is stable to a small dry displacement because $\Gamma_d-\Gamma_e&gt;0$. An upward-displaced parcel cools faster and becomes colder than its environment. The sign of the environmental temperature gradient alone is insufficient.</p>
+</details>
+<h3 id="exercise-2-angular-frequency-and-period">Exercise 2: Angular frequency and period</h3>
+<p>If $N=0.01$ s$^{-1}$, find the oscillation period and ordinary frequency.</p>
+<details>
+<summary>Worked solution</summary>
+<p>The period is $2\pi/N\approx628$ s. Ordinary frequency is $N/(2\pi)\approx0.00159$ Hz. Treating $N$ as cycles per second would miss the factor $2\pi$.</p>
+</details>
+<h3 id="exercise-3-neutral-with-a-push">Exercise 3: Neutral with a push</h3>
+<p>For $N^2=0$, $\xi_0=0$, and $w_0=1$ m s$^{-1}$, where is the ideal parcel after 100 s?</p>
+<details>
+<summary>Worked solution</summary>
+<p>$\xi=\xi_0+w_0t=100$ m. Zero restoring acceleration does not remove initial momentum. A parcel that is merely placed at a new height with zero velocity would instead stay there in this idealization.</p>
+</details>
+<h3 id="exercise-4-conditional-instability">Exercise 4: Conditional instability</h3>
+<p>Classify $\Gamma_m=5$, $\Gamma_e=7$, and $\Gamma_d=9.77$ K km$^{-1}$.</p>
+<details>
+<summary>Worked solution</summary>
+<p>The environment lies between the saturated and dry parcel lapse rates, so it is conditionally unstable. A saturated parcel can warm relative to the environment during ascent; an unsaturated dry-path parcel cools relative to it. Triggering and prior inhibition remain separate questions.</p>
+</details>
+<h3 id="exercise-5-cape-scaling">Exercise 5: CAPE scaling</h3>
+<p>If an ideal buoyancy profile doubles in amplitude without changing its vertical extent, how do CAPE and the energy-derived maximum speed scale?</p>
+<details>
+<summary>Worked solution</summary>
+<p>The buoyancy integral doubles, so CAPE doubles. The speed estimate $\sqrt{2\mathrm{CAPE}}$ increases by $\sqrt2$. This inference retains the same ideal conversion assumptions and says nothing about changes in drag or entrainment.</p>
+</details>
+<h3 id="exercise-6-a-stability-boundary">Exercise 6: A stability boundary</h3>
+<p>Does positive dry $N^2$ rule out all turbulence?</p>
+<details>
+<summary>Worked solution</summary>
+<p>No. It establishes a restoring buoyancy response for the stated dry small-displacement model. Shear can supply energy to disturbances, external waves can break, and surface forcing can maintain turbulence. Static stability is one term in a larger dynamical budget.</p>
+</details>
+<h2 id="source-and-model-boundaries">Source and model boundaries</h2>
+<p>Lectures 32–34 develop the parcel equation, stable and unstable solutions, neutrality, and potential-temperature criteria. Distributed caption spans were inspected. CAPE geometry, numerical energy checks, and the distinctions between static stability and initiation are original extensions. Moist lapse rates are state-dependent, and the dry formula is not presented as universal saturated stability.</p><details class="lab"><summary>Executable Python laboratory</summary><p><a href="labs/ch09.py">Download source</a>. Python 3.11+; standard library only.</p><pre><code>&quot;&quot;&quot;Linear parcel stability, conserved oscillator energy, and CAPE.&quot;&quot;&quot;
+import json
+import math
+
+
+def main():
+    gravity, temperature, dry_lapse, environment = 9.81, 280.0, 9.81 / 1004, 0.006
+    frequency_squared = gravity / temperature * (dry_lapse - environment)
+    frequency = math.sqrt(frequency_squared)
+    errors = []
+    for time in range(2000):
+        displacement = 100 * math.cos(frequency * time)
+        speed = -100 * frequency * math.sin(frequency * time)
+        energy = (speed**2 + frequency_squared * displacement**2) / 2
+        errors.append(abs(energy - frequency_squared * 100**2 / 2))
+    assert max(errors) &lt; 1e-12
+
+    def buoyancy(z):
+        return max(0, 0.2 * (1 - abs(z - 3000) / 2000))
+
+    numerical_cape = sum(buoyancy(i + 0.5) for i in range(1000, 5000))
+    assert math.isclose(numerical_cape, 400, rel_tol=1e-12)
+    instability_rate = math.sqrt(gravity / temperature * (0.012 - dry_lapse))
+    assert instability_rate &gt; 0
+    logarithmic_theta_gradient = -environment / temperature + gravity / (1004 * temperature)
+    assert math.isclose(gravity * logarithmic_theta_gradient, frequency_squared)
+    print(json.dumps(dict(N_squared_s_inverse2=frequency_squared,
+                          period_seconds=2 * math.pi / frequency,
+                          max_energy_error_J_kg=max(errors),
+                          CAPE_J_kg=numerical_cape,
+                          ideal_updraft_m_s=math.sqrt(2 * numerical_cape),
+                          unstable_e_folding_seconds=1 / instability_rate)))
+
+
+if __name__ == &#x27;__main__&#x27;:
+    main()
+</code></pre></details></article><div class="pager"><a rel="prev" href="ch08.html">Previous</a><a rel="next" href="ch10.html">Next</a></div><footer><p>Original study notes. Course and recordings: Prof. M. V. Sunil Krishna, IIT Roorkee / NPTEL.</p>
+<p><a href="source-map.html">Evidence and coverage</a> · <a href="https://github.com/az9713/nptel-atmospheric-space-sciences-notes">Source repository</a></p></footer></main></div></body></html>

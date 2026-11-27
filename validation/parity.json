@@ -1,0 +1,91 @@
+{
+  "metric": "same regex word count on authored Markdown including solutions, excluding generated navigation",
+  "current_chapters": [
+    {
+      "chapter": "ch01",
+      "words": 2099
+    },
+    {
+      "chapter": "ch02",
+      "words": 2039
+    },
+    {
+      "chapter": "ch03",
+      "words": 1911
+    },
+    {
+      "chapter": "ch04",
+      "words": 2170
+    },
+    {
+      "chapter": "ch05",
+      "words": 1887
+    },
+    {
+      "chapter": "ch06",
+      "words": 1841
+    },
+    {
+      "chapter": "ch07",
+      "words": 1716
+    },
+    {
+      "chapter": "ch08",
+      "words": 1608
+    },
+    {
+      "chapter": "ch09",
+      "words": 1736
+    },
+    {
+      "chapter": "ch10",
+      "words": 1645
+    },
+    {
+      "chapter": "ch11",
+      "words": 1866
+    },
+    {
+      "chapter": "ch12",
+      "words": 1718
+    },
+    {
+      "chapter": "ch13",
+      "words": 1731
+    },
+    {
+      "chapter": "ch14",
+      "words": 1822
+    },
+    {
+      "chapter": "ch15",
+      "words": 1639
+    },
+    {
+      "chapter": "ch16",
+      "words": 1653
+    },
+    {
+      "chapter": "ch17",
+      "words": 1704
+    },
+    {
+      "chapter": "ch18",
+      "words": 1803
+    }
+  ],
+  "calibration_exemplars": [
+    {
+      "project": "NPTEL optimization",
+      "chapter": "ch07.md",
+      "words": 3515
+    },
+    {
+      "project": "NPTEL optimization",
+      "chapter": "ch14.md",
+      "words": 2880
+    }
+  ],
+  "assessment": "Current chapters are compact lecture notes. They include central derivations, worked constructions, implementation and six reasoned solutions, but do not claim equal depth to the longer textbook exemplars. Full transcript reading and independent acceptance were not reproduced.",
+  "parity_certified": false
+}

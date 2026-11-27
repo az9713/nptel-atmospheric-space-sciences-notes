@@ -1,0 +1,41 @@
+{
+  "review_type": "scientific self-review",
+  "independent_review": false,
+  "verdict": "Usable as a compact, course-topic study edition under the stated source and model limits.",
+  "method": "Review central derivations, units, signs, regime conditions, numerical examples against executable results, and cross-chapter notation. Mechanical validation does not certify every claim.",
+  "repairs": [
+    {"chapter":"ch03","finding":"The opening pressure-gradient case implied an eastward velocity before the sign calculation.","resolution":"State the task as finding zonal velocity and derive the westward result consistently."},
+    {"chapter":"ch06","finding":"Two approximate numerical values disagreed with the executable model.","resolution":"Correct saturation pressure at 293.15 K to approximately 2365 Pa and the stated moist lapse rate to 4.71 K/km."},
+    {"chapter":"ch17","finding":"The laboratory description implied trajectory integration beyond its actual check.","resolution":"Describe sampling of energy partition up to an ideal mirror point."},
+    {"chapter":"reader","finding":"The local MathJax bundle attempted to load an absent boldsymbol extension.","resolution":"Bundle the matching MathJax 3.2.2 extension locally and rerun all page/viewport checks."}
+  ],
+  "scientific_distinctions_checked": [
+    "solar opacity versus radiative diffusion",
+    "gross oxygen production versus net accumulation",
+    "temperature versus volumetric energy density",
+    "hydrostatic acceleration versus vertical velocity",
+    "closed versus isolated thermodynamic systems",
+    "dry air versus vapor-containing air",
+    "humidity mass conventions and supersaturation",
+    "LCL versus free convection and inhibition",
+    "stable versus motionless; neutral versus zero velocity",
+    "reflectivity versus rainfall and causal intervention evidence",
+    "Kohler activation and continuum/dilute-solution assumptions",
+    "production versus electron density and chemical loss order",
+    "Lecture 47 title versus inspected reaction content",
+    "Debye charge sign, linearization, units, and mobile species",
+    "electric work versus conserved total energy",
+    "magnetic gradient versus curvature and current-free assumptions",
+    "particle velocity versus charge current",
+    "loss-cone population versus flux and rate",
+    "local optical emission versus integrated brightness and inverse ambiguity"
+  ],
+  "remaining_limits": [
+    "Caption inspection is partial, not full sequential reading.",
+    "No comprehensive audiovisual audit.",
+    "No independent scientific editor or human expert acceptance.",
+    "The first adiabatic invariant invokes the action-invariance theorem; the full theorem is not proved.",
+    "Reduced models and synthetic numerical cases do not validate operational forecasts.",
+    "Chapters are shorter than several earlier textbook-style editions."
+  ]
+}

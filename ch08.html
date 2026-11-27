@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Independent IIT Roorkee NPTEL study notes: 60 lectures, derivations, worked exercises, and executable laboratories.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'">
+<title>Cloud morphology and fog · Atmospheric and Space Sciences</title>
+<link rel="stylesheet" href="assets/reader.css"><script defer src="assets/math-config.js"></script>
+<script defer src="assets/mathjax-tex-svg.js"></script><script defer src="assets/reader.js"></script>
+</head><body><a class="skip" href="#main">Skip to content</a><div class="shell">
+<aside><a class="brand" href="index.html">Atmosphere <br>&amp; space</a><p>IIT Roorkee / NPTEL<br>Independent study edition</p>
+<button id="menu" aria-controls="navigation" aria-expanded="false">Contents</button>
+<nav id="navigation" aria-label="Study edition"><a href="index.html">Start and find a chapter</a><a href="source-map.html">Lecture and evidence map</a>
+<a href="study-guide.html">Study guide and notation</a><a href="laboratory.html">Interactive laboratories</a><a href="references.html">References and scope</a><a href="ch01.html" ><span>01</span> Solar energy and the making of an atmosphere</a><a href="ch02.html" ><span>02</span> Vertical structure and radiation coupling</a><a href="ch03.html" ><span>03</span> Forces in a rotating atmosphere</a><a href="ch04.html" ><span>04</span> Hydrostatic columns, thickness, and geopotential</a><a href="ch05.html" ><span>05</span> Thermodynamics of dry and moist air</a><a href="ch06.html" ><span>06</span> Humidity, saturation, and pseudoadiabatic ascent</a><a href="ch07.html" ><span>07</span> Convection, cloud formation, and lifting</a><a href="ch08.html" aria-current=page><span>08</span> Cloud morphology and fog</a><a href="ch09.html" ><span>09</span> Stability, buoyancy oscillations, and convection thresholds</a><a href="ch10.html" ><span>10</span> Precipitation processes and measurement</a><a href="ch11.html" ><span>11</span> Droplet activation and diffusional growth</a><a href="ch12.html" ><span>12</span> Ionospheric layers and reaction networks</a><a href="ch13.html" ><span>13</span> Chapman production and electron-density layers</a><a href="ch14.html" ><span>14</span> Hydrogen, plasma screening, and Debye potential</a><a href="ch15.html" ><span>15</span> Single-particle motion and electric drift</a><a href="ch16.html" ><span>16</span> Magnetic gradients, curvature, and ring current</a><a href="ch17.html" ><span>17</span> Magnetic mirrors and loss cones</a><a href="ch18.html" ><span>18</span> Airglow, aurora, and optical inference</a></nav>
+</aside><main id="main"><p class="meta">Chapter 8 / Lectures <a href="https://www.youtube.com/watch?v=M4xMMkIwIQY">30</a>, <a href="https://www.youtube.com/watch?v=fcQGLvcJimE">31</a></p><h1>Cloud morphology and fog</h1><div class="objectives"><strong>What you will learn</strong><ul><li>Relate cloud names to observable morphology</li><li>Distinguish appearance from inferred dynamics</li><li>Explain fog through water and energy budgets</li></ul><p><strong>Prerequisites:</strong> Chapter 7 and basic humidity variables.</p></div><div class="toolbar"><button id="solutions">Open solutions and code</button><button id="print">Print / save PDF</button><a href="chapters/ch08.md">Editable notes</a></div><details class="toc"><summary>In this chapter</summary><ul><li><a href="#genera-classify-observable-form-lecture-30-2837">Genera classify observable form Lecture 30, 28:37</a></li><li><a href="#structure-suggests-mechanisms-without-proving-them-lecture-30-3641">Structure suggests mechanisms without proving them Lecture 30, 36:41</a></li><li><a href="#fog-is-a-cloud-with-a-surface-visibility-consequence-lecture-31-1544">Fog is a cloud with a surface visibility consequence Lecture 31, 15:44</a></li><li><a href="#a-cooling-budget-supplies-a-timescale">A cooling budget supplies a timescale</a></li><li><a href="#visibility-depends-on-particle-size-as-well-as-liquid-water-mass">Visibility depends on particle size as well as liquid-water mass</a></li><li><a href="#six-worked-problems">Six worked problems</a></li><li><a href="#source-and-model-boundaries">Source and model boundaries</a></li></ul></details><article>
+<p>A photograph can show a layered cloud deck, a heap-shaped tower, or thin ice filaments. It cannot by itself determine a unique vertical velocity, droplet distribution, or future rainfall. Cloud classification turns repeatable appearances into a shared observational language; dynamical interpretation is an additional inference.</p>
+<p>Consider a shallow surface layer with temperature 285 K, dew point 283 K, and no initial condensed water. We will first ask how to name the cloud that might develop, then compute an ideal cooling time and connect droplet size to reduced visibility. The example keeps morphology, formation mechanism, and measurement distinct.</p>
+<h2 id="genera-classify-observable-form-lecture-30-2837">Genera classify observable form <a href="https://www.youtube.com/watch?v=M4xMMkIwIQY&amp;t=1717s">Lecture 30, 28:37</a></h2>
+<p>The <a href="https://cloudatlas.wmo.int/en/clouds-genera.html">WMO International Cloud Atlas</a> recognizes ten cloud genera. The following table is a compact orientation rather than a replacement for the atlas's identification criteria.</p>
+<div class="tablewrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Genus</th>
+<th>Typical visual organization</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cirrus</td>
+<td>Separate fine ice filaments or streaks</td>
+</tr>
+<tr>
+<td>Cirrocumulus</td>
+<td>Small high cloud elements, often patterned</td>
+</tr>
+<tr>
+<td>Cirrostratus</td>
+<td>High translucent veil, sometimes associated with halos</td>
+</tr>
+<tr>
+<td>Altocumulus</td>
+<td>Middle-level patches or rolls of cloud elements</td>
+</tr>
+<tr>
+<td>Altostratus</td>
+<td>Broad middle-level sheet, sometimes thickening substantially</td>
+</tr>
+<tr>
+<td>Nimbostratus</td>
+<td>Extensive thick precipitation-bearing layer</td>
+</tr>
+<tr>
+<td>Stratocumulus</td>
+<td>Low cloud elements grouped into a layer or bank</td>
+</tr>
+<tr>
+<td>Stratus</td>
+<td>Low, comparatively uniform layer</td>
+</tr>
+<tr>
+<td>Cumulus</td>
+<td>Distinct heap-shaped clouds with vertical development</td>
+</tr>
+<tr>
+<td>Cumulonimbus</td>
+<td>Deep convective cloud with substantial vertical structure</td>
+</tr>
+</tbody>
+</table></div>
+<p>The prefixes and forms encode useful clues, but cloud altitude ranges vary with latitude and season. A fixed altitude threshold is not an adequate universal genus definition. Deep cloud systems can occupy several nominal altitude groups, and phase composition cannot always be read from height alone.</p>
+<p>Species describe aspects of form and internal structure within permitted genera. Varieties describe additional organization or transparency. Accessory clouds and supplementary features add information without necessarily creating a different genus. A cloud name should therefore be understood as a structured observation, not a complete physical model.</p>
+<h2 id="structure-suggests-mechanisms-without-proving-them-lecture-30-3641">Structure suggests mechanisms without proving them <a href="https://www.youtube.com/watch?v=M4xMMkIwIQY&amp;t=2201s">Lecture 30, 36:41</a></h2>
+<p>Heap-shaped vertical growth often accompanies buoyant ascent. Extensive layers often accompany broad lifting or a constrained shallow moist layer. Filaments can reflect ice-particle fall streaks and wind shear. Each is a physically motivated association, but a still photograph leaves motion, source height, and evolution partly unobserved.</p>
+<p>For instance, a wave cloud can appear stationary over terrain while air continually passes through it. The visible object marks a region of condensation, not necessarily a fixed collection of particles. A time sequence and wind observations distinguish a persistent spatial pattern from material advection.</p>
+<p>Visible darkness also does not uniquely indicate water content. Illumination geometry, optical depth, background contrast, viewing path, and particle scattering all affect apparent brightness. An optically thick cloud can be bright from above and dark from below. Classification provides context for an inference, not a numerical retrieval by itself.</p>
+<p>Liquid droplets may remain <strong>supercooled</strong>, meaning liquid below the ordinary freezing point. Freezing requires an appropriate nucleation pathway and depends on temperature, purity, size, and time. The statement “below 0°C every cloud particle is ice” is false. Chapter 10 uses the coexistence of supercooled liquid and ice to explain precipitation pathways.</p>
+<h2 id="fog-is-a-cloud-with-a-surface-visibility-consequence-lecture-31-1544">Fog is a cloud with a surface visibility consequence <a href="https://www.youtube.com/watch?v=fcQGLvcJimE&amp;t=944s">Lecture 31, 15:44</a></h2>
+<p>Fog consists of suspended water droplets, and sometimes ice particles, near the surface that reduce visibility according to an observational reporting convention. Fog and mist labels depend on the reporting system. A scientific calculation should specify its visibility definition instead of mixing coding rules. The <a href="https://cloudatlas.wmo.int/en/home.html">WMO International Cloud Atlas</a> supplies the broader observational terminology used in this chapter.</p>
+<p><strong>Radiation fog</strong> develops when surface and near-surface cooling bring moist air toward saturation, often in conditions that permit strong nighttime radiative loss. <strong>Advection fog</strong> can form when moist air moves across a colder surface. <strong>Upslope fog</strong> results from cooling during terrain-forced ascent. <strong>Evaporation or mixing fog</strong> involves vapor supplied by a moist surface or the mixing of air masses that creates saturation. These are mechanisms, not mutually exclusive visual classes.</p>
+<p>Weak mixing can isolate a cooling layer; stronger turbulence can either distribute cooling and moisture or entrain warmer, drier air. Consequently a wind threshold alone cannot predict fog in every environment. The relevant budgets include heat, water, turbulent exchange, radiation, and surface fluxes.</p>
+<h2 id="a-cooling-budget-supplies-a-timescale">A cooling budget supplies a timescale</h2>
+<p>Let a layer of depth $h$ have uniform density $\rho$ and specific heat $c_p$. Its heat capacity per unit horizontal area is $C_A=\rho c_ph$. Let $F_{\mathrm{net}}$ be a constant net energy loss per area, positive when cooling. Before condensation, a simplified budget is</p>
+<p>$$C_A\frac{dT}{dt}=-F_{\mathrm{net}}.$$</p>
+<p>With $\rho=1.2\ \mathrm{kg\,m^{-3}}$, $c_p=1004\ \mathrm{J\,kg^{-1}\,K^{-1}}$, $h=50$ m, and $F_{\mathrm{net}}=30\ \mathrm{W\,m^{-2}}$, cooling the opening layer by 2 K takes</p>
+<p>$$t=\frac{\rho c_ph\,\Delta T}{F_{\mathrm{net}}}=4016\ \mathrm{s}\approx67\ \mathrm{min}.$$</p>
+<p>This estimate assumes fixed vapor pressure, no entrainment or surface moisture exchange, and a uniform temperature. Once condensation begins, latent release alters the budget. The radiative loss is also unlikely to remain constant as a fog layer becomes optically active. The calculation isolates a controlling scale; it is not a forecast that fog will appear after exactly 67 minutes.</p>
+<h2 id="visibility-depends-on-particle-size-as-well-as-liquid-water-mass">Visibility depends on particle size as well as liquid-water mass</h2>
+<p>Let $n_d$ be droplet number per volume and $a$ a common droplet radius in a monodisperse teaching population. Let $Q_{\mathrm{ext}}$ be a dimensionless extinction efficiency. The extinction coefficient is</p>
+<p>$$\beta_{\mathrm{ext}}=n_dQ_{\mathrm{ext}}\pi a^2.$$</p>
+<p>For optical contrast following an exponential path law, $C(x)=C_0e^{-\beta_{\mathrm{ext}}x}$, the range at which contrast reaches a selected fraction $\eta$ is $V=-\ln\eta/\beta_{\mathrm{ext}}$. If $\eta=0.02$, the coefficient is about 3.912. A different contrast convention changes that number, so this model is not automatically identical to an instrument's reported meteorological optical range.</p>
+<p>Liquid-water content is $L=n_d(4\pi/3)\rho_la^3$, with liquid density $\rho_l$. Eliminating number density gives</p>
+<p>$$\beta_{\mathrm{ext}}=\frac{3Q_{\mathrm{ext}}L}{4\rho_la}.$$</p>
+<p>At fixed liquid-water content and approximately fixed extinction efficiency, smaller droplets produce greater extinction because they supply more total cross-sectional area per unit mass. For $L=0.05$ g m$^{-3}$, $a=10\ \mu$m, $Q_{\mathrm{ext}}=2$, and $\rho_l=1000$ kg m$^{-3}$, $\beta_{\mathrm{ext}}=0.0075$ m$^{-1}$. The selected 2%-contrast range is about 522 m. Halving radius at the same $L$ approximately halves that range.</p>
+<p>The efficiency depends on wavelength, size, shape, and refractive index. Real fog has a size distribution; replace the monodisperse expression by an integral over extinction cross sections. Absorption, nonuniformity, illumination, and instrument geometry introduce additional limitations. The <a href="https://www.star.nesdis.noaa.gov/portfolio/detail_Visibility.php">NOAA visibility-product description</a> identifies droplet and aerosol extinction as central to reduced visibility; the specific calculations above are original idealizations.</p>
+<p>The <a href="labs/ch08.py">chapter laboratory</a> verifies the cooling timescale and the fixed-water-content extinction scaling. It does not classify photographs automatically or infer a droplet distribution from a single visibility value.</p>
+<h2 id="six-worked-problems">Six worked problems</h2>
+<h3 id="exercise-1-a-name-and-a-forecast">Exercise 1: A name and a forecast</h3>
+<p>Does observing cumulonimbus determine an exact rain rate at a surface gauge?</p>
+<details>
+<summary>Worked solution</summary>
+<p>No. The name indicates a deep convective cloud type, but surface rain rate also depends on particle populations, fall speeds, evaporation, storm motion, and gauge location. Morphology constrains context without specifying a unique quantitative outcome.</p>
+</details>
+<h3 id="exercise-2-stationary-cloud">Exercise 2: Stationary cloud</h3>
+<p>How can a cloud remain above a mountain while strong wind passes through it?</p>
+<details>
+<summary>Worked solution</summary>
+<p>The mountain wave can maintain a nearly stationary region of ascent and saturation. Droplets form as air enters and evaporate as it leaves. The spatial pattern persists while its material constituents change.</p>
+</details>
+<h3 id="exercise-3-cooling-depth">Exercise 3: Cooling depth</h3>
+<p>In the fixed-flux layer model, what happens to the cooling time if layer depth doubles?</p>
+<details>
+<summary>Worked solution</summary>
+<p>Heat capacity per area doubles because $C_A=\rho c_ph$. At the same net flux and required temperature change, time doubles. This conclusion assumes the entire deeper layer cools uniformly and the flux is unchanged.</p>
+</details>
+<h3 id="exercise-4-equal-water-different-droplets">Exercise 4: Equal water, different droplets</h3>
+<p>At equal liquid-water content, compare extinction for radii 5 and 10 micrometres with equal efficiency.</p>
+<details>
+<summary>Worked solution</summary>
+<p>Extinction is inversely proportional to radius, so the 5-micrometre population has twice the extinction. Its droplet number is eight times greater, while each cross section is one quarter as large; their product doubles.</p>
+</details>
+<h3 id="exercise-5-supercooled-liquid">Exercise 5: Supercooled liquid</h3>
+<p>Does a measured temperature of −5°C prove that all visible cloud particles are ice?</p>
+<details>
+<summary>Worked solution</summary>
+<p>No. Liquid droplets can remain supercooled when ice nucleation has not occurred. Particle phase depends on nucleation conditions and history as well as temperature. Measurements or additional physical constraints are required.</p>
+</details>
+<h3 id="exercise-6-inverse-ambiguity">Exercise 6: Inverse ambiguity</h3>
+<p>Can one extinction coefficient determine both droplet radius and number density in the monodisperse model?</p>
+<details>
+<summary>Worked solution</summary>
+<p>No. It constrains $n_dQ_{\mathrm{ext}}\pi a^2$, one relation involving at least two unknowns. A water-content measurement or another independent optical observable is needed. Even then, a real size distribution may retain ambiguity.</p>
+</details>
+<h2 id="source-and-model-boundaries">Source and model boundaries</h2>
+<p>Lectures 30–31 supply morphology, secondary classification, fog, and nucleation context. Their selected captions were inspected. The classification follows WMO terminology, while the heat-capacity and visibility models are original additions. No comprehensive source-image audit or automatic cloud-recognition accuracy claim is made.</p><details class="lab"><summary>Executable Python laboratory</summary><p><a href="labs/ch08.py">Download source</a>. Python 3.11+; standard library only.</p><pre><code>&quot;&quot;&quot;Fog cooling and monodisperse extinction at fixed liquid-water content.&quot;&quot;&quot;
+import json
+import math
+
+
+def main():
+    density, heat, depth, loss, cooling = 1.2, 1004.0, 50.0, 30.0, 2.0
+    duration = density * heat * depth * cooling / loss
+    assert math.isclose(duration, 4016)
+    liquid_content, radius, efficiency, water_density = 0.05e-3, 10e-6, 2.0, 1000.0
+    count = liquid_content / ((4 * math.pi / 3) * water_density * radius**3)
+    extinction = count * efficiency * math.pi * radius**2
+    alternate = 3 * efficiency * liquid_content / (4 * water_density * radius)
+    assert math.isclose(extinction, alternate)
+    contrast_range = -math.log(0.02) / extinction
+    half_radius_count = 8 * count
+    half_radius_extinction = half_radius_count * efficiency * math.pi * (radius / 2)**2
+    assert math.isclose(half_radius_extinction, 2 * extinction)
+    assert 520 &lt; contrast_range &lt; 525
+    print(json.dumps(dict(cooling_seconds=duration,
+                          droplet_number_m3=count,
+                          extinction_m_inverse=extinction,
+                          two_percent_contrast_range_m=contrast_range)))
+
+
+if __name__ == &#x27;__main__&#x27;:
+    main()
+</code></pre></details></article><div class="pager"><a rel="prev" href="ch07.html">Previous</a><a rel="next" href="ch09.html">Next</a></div><footer><p>Original study notes. Course and recordings: Prof. M. V. Sunil Krishna, IIT Roorkee / NPTEL.</p>
+<p><a href="source-map.html">Evidence and coverage</a> · <a href="https://github.com/az9713/nptel-atmospheric-space-sciences-notes">Source repository</a></p></footer></main></div></body></html>

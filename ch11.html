@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Independent IIT Roorkee NPTEL study notes: 60 lectures, derivations, worked exercises, and executable laboratories.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'">
+<title>Droplet activation and diffusional growth · Atmospheric and Space Sciences</title>
+<link rel="stylesheet" href="assets/reader.css"><script defer src="assets/math-config.js"></script>
+<script defer src="assets/mathjax-tex-svg.js"></script><script defer src="assets/reader.js"></script>
+</head><body><a class="skip" href="#main">Skip to content</a><div class="shell">
+<aside><a class="brand" href="index.html">Atmosphere <br>&amp; space</a><p>IIT Roorkee / NPTEL<br>Independent study edition</p>
+<button id="menu" aria-controls="navigation" aria-expanded="false">Contents</button>
+<nav id="navigation" aria-label="Study edition"><a href="index.html">Start and find a chapter</a><a href="source-map.html">Lecture and evidence map</a>
+<a href="study-guide.html">Study guide and notation</a><a href="laboratory.html">Interactive laboratories</a><a href="references.html">References and scope</a><a href="ch01.html" ><span>01</span> Solar energy and the making of an atmosphere</a><a href="ch02.html" ><span>02</span> Vertical structure and radiation coupling</a><a href="ch03.html" ><span>03</span> Forces in a rotating atmosphere</a><a href="ch04.html" ><span>04</span> Hydrostatic columns, thickness, and geopotential</a><a href="ch05.html" ><span>05</span> Thermodynamics of dry and moist air</a><a href="ch06.html" ><span>06</span> Humidity, saturation, and pseudoadiabatic ascent</a><a href="ch07.html" ><span>07</span> Convection, cloud formation, and lifting</a><a href="ch08.html" ><span>08</span> Cloud morphology and fog</a><a href="ch09.html" ><span>09</span> Stability, buoyancy oscillations, and convection thresholds</a><a href="ch10.html" ><span>10</span> Precipitation processes and measurement</a><a href="ch11.html" aria-current=page><span>11</span> Droplet activation and diffusional growth</a><a href="ch12.html" ><span>12</span> Ionospheric layers and reaction networks</a><a href="ch13.html" ><span>13</span> Chapman production and electron-density layers</a><a href="ch14.html" ><span>14</span> Hydrogen, plasma screening, and Debye potential</a><a href="ch15.html" ><span>15</span> Single-particle motion and electric drift</a><a href="ch16.html" ><span>16</span> Magnetic gradients, curvature, and ring current</a><a href="ch17.html" ><span>17</span> Magnetic mirrors and loss cones</a><a href="ch18.html" ><span>18</span> Airglow, aurora, and optical inference</a></nav>
+</aside><main id="main"><p class="meta">Chapter 11 / Lectures <a href="https://www.youtube.com/watch?v=O-eWsO21FbY">37</a>, <a href="https://www.youtube.com/watch?v=EjwuGTdW2g8">38</a>, <a href="https://www.youtube.com/watch?v=HyNTymAniqY">39</a>, <a href="https://www.youtube.com/watch?v=cNj6Io8xbHg">40</a></p><h1>Droplet activation and diffusional growth</h1><div class="objectives"><strong>What you will learn</strong><ul><li>Derive curvature and solute corrections</li><li>Find a Köhler activation threshold</li><li>Derive the radius-squared growth law and thermal resistance</li></ul><p><strong>Prerequisites:</strong> Chapters 6 and 10, chemical potential, and steady diffusion.</p></div><div class="toolbar"><button id="solutions">Open solutions and code</button><button id="print">Print / save PDF</button><a href="chapters/ch11.md">Editable notes</a></div><details class="toc"><summary>In this chapter</summary><ul><li><a href="#curvature-raises-equilibrium-vapor-pressure-lecture-37-0648">Curvature raises equilibrium vapor pressure Lecture 37, 06:48</a></li><li><a href="#solute-lowers-water-activity-lecture-38-0541">Solute lowers water activity Lecture 38, 05:41</a></li><li><a href="#a-kohler-maximum-defines-activation-lecture-38-2110">A Köhler maximum defines activation Lecture 38, 21:10</a></li><li><a href="#diffusion-supplies-mass-through-a-surrounding-vapor-field-lecture-39-1953">Diffusion supplies mass through a surrounding vapor field Lecture 39, 19:53</a></li><li><a href="#latent-heating-adds-a-second-transport-resistance-lecture-40-1229">Latent heating adds a second transport resistance Lecture 40, 12:29</a></li><li><a href="#condensation-alone-has-a-rain-growth-bottleneck">Condensation alone has a rain-growth bottleneck</a></li><li><a href="#six-worked-problems">Six worked problems</a></li><li><a href="#source-and-model-boundaries">Source and model boundaries</a></li></ul></details><article>
+<p>A flat water surface can be in equilibrium with vapor while a tiny pure-water droplet in the same air evaporates. Dissolved material can reverse part of that disadvantage. Once a droplet activates, its growth still slows as it becomes larger. These mechanisms explain why cloud formation and rain formation require different stages.</p>
+<p>Use a spherical solution droplet with radius $a$. Let $S=e/e_s(T)$ be ambient saturation ratio relative to a flat pure-water surface at temperature $T$, and $s=S-1$ supersaturation. We will derive the droplet's equilibrium supersaturation, locate its activation threshold, and calculate a growth time under idealized constant ambient conditions.</p>
+<h2 id="curvature-raises-equilibrium-vapor-pressure-lecture-37-0648">Curvature raises equilibrium vapor pressure <a href="https://www.youtube.com/watch?v=O-eWsO21FbY&amp;t=408s">Lecture 37, 06:48</a></h2>
+<p>A spherical liquid droplet has a pressure jump $\Delta p=2\sigma_l/a$, where $\sigma_l$ is liquid–vapor surface tension in N m$^{-1}$. This Laplace pressure follows by balancing a hemispherical pressure force $\Delta p\pi a^2$ against surface-tension force $2\pi a\sigma_l$. Its positive sign means the liquid interior has higher pressure.</p>
+<p>For an approximately incompressible liquid with specific volume $1/\rho_l$, that pressure increase raises its chemical potential per mass by approximately $2\sigma_l/(\rho_la)$. An ideal vapor's chemical-potential change at fixed temperature is $R_vT\ln[e_{\mathrm{eq}}/e_s]$. Equating liquid and vapor potentials gives the <strong>Kelvin relation</strong></p>
+<p>$$\ln\frac{e_{\mathrm{eq}}}{e_s}=\frac{2\sigma_l}{\rho_lR_vTa}\equiv\frac{A_K}{a}.$$</p>
+<p>The curvature coefficient $A_K$ has units of length. For $\sigma_l=0.072$ N m$^{-1}$, $\rho_l=1000$ kg m$^{-3}$, and $T=293$ K, $A_K\approx1.06\times10^{-9}$ m. At radius $0.1\ \mu$m, the equilibrium saturation ratio is approximately $e^{0.0106}\approx1.0107$. At $1\ \mu$m, it is only about 1.00107. Curvature matters most for the smallest droplets.</p>
+<p>The argument assumes a spherical macroscopic interface, equilibrium, constant surface tension, and an ideal vapor. At molecular cluster scales, a continuum surface-tension picture may be insufficient. It is a regime model, not a proof that a liquid can be divided into arbitrarily tiny classical droplets without changing its thermodynamics.</p>
+<h2 id="solute-lowers-water-activity-lecture-38-0541">Solute lowers water activity <a href="https://www.youtube.com/watch?v=EjwuGTdW2g8&amp;t=341s">Lecture 38, 05:41</a></h2>
+<p>In an ideal dilute solution, the water activity is approximately its mole fraction. If $n_w$ is moles of water, $n_s$ moles of dissolved solute formula units, and $i$ an effective dissociation factor, then $a_w\approx n_w/(n_w+in_s)$. At a flat interface, Raoult's-law approximation gives $e_{\mathrm{eq}}/e_s\approx a_w$.</p>
+<p>For a spherical droplet dominated by liquid-water volume, $n_w\approx4\pi a^3\rho_l/(3M_w)$, where $M_w$ is water molar mass. In the dilute limit,</p>
+<p>$$\ln a_w\approx-\frac{in_s}{n_w}=-\frac{B_K}{a^3},\qquad
+B_K=\frac{3in_sM_w}{4\pi\rho_l}.$$</p>
+<p>The coefficient $B_K$ has units m$^3$. Combining this activity correction with curvature gives</p>
+<p>$$\ln S_{\mathrm{eq}}(a)\approx\frac{A_K}{a}-\frac{B_K}{a^3}.$$</p>
+<p>When the logarithm is small, $s_{\mathrm{eq}}\approx A_K/a-B_K/a^3$. The positive curvature term falls as inverse radius; the negative solute term falls as inverse radius cubed as the droplet dilutes. The competition creates an activation maximum. <a href="https://courses.ems.psu.edu/meteo300/book/export/html/2">Penn State's cloud-microphysics treatment</a> gives this Köhler structure; the derivation here exposes the volume and activity assumptions.</p>
+<p>Very concentrated solutions, incomplete dissolution, nonideal activity, surface-active organics, and insoluble cores require a more careful model. Extrapolating the dilute formula toward zero radius can predict unphysical values. Its small-radius end lies outside the assumptions used to derive it.</p>
+<h2 id="a-kohler-maximum-defines-activation-lecture-38-2110">A Köhler maximum defines activation <a href="https://www.youtube.com/watch?v=EjwuGTdW2g8&amp;t=1270s">Lecture 38, 21:10</a></h2>
+<p>Differentiate the approximate equilibrium supersaturation:</p>
+<p>$$\frac{ds_{\mathrm{eq}}}{da}=-\frac{A_K}{a^2}+\frac{3B_K}{a^4}.$$</p>
+<p>Its maximum occurs at</p>
+<p>$$a_c=\sqrt{\frac{3B_K}{A_K}},\qquad
+s_c=\frac{2A_K}{3a_c}=\sqrt{\frac{4A_K^3}{27B_K}}.$$</p>
+<p>At fixed ambient supersaturation below $s_c$, intersections with the curve can occur on both sides of the maximum. For a local growth law proportional to $s-s_{\mathrm{eq}}(a)$, the rising branch is stable: a slightly larger droplet has a larger equilibrium demand and tends to shrink back. On the falling branch, a slightly larger droplet has a smaller equilibrium demand and grows further, making that equilibrium unstable.</p>
+<p>If ambient supersaturation exceeds the maximum, the barrier vanishes within this model and the droplet can grow through activation. It does not grow without bound in a real cloud: condensation depletes vapor, latent heat changes temperature, and air motion evolves the environment.</p>
+<p>Choose $A_K=1.1\times10^{-9}$ m and $B_K=10^{-21}$ m$^3$ as an original teaching nucleus. Then $a_c\approx1.65\ \mu$m and $s_c\approx4.44\times10^{-4}$, or 0.0444%. Reporting $s_c=0.0444$ without the percent sign would overstate the dimensionless supersaturation by a factor of 100. A larger solute coefficient at fixed curvature coefficient raises critical radius but lowers critical supersaturation.</p>
+<p><img alt="The approximate Köhler equilibrium supersaturation reaches a maximum near 1.65 micrometres and then declines." src="assets/figures/kohler.svg"/></p>
+<p><em>Original dilute-solution model with $A_K=1.1\times10^{-9}$ m and $B_K=10^{-21}$ m$^3$. The low-radius extrapolation outside the dilute regime is intentionally omitted. <a href="assets/figures/kohler.png">PNG</a>.</em></p>
+<h2 id="diffusion-supplies-mass-through-a-surrounding-vapor-field-lecture-39-1953">Diffusion supplies mass through a surrounding vapor field <a href="https://www.youtube.com/watch?v=HyNTymAniqY&amp;t=1193s">Lecture 39, 19:53</a></h2>
+<p>Let vapor mass density be $\rho_v(r)$ outside a spherical droplet of radius $a$, and let $D_v$ be vapor diffusivity in m$^2$ s$^{-1}$. In a steady, spherically symmetric diffusion field with no bulk ventilation, $\nabla^2\rho_v=0$. The solution satisfying surface value $\rho_{vs}$ and far-field value $\rho_{v\infty}$ is</p>
+<p>$$\rho_v(r)=\rho_{v\infty}-(\rho_{v\infty}-\rho_{vs})\frac{a}{r}.$$</p>
+<p>Fick's law and the surface area give inward mass growth</p>
+<p>$$\frac{dm}{dt}=4\pi aD_v(\rho_{v\infty}-\rho_{vs}).$$</p>
+<p>The sign is correct: a denser surrounding vapor field drives inward flux. Since liquid mass is $m=(4\pi/3)\rho_la^3$, differentiation gives</p>
+<p>$$a\frac{da}{dt}=\frac{D_v}{\rho_l}(\rho_{v\infty}-\rho_{vs}).$$</p>
+<p>If the density difference remains constant and positive, then $a^2(t)=a_0^2+2Gt$, where $G=D_v(\rho_{v\infty}-\rho_{vs})/\rho_l$ in m$^2$ s$^{-1}$. Radius grows as a square root, not exponentially. At a fixed supersaturation, absolute radius growth slows with increasing radius.</p>
+<h2 id="latent-heating-adds-a-second-transport-resistance-lecture-40-1229">Latent heating adds a second transport resistance <a href="https://www.youtube.com/watch?v=cNj6Io8xbHg&amp;t=749s">Lecture 40, 12:29</a></h2>
+<p>Condensation releases latent heat and raises the droplet surface temperature $T_s$ above the ambient $T_\infty$. Steady conduction through gas with thermal conductivity $k_a$ gives</p>
+<p>$$L_v\frac{dm}{dt}=4\pi ak_a(T_s-T_\infty).$$</p>
+<p>Saturation vapor density depends on temperature through $\rho_{vs}=e_s/(R_vT)$. Differentiating logarithmically,</p>
+<p>$$\frac{d\ln\rho_{vs}}{dT}=\frac{L_v}{R_vT^2}-\frac1T\equiv C_T.$$</p>
+<p>Linearize the surface vapor density around ambient temperature, and include the equilibrium supersaturation $s_{\mathrm{eq}}(a)$. The vapor-density difference driving growth is approximately $\rho_{vs,\infty}[s-s_{\mathrm{eq}}-C_T(T_s-T_\infty)]$. Eliminating surface warming with the conduction equation yields</p>
+<p>$$a\frac{da}{dt}=\frac{s-s_{\mathrm{eq}}(a)}{F_D+F_T},$$</p>
+<p>where</p>
+<p>$$F_D=\frac{\rho_l}{D_v\rho_{vs,\infty}},\qquad
+F_T=\frac{\rho_lL_v}{k_aT_\infty}\left(\frac{L_v}{R_vT_\infty}-1\right).$$</p>
+<p>Both resistances have units s m$^{-2}$. The thermal term slows growth because the warmer surface has a higher equilibrium vapor density, reducing the net inward vapor gradient. Dropping that term systematically overestimates growth under the same assumptions.</p>
+<p>The expression neglects ventilation, noncontinuum corrections, solute evolution beyond the equilibrium formula, and detailed accommodation at the surface. It is most transparent as an illustration of two resistances in series. If transport becomes limited by molecular kinetics rather than continuum diffusion, the model needs additional corrections.</p>
+<h2 id="condensation-alone-has-a-rain-growth-bottleneck">Condensation alone has a rain-growth bottleneck</h2>
+<p>Suppose a teaching cloud has an effective $G=10^{-12}$ m$^2$ s$^{-1}$ after including its supersaturation and transport resistances, and set equilibrium curvature corrections aside after activation. Growing from 10 to 20 micrometres takes $(20^2-10^2)\times10^{-12}/(2G)=150$ s. Reaching 100 micrometres from 10 micrometres takes 4950 s, about 82.5 minutes, if the same forcing could persist.</p>
+<p>That persistence is itself doubtful because the droplet population consumes vapor and competes for the available supersaturation. The slowing radius growth explains why collision and ice processes become central for rain-sized particles. It does not mean diffusion stops acting when another growth mechanism begins.</p>
+<p>The <a href="labs/ch11.py">laboratory</a> finds the Köhler maximum analytically and numerically, tests equilibrium stability signs, checks the radius-squared law, and verifies that adding thermal resistance reduces the calculated growth coefficient. No cloud observations or fitted microphysical parameters are claimed.</p>
+<h2 id="six-worked-problems">Six worked problems</h2>
+<h3 id="exercise-1-curvature-sign">Exercise 1: Curvature sign</h3>
+<p>At the same temperature, does a smaller pure-water sphere require higher or lower equilibrium vapor pressure?</p>
+<details>
+<summary>Worked solution</summary>
+<p>Higher. The Kelvin exponent $A_K/a$ increases as radius decreases, raising $e_{\mathrm{eq}}/e_s$. The higher liquid pressure and chemical potential require a larger vapor chemical potential for equilibrium.</p>
+</details>
+<h3 id="exercise-2-dilution-power">Exercise 2: Dilution power</h3>
+<p>Why does the dilute-solute term scale as $a^{-3}$ for fixed dissolved solute?</p>
+<details>
+<summary>Worked solution</summary>
+<p>Water moles scale with droplet volume, proportional to $a^3$, while solute moles remain fixed. The ratio of solute to water therefore scales as $a^{-3}$. This assumes dissolved-solute amount and water density are effectively constant.</p>
+</details>
+<h3 id="exercise-3-more-solute">Exercise 3: More solute</h3>
+<p>If $B_K$ increases by four at fixed $A_K$, how do $a_c$ and $s_c$ change?</p>
+<details>
+<summary>Worked solution</summary>
+<p>$a_c\propto\sqrt{B_K}$ doubles. Since $s_c\propto B_K^{-1/2}$, critical supersaturation halves. A nucleus can require a larger wet radius at activation while activating at a lower ambient supersaturation.</p>
+</details>
+<h3 id="exercise-4-equilibrium-stability">Exercise 4: Equilibrium stability</h3>
+<p>Why is the falling branch of the approximate Köhler curve unstable under fixed supersaturation?</p>
+<details>
+<summary>Worked solution</summary>
+<p>A positive radius perturbation lowers $s_{\mathrm{eq}}$, so $s-s_{\mathrm{eq}}$ becomes positive and drives additional growth. A negative perturbation raises the equilibrium demand and drives further shrinkage. The perturbation is reinforced rather than restored.</p>
+</details>
+<h3 id="exercise-5-growth-time">Exercise 5: Growth time</h3>
+<p>For $G=10^{-12}$ m$^2$ s$^{-1}$, calculate growth time from 5 to 10 micrometres in the constant-$G$ model.</p>
+<details>
+<summary>Worked solution</summary>
+<p>$t=(a_1^2-a_0^2)/(2G)=(100-25)\times10^{-12}/(2\times10^{-12})=37.5$ s. A linear-radius extrapolation would not preserve the derived diffusion law.</p>
+</details>
+<h3 id="exercise-6-a-thermal-boundary">Exercise 6: A thermal boundary</h3>
+<p>What error occurs if latent heating is ignored while ambient supersaturation is held fixed?</p>
+<details>
+<summary>Worked solution</summary>
+<p>The calculation removes the positive thermal resistance $F_T$ from the denominator. It therefore predicts a larger growth rate. Latent warming increases the surface equilibrium vapor density and reduces the vapor gradient; ignoring it loses that feedback.</p>
+</details>
+<h2 id="source-and-model-boundaries">Source and model boundaries</h2>
+<p>Lectures 37–40 provide curvature, solute, saturation-density temperature dependence, diffusion, and heat-conduction coupling. Selected spans were inspected. The chemical-potential derivation, activation stability analysis, and teaching timescales are original additions. The continuum and dilute-solution limits are stated explicitly; no universal homogeneous-nucleation humidity threshold is asserted.</p><details class="lab"><summary>Executable Python laboratory</summary><p><a href="labs/ch11.py">Download source</a>. Python 3.11+; standard library only.</p><pre><code>&quot;&quot;&quot;Kohler activation, stability, diffusion, and thermal resistance.&quot;&quot;&quot;
+import json
+import math
+
+
+def main():
+    curvature, solute = 1.1e-9, 1e-21
+
+    def equilibrium(radius):
+        return curvature / radius - solute / radius**3
+
+    critical_radius = math.sqrt(3 * solute / curvature)
+    critical_supersaturation = 2 * curvature / (3 * critical_radius)
+    radii = [critical_radius * (0.5 + i / 10000) for i in range(15001)]
+    numerical_peak = max(radii, key=equilibrium)
+    assert math.isclose(numerical_peak, critical_radius, rel_tol=1e-12)
+    assert math.isclose(equilibrium(critical_radius), critical_supersaturation)
+    h = critical_radius * 1e-4
+    stable_slope = (equilibrium(0.8 * critical_radius + h)
+                    - equilibrium(0.8 * critical_radius - h)) / (2 * h)
+    unstable_slope = (equilibrium(1.2 * critical_radius + h)
+                      - equilibrium(1.2 * critical_radius - h)) / (2 * h)
+    assert stable_slope &gt; 0 and unstable_slope &lt; 0
+    growth = 1e-12
+    time = ((20e-6)**2 - (10e-6)**2) / (2 * growth)
+    assert math.isclose(time, 150)
+    temperature, diffusivity, conductivity = 280.0, 2.4e-5, 0.025
+    saturation_pressure = 611.2 * math.exp(2.5e6 / 461.5 * (1 / 273.15 - 1 / temperature))
+    vapor_density = saturation_pressure / (461.5 * temperature)
+    diffusive = 1000 / (diffusivity * vapor_density)
+    thermal = 1000 * 2.5e6 / (conductivity * temperature) * (2.5e6 / (461.5 * temperature) - 1)
+    assert thermal &gt; 0
+    assert 1 / (diffusive + thermal) &lt; 1 / diffusive
+    print(json.dumps(dict(critical_radius_m=critical_radius,
+                          critical_supersaturation=critical_supersaturation,
+                          growth_10_to_20_micrometres_seconds=time,
+                          diffusive_resistance_s_m2=diffusive,
+                          thermal_resistance_s_m2=thermal)))
+
+
+if __name__ == &#x27;__main__&#x27;:
+    main()
+</code></pre></details></article><div class="pager"><a rel="prev" href="ch10.html">Previous</a><a rel="next" href="ch12.html">Next</a></div><footer><p>Original study notes. Course and recordings: Prof. M. V. Sunil Krishna, IIT Roorkee / NPTEL.</p>
+<p><a href="source-map.html">Evidence and coverage</a> · <a href="https://github.com/az9713/nptel-atmospheric-space-sciences-notes">Source repository</a></p></footer></main></div></body></html>

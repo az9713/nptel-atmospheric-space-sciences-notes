@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Independent IIT Roorkee NPTEL study notes: 60 lectures, derivations, worked exercises, and executable laboratories.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'">
+<title>Single-particle motion and electric drift · Atmospheric and Space Sciences</title>
+<link rel="stylesheet" href="assets/reader.css"><script defer src="assets/math-config.js"></script>
+<script defer src="assets/mathjax-tex-svg.js"></script><script defer src="assets/reader.js"></script>
+</head><body><a class="skip" href="#main">Skip to content</a><div class="shell">
+<aside><a class="brand" href="index.html">Atmosphere <br>&amp; space</a><p>IIT Roorkee / NPTEL<br>Independent study edition</p>
+<button id="menu" aria-controls="navigation" aria-expanded="false">Contents</button>
+<nav id="navigation" aria-label="Study edition"><a href="index.html">Start and find a chapter</a><a href="source-map.html">Lecture and evidence map</a>
+<a href="study-guide.html">Study guide and notation</a><a href="laboratory.html">Interactive laboratories</a><a href="references.html">References and scope</a><a href="ch01.html" ><span>01</span> Solar energy and the making of an atmosphere</a><a href="ch02.html" ><span>02</span> Vertical structure and radiation coupling</a><a href="ch03.html" ><span>03</span> Forces in a rotating atmosphere</a><a href="ch04.html" ><span>04</span> Hydrostatic columns, thickness, and geopotential</a><a href="ch05.html" ><span>05</span> Thermodynamics of dry and moist air</a><a href="ch06.html" ><span>06</span> Humidity, saturation, and pseudoadiabatic ascent</a><a href="ch07.html" ><span>07</span> Convection, cloud formation, and lifting</a><a href="ch08.html" ><span>08</span> Cloud morphology and fog</a><a href="ch09.html" ><span>09</span> Stability, buoyancy oscillations, and convection thresholds</a><a href="ch10.html" ><span>10</span> Precipitation processes and measurement</a><a href="ch11.html" ><span>11</span> Droplet activation and diffusional growth</a><a href="ch12.html" ><span>12</span> Ionospheric layers and reaction networks</a><a href="ch13.html" ><span>13</span> Chapman production and electron-density layers</a><a href="ch14.html" ><span>14</span> Hydrogen, plasma screening, and Debye potential</a><a href="ch15.html" aria-current=page><span>15</span> Single-particle motion and electric drift</a><a href="ch16.html" ><span>16</span> Magnetic gradients, curvature, and ring current</a><a href="ch17.html" ><span>17</span> Magnetic mirrors and loss cones</a><a href="ch18.html" ><span>18</span> Airglow, aurora, and optical inference</a></nav>
+</aside><main id="main"><p class="meta">Chapter 15 / Lectures <a href="https://www.youtube.com/watch?v=m716g9NPyEM">51</a>, <a href="https://www.youtube.com/watch?v=Z2GDQDs6jj4">52</a>, <a href="https://www.youtube.com/watch?v=eIILR9cax3Q">53</a>, <a href="https://www.youtube.com/watch?v=D6hJOOljGJI">54</a></p><h1>Single-particle motion and electric drift</h1><div class="objectives"><strong>What you will learn</strong><ul><li>Solve motion in uniform electric and magnetic fields</li><li>Define gyrofrequency, gyroradius, and guiding center</li><li>Derive the charge-independent electric drift and its energy budget</li></ul><p><strong>Prerequisites:</strong> Newton&#x27;s law, vector products, and ordinary differential equations.</p></div><div class="toolbar"><button id="solutions">Open solutions and code</button><button id="print">Print / save PDF</button><a href="chapters/ch15.md">Editable notes</a></div><details class="toc"><summary>In this chapter</summary><ul><li><a href="#electric-acceleration-changes-kinetic-energy-lecture-51-1619">Electric acceleration changes kinetic energy Lecture 51, 16:19</a></li><li><a href="#a-uniform-magnetic-field-produces-signed-gyromotion-lecture-52-1436">A uniform magnetic field produces signed gyromotion Lecture 52, 14:36</a></li><li><a href="#the-guiding-center-separates-rapid-orbit-from-slow-motion-lecture-53-1358">The guiding center separates rapid orbit from slow motion Lecture 53, 13:58</a></li><li><a href="#a-perpendicular-electric-field-moves-both-charge-signs-together-lecture-54-3105">A perpendicular electric field moves both charge signs together Lecture 54, 31:05</a></li><li><a href="#energy-can-oscillate-while-the-drift-has-no-average-electric-work">Energy can oscillate while the drift has no average electric work</a></li><li><a href="#numerical-orbits-should-preserve-the-right-structure">Numerical orbits should preserve the right structure</a></li><li><a href="#six-worked-problems">Six worked problems</a></li><li><a href="#source-and-model-boundaries">Source and model boundaries</a></li></ul></details><article>
+<p>A charged particle in a magnetic field can circle indefinitely without gaining kinetic energy. Add a perpendicular electric field, and the center of that circle drifts in the same direction for positive and negative charges. Add a parallel electric field, and the particle gains or loses kinetic energy. The three statements describe different components of one force law.</p>
+<p>Use a proton with charge $Q=e$ and mass $m_p$ in a uniform field $\mathbf B=B\hat{\mathbf z}$. Choose $B=50\ \mu$T and perpendicular kinetic energy 100 eV. We will calculate its orbit scale, add $E_x=0.01$ V m$^{-1}$, and identify the conditions under which the resulting single-particle picture can describe part of a plasma.</p>
+<h2 id="electric-acceleration-changes-kinetic-energy-lecture-51-1619">Electric acceleration changes kinetic energy <a href="https://www.youtube.com/watch?v=m716g9NPyEM&amp;t=979s">Lecture 51, 16:19</a></h2>
+<p>The nonrelativistic Lorentz equation is</p>
+<p>$$m\frac{d\mathbf v}{dt}=Q(\mathbf E+\mathbf v\times\mathbf B).$$</p>
+<p>Here $\mathbf v$ is particle velocity, $m$ its mass, and $Q$ its signed charge. We prescribe the fields externally, neglect collisions and radiation reaction, and require speeds much smaller than $c$. Taking the dot product with velocity gives</p>
+<p>$$\frac{d}{dt}\left(\frac12mv^2\right)=Q\mathbf E\cdot\mathbf v.$$</p>
+<p>The magnetic contribution vanishes because a vector is perpendicular to its cross product with another vector. Electric fields can do work. For a static electrostatic field $\mathbf E=-\nabla\phi$, the conserved total is kinetic plus potential energy, $mv^2/2+Q\phi$. Conservation of this total does not imply zero electric work or constant kinetic energy.</p>
+<p>With only a uniform electric field, $\mathbf v(t)=\mathbf v_0+(Q/m)\mathbf E t$ and $\mathbf r(t)=\mathbf r_0+\mathbf v_0t+(Q\mathbf E/2m)t^2$. An electron and proton accelerate in opposite directions and with very different magnitudes. If enough particles move to alter the fields, the prescribed-field approximation must be replaced by a self-consistent field calculation.</p>
+<h2 id="a-uniform-magnetic-field-produces-signed-gyromotion-lecture-52-1436">A uniform magnetic field produces signed gyromotion <a href="https://www.youtube.com/watch?v=Z2GDQDs6jj4&amp;t=876s">Lecture 52, 14:36</a></h2>
+<p>For $\mathbf E=0$ and $\mathbf B=B\hat{\mathbf z}$, define signed gyrofrequency $\omega_c=QB/m$. The component equations are</p>
+<p>$$\dot v_x=\omega_cv_y,\qquad \dot v_y=-\omega_cv_x,\qquad \dot v_z=0.$$</p>
+<p>For initial perpendicular velocity $(v_{x0},v_{y0})$, the solution is</p>
+<p>$$v_x=v_{x0}\cos\omega_ct+v_{y0}\sin\omega_ct,$$</p>
+<p>$$v_y=-v_{x0}\sin\omega_ct+v_{y0}\cos\omega_ct.$$</p>
+<p>The speed $v_\perp=\sqrt{v_x^2+v_y^2}$ stays constant. The orbit's radius is $r_L=v_\perp/|\omega_c|$ and period is $2\pi/|\omega_c|$. Charge sign determines rotation sense, while radius and period use the magnitude. Defining frequency as positive and then inserting signed charge elsewhere without care can reverse one component incorrectly.</p>
+<p>An electronvolt is an energy unit: 1 eV equals $e$ joules when the numerical value of $e$ is in coulombs. For a 100 eV proton, $v_\perp=\sqrt{2W_\perp/m_p}\approx1.38\times10^5$ m s$^{-1}$. At 50 microtesla, $|\omega_c|\approx4790$ s$^{-1}$, period about 1.31 ms, and radius about 28.9 m. A particle can therefore have a large speed while its perpendicular position stays within a modest orbit.</p>
+<p>At equal perpendicular energy and equal charge magnitude, gyroradius scales as $\sqrt m$, not $m$. At equal perpendicular speed, it scales as $m$. A comparison of electron and ion orbit sizes must specify which quantity is held equal.</p>
+<h2 id="the-guiding-center-separates-rapid-orbit-from-slow-motion-lecture-53-1358">The guiding center separates rapid orbit from slow motion <a href="https://www.youtube.com/watch?v=eIILR9cax3Q&amp;t=838s">Lecture 53, 13:58</a></h2>
+<p>For the uniform magnetic field, define</p>
+<p>$$X=x+\frac{v_y}{\omega_c},\qquad Y=y-\frac{v_x}{\omega_c}.$$</p>
+<p>Differentiation gives $\dot X=v_x+\dot v_y/\omega_c=0$ and $\dot Y=v_y-\dot v_x/\omega_c=0$. Thus $(X,Y)$ is the fixed perpendicular <strong>guiding center</strong>. The particle circles it while moving uniformly parallel to the field, giving a helix if $v_z\ne0$.</p>
+<p>In nonuniform fields the center can drift and the gyration can deform. A guiding-center expansion needs the orbit radius small relative to field variation lengths and the gyroperiod short relative to field variation times. It is a controlled separation of scales, not an assumption that the rapidly moving particle literally sits on one mathematical field line.</p>
+<h2 id="a-perpendicular-electric-field-moves-both-charge-signs-together-lecture-54-3105">A perpendicular electric field moves both charge signs together <a href="https://www.youtube.com/watch?v=D6hJOOljGJI&amp;t=1865s">Lecture 54, 31:05</a></h2>
+<p>For uniform constant fields with nonzero $B$, define</p>
+<p>$$\mathbf v_E=\frac{\mathbf E\times\mathbf B}{B^2}.$$</p>
+<p>Decompose velocity into this drift plus residual motion. Because $\mathbf v_E\times\mathbf B=-\mathbf E_\perp$, the perpendicular electric force cancels in the drifting frame. The residual perpendicular motion is pure gyromotion. The parallel part remains $m\dot v_\parallel=QE_\parallel$.</p>
+<p>For $\mathbf E=E_x\hat{\mathbf x}$ and $\mathbf B=B\hat{\mathbf z}$, $\mathbf E\times\mathbf B=-E_xB\hat{\mathbf y}$. The opening fields therefore give a drift of $-200\hat{\mathbf y}$ m s$^{-1}$. Its direction and speed are independent of charge sign and particle mass under the stated assumptions. A quasineutral electron–ion population sharing this same drift has approximately canceling charge currents from that common motion.</p>
+<p>The <a href="https://farside.ph.utexas.edu/teaching/plasma/Plasma/node15.html">Fitzpatrick uniform-field treatment</a> develops this separation into acceleration, gyromotion, and electric drift. It is not a claim that every observed cross-field flow in a collisional ionosphere equals $\mathbf E\times\mathbf B/B^2$; collisions, other forces, and weak magnetization can change species velocities.</p>
+<h2 id="energy-can-oscillate-while-the-drift-has-no-average-electric-work">Energy can oscillate while the drift has no average electric work</h2>
+<p>For the perpendicular drift, $\mathbf E\cdot\mathbf v_E=0$. That term supplies no electric power. The particle's gyromotion still has a component along the electric field during parts of its orbit, so its laboratory-frame kinetic energy can oscillate. Over a complete gyroperiod in static uniform crossed fields, the corresponding electric work averages to zero after the periodic orbit closes in the drift frame.</p>
+<p>For a constant parallel field, $v_\parallel$ changes linearly in time and electric power need not average to zero. The electric potential energy changes to compensate when the field is electrostatic. The claim “energy is conserved, so electric fields do no work” confuses total and kinetic energy.</p>
+<p>The drift-frame construction is nonrelativistic. If $E_\perp/B$ becomes comparable with $c$, the Galilean separation and nonrelativistic orbit model fail. At magnetic nulls, division by $B^2$ also signals loss of the magnetized-particle ordering. These are model boundaries, not physical infinite drift velocities.</p>
+<h2 id="numerical-orbits-should-preserve-the-right-structure">Numerical orbits should preserve the right structure</h2>
+<p>Forward Euler integration of the pure magnetic equations increases squared perpendicular speed by a factor $1+(\omega_c\Delta t)^2$ each step. The algebra is direct: update $v_x'=v_x+\omega_c\Delta t\,v_y$ and $v_y'=v_y-\omega_c\Delta t\,v_x$, then square and add. A visually circular plot can hide secular energy growth.</p>
+<p>A magnetic rotation update, or the Boris method for a broader Lorentz problem, avoids that particular energy defect. A numerical method still needs convergence checks and a timestep appropriate to the resolved physics. The <a href="labs/ch15.py">chapter laboratory</a> uses exact uniform-field solutions, checks guiding-center drift and kinetic-energy behavior, and demonstrates Euler's artificial energy growth analytically. It prescribes fields and does not simulate self-consistent collective plasma response.</p>
+<h2 id="six-worked-problems">Six worked problems</h2>
+<h3 id="exercise-1-electric-work">Exercise 1: Electric work</h3>
+<p>A particle moves through a static electrostatic potential drop. Can its kinetic energy change while total energy is conserved?</p>
+<details>
+<summary>Worked solution</summary>
+<p>Yes. $\Delta K=-Q\Delta\phi$. The total $K+Q\phi$ stays constant while energy transfers between its kinetic and electrostatic potential parts. The magnetic force alone would supply zero instantaneous power.</p>
+</details>
+<h3 id="exercise-2-gyrofrequency-convention">Exercise 2: Gyrofrequency convention</h3>
+<p>Why does $r_L$ use $|\omega_c|$ while the velocity solution uses signed $\omega_c$?</p>
+<details>
+<summary>Worked solution</summary>
+<p>Radius is a nonnegative geometric length, but rotation direction depends on charge sign. Keeping sign in the trigonometric solution preserves that direction. Taking an absolute value everywhere would make positive and negative charges rotate identically.</p>
+</details>
+<h3 id="exercise-3-equal-energy-versus-equal-speed">Exercise 3: Equal energy versus equal speed</h3>
+<p>At equal charge magnitude and magnetic field, compare mass dependence of gyroradius at fixed speed and fixed perpendicular energy.</p>
+<details>
+<summary>Worked solution</summary>
+<p>At fixed speed, $r_L=mv_\perp/(|Q|B)\propto m$. At fixed energy, $mv_\perp=\sqrt{2mW_\perp}$, so $r_L\propto\sqrt m$. The constraint changes the scaling.</p>
+</details>
+<h3 id="exercise-4-drift-direction">Exercise 4: Drift direction</h3>
+<p>For eastward electric field and upward magnetic field in a local east–north–up frame, which way is the electric drift?</p>
+<details>
+<summary>Worked solution</summary>
+<p>East crossed with up points south, so the drift is southward. Both positive and negative magnetized particles share that direction in the uniform collisionless model.</p>
+</details>
+<h3 id="exercise-5-common-flow-and-current">Exercise 5: Common flow and current</h3>
+<p>Does a common drift of equal positive and negative number densities necessarily create a net charge current?</p>
+<details>
+<summary>Worked solution</summary>
+<p>For singly charged populations with the same velocity, $\mathbf j=en_i\mathbf v-en_e\mathbf v\approx0$ under quasineutrality. A common mass flow can exist without a common-flow charge current. Other relative motions can still carry current.</p>
+</details>
+<h3 id="exercise-6-eulers-false-heating">Exercise 6: Euler's false heating</h3>
+<p>For $\omega_c\Delta t=0.1$, what happens to perpendicular kinetic energy after one forward Euler step in a pure magnetic field?</p>
+<details>
+<summary>Worked solution</summary>
+<p>It is multiplied by $1+0.1^2=1.01$, a 1% artificial increase. Repeated steps compound the error despite the exact magnetic work being zero. A smaller timestep reduces but does not remove this structural defect.</p>
+</details>
+<h2 id="source-and-model-boundaries">Source and model boundaries</h2>
+<p>Lectures 51–54 establish uniform-field motion, gyromotion, guiding centers, and crossed-field drift. Selected caption spans were inspected. The energy-work correction, fixed-energy mass comparison, and Euler counterexample are original clarifications. Low density by itself is not used to justify neglect of collective fields.</p><details class="lab"><summary>Executable Python laboratory</summary><p><a href="labs/ch15.py">Download source</a>. Python 3.11+; standard library only.</p><pre><code>&quot;&quot;&quot;Exact uniform crossed-field orbits and Euler false heating.&quot;&quot;&quot;
+import json
+import math
+
+
+def main():
+    charge, mass, field, electric = 1.602176634e-19, 1.67262192595e-27, 50e-6, 0.01
+    energy = 100 * charge
+    speed = math.sqrt(2 * energy / mass)
+    omega = charge * field / mass
+    radius = speed / abs(omega)
+    period = 2 * math.pi / abs(omega)
+    drift = -electric / field
+    errors = []
+    for fraction in (0, 0.1, 0.25, 0.7, 1.0, 2.0):
+        time = period * fraction
+        # Residual drift-frame initial velocity is (speed, 0).
+        vx = speed * math.cos(omega * time)
+        vy = drift - speed * math.sin(omega * time)
+        x = speed * math.sin(omega * time) / omega
+        y = drift * time + speed * (math.cos(omega * time) - 1) / omega
+        guiding_x = x + (vy - drift) / omega
+        guiding_y = y - vx / omega
+        errors.extend([abs(guiding_x), abs(guiding_y - (drift * time - speed / omega))])
+        assert math.isclose(vx**2 + (vy - drift)**2, speed**2, rel_tol=1e-14)
+    assert max(errors) &lt; 1e-12
+    u, v, normalized_step = 1.0, 0.0, 0.1
+    euler_energy_factor = (u + normalized_step * v)**2 + (v - normalized_step*u)**2
+    assert math.isclose(euler_energy_factor, 1.01)
+    electric_acceleration = charge * electric / mass
+    assert electric_acceleration &gt; 0
+    print(json.dumps(dict(proton_speed_m_s=speed,
+                          gyroradius_m=radius, gyroperiod_s=period,
+                          electric_drift_y_m_s=drift,
+                          max_guiding_center_residual_m=max(errors),
+                          Euler_one_step_energy_factor=euler_energy_factor,
+                          electric_only_acceleration_m_s2=electric_acceleration)))
+
+
+if __name__ == &#x27;__main__&#x27;:
+    main()
+</code></pre></details></article><div class="pager"><a rel="prev" href="ch14.html">Previous</a><a rel="next" href="ch16.html">Next</a></div><footer><p>Original study notes. Course and recordings: Prof. M. V. Sunil Krishna, IIT Roorkee / NPTEL.</p>
+<p><a href="source-map.html">Evidence and coverage</a> · <a href="https://github.com/az9713/nptel-atmospheric-space-sciences-notes">Source repository</a></p></footer></main></div></body></html>

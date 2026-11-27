@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Independent IIT Roorkee NPTEL study notes: 60 lectures, derivations, worked exercises, and executable laboratories.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'">
+<title>Precipitation processes and measurement · Atmospheric and Space Sciences</title>
+<link rel="stylesheet" href="assets/reader.css"><script defer src="assets/math-config.js"></script>
+<script defer src="assets/mathjax-tex-svg.js"></script><script defer src="assets/reader.js"></script>
+</head><body><a class="skip" href="#main">Skip to content</a><div class="shell">
+<aside><a class="brand" href="index.html">Atmosphere <br>&amp; space</a><p>IIT Roorkee / NPTEL<br>Independent study edition</p>
+<button id="menu" aria-controls="navigation" aria-expanded="false">Contents</button>
+<nav id="navigation" aria-label="Study edition"><a href="index.html">Start and find a chapter</a><a href="source-map.html">Lecture and evidence map</a>
+<a href="study-guide.html">Study guide and notation</a><a href="laboratory.html">Interactive laboratories</a><a href="references.html">References and scope</a><a href="ch01.html" ><span>01</span> Solar energy and the making of an atmosphere</a><a href="ch02.html" ><span>02</span> Vertical structure and radiation coupling</a><a href="ch03.html" ><span>03</span> Forces in a rotating atmosphere</a><a href="ch04.html" ><span>04</span> Hydrostatic columns, thickness, and geopotential</a><a href="ch05.html" ><span>05</span> Thermodynamics of dry and moist air</a><a href="ch06.html" ><span>06</span> Humidity, saturation, and pseudoadiabatic ascent</a><a href="ch07.html" ><span>07</span> Convection, cloud formation, and lifting</a><a href="ch08.html" ><span>08</span> Cloud morphology and fog</a><a href="ch09.html" ><span>09</span> Stability, buoyancy oscillations, and convection thresholds</a><a href="ch10.html" aria-current=page><span>10</span> Precipitation processes and measurement</a><a href="ch11.html" ><span>11</span> Droplet activation and diffusional growth</a><a href="ch12.html" ><span>12</span> Ionospheric layers and reaction networks</a><a href="ch13.html" ><span>13</span> Chapman production and electron-density layers</a><a href="ch14.html" ><span>14</span> Hydrogen, plasma screening, and Debye potential</a><a href="ch15.html" ><span>15</span> Single-particle motion and electric drift</a><a href="ch16.html" ><span>16</span> Magnetic gradients, curvature, and ring current</a><a href="ch17.html" ><span>17</span> Magnetic mirrors and loss cones</a><a href="ch18.html" ><span>18</span> Airglow, aurora, and optical inference</a></nav>
+</aside><main id="main"><p class="meta">Chapter 10 / Lectures <a href="https://www.youtube.com/watch?v=1RNOf0liDUo">35</a>, <a href="https://www.youtube.com/watch?v=cqafKB6rS24">36</a></p><h1>Precipitation processes and measurement</h1><div class="objectives"><strong>What you will learn</strong><ul><li>Distinguish warm-rain and ice-phase pathways</li><li>Relate a drop distribution to rain rate and radar reflectivity</li><li>Evaluate seeding and measurement claims with a counterfactual</li></ul><p><strong>Prerequisites:</strong> Chapters 6–8 and integration.</p></div><div class="toolbar"><button id="solutions">Open solutions and code</button><button id="print">Print / save PDF</button><a href="chapters/ch10.md">Editable notes</a></div><details class="toc"><summary>In this chapter</summary><ul><li><a href="#precipitation-requires-growth-and-survival-lecture-35-0038">Precipitation requires growth and survival Lecture 35, 00:38</a></li><li><a href="#the-temperature-profile-helps-distinguish-surface-forms-lecture-35-2040">The temperature profile helps distinguish surface forms Lecture 35, 20:40</a></li><li><a href="#rain-rate-is-a-volume-flux-moment-lecture-36-0038">Rain rate is a volume-flux moment Lecture 36, 00:38</a></li><li><a href="#radar-reflectivity-weights-large-particles-strongly-lecture-36-0701">Radar reflectivity weights large particles strongly Lecture 36, 07:01</a></li><li><a href="#seeding-is-an-intervention-requiring-a-counterfactual">Seeding is an intervention requiring a counterfactual</a></li><li><a href="#six-worked-problems">Six worked problems</a></li><li><a href="#source-and-model-boundaries">Source and model boundaries</a></li></ul></details><article>
+<p>A radar bright band, a rain gauge, and a cloud photograph can describe the same weather system while reporting very different quantities. A gauge measures accumulated water at one location. Radar responds to a weighted population of scatterers aloft. A photograph shows morphology and illumination. Converting among them requires a particle-growth and transport model.</p>
+<p>Use a monodisperse teaching rain population with drop diameter $D=1$ mm, number density $N_d=100$ m$^{-3}$, and fall speed $v_t=4$ m s$^{-1}$. We will calculate its liquid-water flux and radar reflectivity factor, then show why equal reflectivity does not imply equal rainfall. These inputs illustrate moment weighting; they are not a fitted drop distribution.</p>
+<h2 id="precipitation-requires-growth-and-survival-lecture-35-0038">Precipitation requires growth and survival <a href="https://www.youtube.com/watch?v=1RNOf0liDUo&amp;t=38s">Lecture 35, 00:38</a></h2>
+<p>Condensation converts vapor into many small cloud droplets. Collision and coalescence can combine them into larger liquid drops. A simplified pair-collection kernel is</p>
+<p>$$K(a_1,a_2)=\pi(a_1+a_2)^2|v_t(a_1)-v_t(a_2)|E_c,$$</p>
+<p>where $a_1,a_2$ are radii and $E_c$ is a dimensionless collection efficiency. The geometric cross section, differential fall speed, and probability of actual collection each matter. Equal-sized drops with equal settling speeds have zero gravitational differential-settling kernel in this reduced model. Turbulence and other motions can still create encounters.</p>
+<p>Ice-phase growth can exploit the lower saturation vapor pressure over ice than over supercooled liquid at the same subfreezing temperature. In a mixed-phase cloud, air near water saturation can be supersaturated relative to ice. Ice grows by vapor deposition while liquid can evaporate to replenish vapor. Aggregation joins ice particles; <strong>riming</strong> collects supercooled droplets onto ice. These processes differ from liquid coalescence.</p>
+<p>Particles must also reach the surface. Evaporation in unsaturated air can reduce or eliminate precipitation below cloud base, producing virga. Melting, refreezing, collection, and breakup alter the size and phase population during descent. Surface precipitation is an outcome of the entire column, not only cloud-top temperature.</p>
+<h2 id="the-temperature-profile-helps-distinguish-surface-forms-lecture-35-2040">The temperature profile helps distinguish surface forms <a href="https://www.youtube.com/watch?v=1RNOf0liDUo&amp;t=1240s">Lecture 35, 20:40</a></h2>
+<p>Rain reaches the surface as liquid. Snow consists of ice crystals or their aggregates. Ice pellets form when melted or partly melted precipitation refreezes before reaching the ground. Freezing rain reaches a sufficiently cold surface as supercooled liquid and freezes on contact. Hail grows through repeated collection in strong convective updrafts, with a history unlike a simple single-pass refreezing pellet.</p>
+<p>A warm layer aloft and a cold layer below can produce different outcomes depending on their temperatures, depths, particle sizes, and fall times. A diagram marking one freezing level cannot determine all those outcomes. Nor should sleet, freezing rain, and hail be treated as interchangeable names: terminology can vary regionally, so the physical phase and pathway should accompany a local weather label.</p>
+<p>The same budget logic applies to warm rain. Larger terminal velocity helps a drop fall through an updraft, but growth, breakup, and evaporation continue. Gravity acts on every drop, while its observable fall behavior depends on drag and the ambient air velocity.</p>
+<h2 id="rain-rate-is-a-volume-flux-moment-lecture-36-0038">Rain rate is a volume-flux moment <a href="https://www.youtube.com/watch?v=cqafKB6rS24&amp;t=38s">Lecture 36, 00:38</a></h2>
+<p>Let $n(D)dD$ be the number of drops per air volume with diameters between $D$ and $D+dD$. If $D$ is in metres, $n(D)$ has units m$^{-4}$. The downward liquid-water volume crossing unit area per time is</p>
+<p>$$R=\frac{\pi}{6}\int_0^\infty D^3v_t(D)n(D)\,dD.$$</p>
+<p>This $R$ is a water-depth rate in m s$^{-1}$. Multiply by $3.6\times10^6$ to express it in mm h$^{-1}$. The flux assumes a specified downward speed relative to the observing surface; using still-air terminal speeds neglects ambient vertical motion.</p>
+<p>For the opening monodisperse population, $R=(\pi/6)(10^{-3})^3(4)(100)\approx2.094\times10^{-7}$ m s$^{-1}$, or about 0.754 mm h$^{-1}$. The liquid-water content is $(\pi/6)\rho_lN_dD^3\approx0.0524$ g m$^{-3}$. Their ratio depends on speed, so water content alone does not determine surface rain rate.</p>
+<p>A gauge accumulation is an integral over time. If rate is constant at 0.754 mm h$^{-1}$ for 20 minutes, accumulated depth is about 0.251 mm. Wind-induced undercatch, wetting loss, splash, blockage, and spatial representativeness can make a real gauge differ from the true local water flux. Instrument resolution is another distinct limitation.</p>
+<h2 id="radar-reflectivity-weights-large-particles-strongly-lecture-36-0701">Radar reflectivity weights large particles strongly <a href="https://www.youtube.com/watch?v=cqafKB6rS24&amp;t=421s">Lecture 36, 07:01</a></h2>
+<p>In the Rayleigh-scattering approximation for liquid spheres, the meteorological reflectivity factor is proportional to the sixth diameter moment. In its conventional units, write</p>
+<p>$$Z=\int D_{\mathrm{mm}}^6n(D_{\mathrm{mm}})\,dD_{\mathrm{mm}},$$</p>
+<p>with drop diameter in millimetres and concentration defined consistently per millimetre. The reported logarithmic factor is $\mathrm{dBZ}=10\log_{10}[Z/(1\ \mathrm{mm^6\,m^{-3}})]$. This is a reference-normalized logarithm, not the logarithm of a dimensional number without a unit convention.</p>
+<p>The opening population has $Z=100$ mm$^6$ m$^{-3}$, or 20 dBZ. Suppose instead that the drops have diameter 2 mm and number density $100/64$ m$^{-3}$. Their reflectivity is still 100 because diameter's sixth power increased by 64. Their liquid-water volume concentration is only one eighth as large because the third moment increased by eight while number fell by 64.</p>
+<p>If both populations were assigned the same fall speed, the second rain rate would also be one eighth as large. Real larger drops usually have different fall speeds, modifying the ratio but not removing the inverse ambiguity. An empirical $Z=aR^b$ relation therefore embeds assumptions about the size distribution and velocity model. <a href="https://www.weather.gov/iwx/wsr_88d">The National Weather Service radar overview</a> also distinguishes radar products that sample different portions of a storm.</p>
+<p>Doppler radar adds a radial-velocity measurement related to motion along the radar beam, not automatically the full three-dimensional wind vector. Hydrometeor fall speed contributes to that velocity. Attenuation, beam geometry, phase composition, and departures from Rayleigh scattering can invalidate a naive liquid-sphere conversion.</p>
+<h2 id="seeding-is-an-intervention-requiring-a-counterfactual">Seeding is an intervention requiring a counterfactual</h2>
+<p>Hygroscopic seeding aims to alter liquid-drop populations. Glaciogenic seeding targets ice formation in suitable supercooled or mixed-phase clouds. A physically plausible microphysical change does not establish a specific surface water gain. The relevant causal question is how much precipitation occurred compared with what the same eligible weather would have produced without treatment.</p>
+<p>The <a href="https://public.wmo.int/content/wmo-statement-weather-modification">WMO statement on weather modification</a>, published in 2025 with a stated evidence cutoff of June 2024, reports evidence for specific wintertime orographic glaciogenic applications while warning against transfer across different cloud regimes. It calls for randomized treatment of suitable events, objective primary statistical analysis, and supporting physical observations. It does not support creating arbitrary rain systems or eliminating severe weather by seeding.</p>
+<p>For a conceptual experiment, define a precipitation outcome $Y(1)$ under treatment and $Y(0)$ without it. The causal effect is $Y(1)-Y(0)$, but only one is observed for a particular event. Random assignment across eligible events can estimate an average difference without selecting treatment only on naturally promising days. Nonrandom targeting can confound the estimate even if every gauge is accurate.</p>
+<p>The <a href="labs/ch10.py">laboratory</a> computes fluxes and reflectivity for the two teaching populations and tests their equal-$Z$ ambiguity. Its intervention example illustrates selection bias with fixed synthetic data; it estimates no real seeding effectiveness.</p>
+<h2 id="six-worked-problems">Six worked problems</h2>
+<h3 id="exercise-1-equal-sized-collection">Exercise 1: Equal-sized collection</h3>
+<p>Why does the differential-settling kernel vanish for identical drop sizes in the reduced model?</p>
+<details>
+<summary>Worked solution</summary>
+<p>The drops have the same terminal speed, so $|v_t(a_1)-v_t(a_2)|=0$. The geometric cross section remains finite but there is no relative settling motion to drive encounters. Other sources of relative motion require additional terms.</p>
+</details>
+<h3 id="exercise-2-accumulated-depth">Exercise 2: Accumulated depth</h3>
+<p>A constant rate of 6 mm h$^{-1}$ lasts 15 minutes. Find accumulation.</p>
+<details>
+<summary>Worked solution</summary>
+<p>Fifteen minutes is one quarter hour. Integrating rate gives $6\times0.25=1.5$ mm. A rate and an accumulated depth have different units and cannot be compared directly without a time interval.</p>
+</details>
+<h3 id="exercise-3-sixth-moment-sensitivity">Exercise 3: Sixth-moment sensitivity</h3>
+<p>One drop doubles in diameter. How do its water volume and Rayleigh reflectivity contribution change?</p>
+<details>
+<summary>Worked solution</summary>
+<p>Volume grows by $2^3=8$, while its sixth-moment contribution grows by $2^6=64$. This explains why a small number of large drops can dominate reflectivity without dominating number concentration.</p>
+</details>
+<h3 id="exercise-4-decibels">Exercise 4: Decibels</h3>
+<p>What reflectivity ratio corresponds to a 10 dBZ increase?</p>
+<details>
+<summary>Worked solution</summary>
+<p>The difference is $10\log_{10}(Z_2/Z_1)=10$, giving $Z_2/Z_1=10$. It does not imply a tenfold rain-rate increase unless a particular conversion model establishes that relation.</p>
+</details>
+<h3 id="exercise-5-freezing-rain-versus-ice-pellets">Exercise 5: Freezing rain versus ice pellets</h3>
+<p>What physical observation distinguishes their final path?</p>
+<details>
+<summary>Worked solution</summary>
+<p>Freezing rain remains liquid until it freezes on a cold surface. Ice pellets refreeze in the air before reaching that surface. The depth and thermal state of the subfreezing layer influence whether enough time and cooling are available for refreezing.</p>
+</details>
+<h3 id="exercise-6-seeding-attribution">Exercise 6: Seeding attribution</h3>
+<p>Rain follows a seeding operation. Why is the temporal sequence insufficient to estimate the causal gain?</p>
+<details>
+<summary>Worked solution</summary>
+<p>The unobserved no-treatment outcome may also have included rain. Operators often select clouds already likely to precipitate, creating selection bias. Randomized eligible events, uncertainty estimates, and physically consistent secondary evidence are needed to isolate an average intervention effect.</p>
+</details>
+<h2 id="source-and-model-boundaries">Source and model boundaries</h2>
+<p>Lectures 35–36 supply precipitation pathways, measurement, radar, and early droplet-physics discussion. Selected caption spans were inspected. The title of Lecture 35 is not treated as proof of a detailed causal seeding argument: that discussion is an explicitly added, dated WMO-based extension. Moment calculations and the synthetic causal example are original.</p><details class="lab"><summary>Executable Python laboratory</summary><p><a href="labs/ch10.py">Download source</a>. Python 3.11+; standard library only.</p><pre><code>&quot;&quot;&quot;Rain-rate and reflectivity moments; a synthetic selection-bias example.&quot;&quot;&quot;
+import json
+import math
+
+
+def population(diameter_mm, count, speed):
+    diameter_m = diameter_mm / 1000
+    rate = math.pi / 6 * diameter_m**3 * count * speed * 3.6e6
+    water = math.pi / 6 * diameter_m**3 * count * 1000
+    reflectivity = count * diameter_mm**6
+    return dict(rate_mm_h=rate, water_kg_m3=water,
+                Z_mm6_m3=reflectivity, dBZ=10 * math.log10(reflectivity))
+
+
+def main():
+    small = population(1, 100, 4)
+    large = population(2, 100 / 64, 4)
+    assert small[&#x27;Z_mm6_m3&#x27;] == large[&#x27;Z_mm6_m3&#x27;] == 100
+    assert math.isclose(large[&#x27;rate_mm_h&#x27;], small[&#x27;rate_mm_h&#x27;] / 8)
+    assert math.isclose(small[&#x27;rate_mm_h&#x27;], 0.7539822368615504)
+    # Synthetic zero-effect treatment targeted at wetter natural conditions.
+    natural_wet, natural_dry = [10, 12, 14, 16], [2, 4, 6, 8]
+    biased_difference = sum(natural_wet) / 4 - sum(natural_dry) / 4
+    balanced_treated = [10, 14, 2, 6]
+    balanced_control = [12, 16, 4, 8]
+    balanced_difference = sum(balanced_treated) / 4 - sum(balanced_control) / 4
+    assert biased_difference == 8
+    assert balanced_difference == -2  # finite assignment noise, no causal effect
+    print(json.dumps(dict(small_drop_population=small,
+                          equal_Z_large_drop_population=large,
+                          synthetic_selection_bias=biased_difference,
+                          synthetic_balanced_assignment_difference=balanced_difference,
+                          true_synthetic_treatment_effect=0)))
+
+
+if __name__ == &#x27;__main__&#x27;:
+    main()
+</code></pre></details></article><div class="pager"><a rel="prev" href="ch09.html">Previous</a><a rel="next" href="ch11.html">Next</a></div><footer><p>Original study notes. Course and recordings: Prof. M. V. Sunil Krishna, IIT Roorkee / NPTEL.</p>
+<p><a href="source-map.html">Evidence and coverage</a> · <a href="https://github.com/az9713/nptel-atmospheric-space-sciences-notes">Source repository</a></p></footer></main></div></body></html>

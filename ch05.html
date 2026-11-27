@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Independent IIT Roorkee NPTEL study notes: 60 lectures, derivations, worked exercises, and executable laboratories.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'">
+<title>Thermodynamics of dry and moist air · Atmospheric and Space Sciences</title>
+<link rel="stylesheet" href="assets/reader.css"><script defer src="assets/math-config.js"></script>
+<script defer src="assets/mathjax-tex-svg.js"></script><script defer src="assets/reader.js"></script>
+</head><body><a class="skip" href="#main">Skip to content</a><div class="shell">
+<aside><a class="brand" href="index.html">Atmosphere <br>&amp; space</a><p>IIT Roorkee / NPTEL<br>Independent study edition</p>
+<button id="menu" aria-controls="navigation" aria-expanded="false">Contents</button>
+<nav id="navigation" aria-label="Study edition"><a href="index.html">Start and find a chapter</a><a href="source-map.html">Lecture and evidence map</a>
+<a href="study-guide.html">Study guide and notation</a><a href="laboratory.html">Interactive laboratories</a><a href="references.html">References and scope</a><a href="ch01.html" ><span>01</span> Solar energy and the making of an atmosphere</a><a href="ch02.html" ><span>02</span> Vertical structure and radiation coupling</a><a href="ch03.html" ><span>03</span> Forces in a rotating atmosphere</a><a href="ch04.html" ><span>04</span> Hydrostatic columns, thickness, and geopotential</a><a href="ch05.html" aria-current=page><span>05</span> Thermodynamics of dry and moist air</a><a href="ch06.html" ><span>06</span> Humidity, saturation, and pseudoadiabatic ascent</a><a href="ch07.html" ><span>07</span> Convection, cloud formation, and lifting</a><a href="ch08.html" ><span>08</span> Cloud morphology and fog</a><a href="ch09.html" ><span>09</span> Stability, buoyancy oscillations, and convection thresholds</a><a href="ch10.html" ><span>10</span> Precipitation processes and measurement</a><a href="ch11.html" ><span>11</span> Droplet activation and diffusional growth</a><a href="ch12.html" ><span>12</span> Ionospheric layers and reaction networks</a><a href="ch13.html" ><span>13</span> Chapman production and electron-density layers</a><a href="ch14.html" ><span>14</span> Hydrogen, plasma screening, and Debye potential</a><a href="ch15.html" ><span>15</span> Single-particle motion and electric drift</a><a href="ch16.html" ><span>16</span> Magnetic gradients, curvature, and ring current</a><a href="ch17.html" ><span>17</span> Magnetic mirrors and loss cones</a><a href="ch18.html" ><span>18</span> Airglow, aurora, and optical inference</a></nav>
+</aside><main id="main"><p class="meta">Chapter 5 / Lectures <a href="https://www.youtube.com/watch?v=cIFM7hhpG9I">17</a>, <a href="https://www.youtube.com/watch?v=k0pQpW4HB9U">18</a>, <a href="https://www.youtube.com/watch?v=SxvJiB2LnCU">19</a>, <a href="https://www.youtube.com/watch?v=sWDYjZ6T_NA">21</a>, <a href="https://www.youtube.com/watch?v=TVY9xaRFY4Y">22</a></p><h1>Thermodynamics of dry and moist air</h1><div class="objectives"><strong>What you will learn</strong><ul><li>Derive gas-mixture and virtual-temperature formulas</li><li>Build the first-law and specific-heat relations</li><li>Derive potential temperature and the dry adiabatic lapse rate</li></ul><p><strong>Prerequisites:</strong> Chapter 4 and elementary differential calculus.</p></div><div class="toolbar"><button id="solutions">Open solutions and code</button><button id="print">Print / save PDF</button><a href="chapters/ch05.md">Editable notes</a></div><details class="toc"><summary>In this chapter</summary><ul><li><a href="#define-the-system-before-applying-conservation-lecture-17-0725">Define the system before applying conservation Lecture 17, 07:25</a></li><li><a href="#gas-mixtures-require-consistent-mass-and-mole-weights-lecture-18-1126">Gas mixtures require consistent mass and mole weights Lecture 18, 11:26</a></li><li><a href="#virtual-temperature-isolates-the-density-effect-of-vapor-lecture-19-2018">Virtual temperature isolates the density effect of vapor Lecture 19, 20:18</a></li><li><a href="#heat-and-work-enter-through-the-first-law-lecture-21-0706">Heat and work enter through the first law Lecture 21, 07:06</a></li><li><a href="#potential-temperature-removes-reversible-pressure-work-lecture-22-2535">Potential temperature removes reversible pressure work Lecture 22, 25:35</a></li><li><a href="#the-dry-adiabatic-lapse-rate-comes-from-expansion-work-lecture-22-1325">The dry adiabatic lapse rate comes from expansion work Lecture 22, 13:25</a></li><li><a href="#six-worked-problems">Six worked problems</a></li><li><a href="#source-and-model-boundaries">Source and model boundaries</a></li></ul></details><article>
+<p>A warm parcel may rise because it is less dense than its surroundings. Adding water vapor can also reduce density, even though adding mass to a fixed closed box would increase it. These statements refer to different constraints. A parcel model becomes useful only after specifying which variables are held fixed and which forms of matter cross its boundary.</p>
+<p>Take an original parcel at 300 K and 1000 hPa with vapor pressure 20 hPa. We will compare it with dry air at the same pressure and temperature, then lift it adiabatically while it remains unsaturated. Its gas mixture, energy, and pressure-equilibrium assumptions must remain distinct throughout the calculation.</p>
+<h2 id="define-the-system-before-applying-conservation-lecture-17-0725">Define the system before applying conservation <a href="https://www.youtube.com/watch?v=cIFM7hhpG9I&amp;t=445s">Lecture 17, 07:25</a></h2>
+<p>An <strong>open system</strong> can exchange matter with its surroundings. A <strong>closed system</strong> does not exchange matter but may exchange energy. An <strong>isolated system</strong> exchanges neither. A thermodynamic state is described by macroscopic variables such as pressure, temperature, composition, and specific volume when the appropriate local-equilibrium approximation is valid.</p>
+<p>An atmospheric parcel is an idealized moving collection of material. It may be treated as closed to dry-air mass and water while no mixing or fallout occurs. Precipitation leaving it makes its mass budget open. Pressure equilibrium with the environment is a mechanical approximation: sound waves adjust pressure rapidly compared with the parcel's slower motion. It does not require equal temperatures or densities.</p>
+<p>The material temperature change $DT/Dt$ follows the parcel. The environmental derivative $dT_e/dz$ describes the surrounding profile. Confusing them would make every parcel inherit the environment's lapse rate and erase the buoyancy question before it is asked.</p>
+<h2 id="gas-mixtures-require-consistent-mass-and-mole-weights-lecture-18-1126">Gas mixtures require consistent mass and mole weights <a href="https://www.youtube.com/watch?v=k0pQpW4HB9U&amp;t=686s">Lecture 18, 11:26</a></h2>
+<p>For species $i$ with mass $m_i$ and molar mass $M_i$, the ideal-gas relation is $p_iV=(m_i/M_i)R_*T$, where $R_*$ is the universal molar gas constant. Dalton's law gives $p=\sum_i p_i$. Define total mass $m=\sum_i m_i$ and the mixture gas constant</p>
+<p>$$R_{\mathrm{mix}}=R_*\sum_i\frac{Y_i}{M_i},\qquad Y_i=\frac{m_i}{m}.$$</p>
+<p>Then $pV=mR_{\mathrm{mix}}T$. The mean molar mass satisfies $1/\overline M=\sum_iY_i/M_i$. In mole fractions $x_i$, the equivalent formula is $\overline M=\sum_ix_iM_i$. Using mass fractions in the latter expression is generally wrong. The two weightings become consistent only after converting the fractions.</p>
+<p><strong>Dry air</strong> excludes water vapor by definition. For moist air with dry-gas partial pressure $p_d$ and vapor pressure $e$, $p=p_d+e$. Let $\rho_d$ and $\rho_v$ be component mass per total mixture volume. At a common temperature,</p>
+<p>$$\rho=\rho_d+\rho_v=\frac{p-e}{R_dT}+\frac{e}{R_vT}.$$</p>
+<p>The mixture remains approximately ideal over the range considered here. Strong nonideal effects, liquid loading, and ice loading require extra terms and cannot be hidden inside the vapor equation of state.</p>
+<h2 id="virtual-temperature-isolates-the-density-effect-of-vapor-lecture-19-2018">Virtual temperature isolates the density effect of vapor <a href="https://www.youtube.com/watch?v=SxvJiB2LnCU&amp;t=1218s">Lecture 19, 20:18</a></h2>
+<p>Define $\epsilon=R_d/R_v\approx0.622$. Rearranging the preceding density expression gives</p>
+<p>$$\rho=\frac{p}{R_dT}\left[1-(1-\epsilon)\frac{e}{p}\right].$$</p>
+<p>Define <strong>virtual temperature</strong> $T_v$ by $p=\rho R_dT_v$, so</p>
+<p>$$T_v=\frac{T}{1-(1-\epsilon)e/p}.$$</p>
+<p>At fixed $p,T$, replacing some dry-gas pressure with vapor pressure reduces the density because water molecules have smaller molecular mass than the dry-air mixture. For the opening parcel, $e/p=0.02$ gives $T_v\approx302.29$ K. Its density is about $1.153\ \mathrm{kg\,m^{-3}}$, compared with approximately $1.161\ \mathrm{kg\,m^{-3}}$ for dry air.</p>
+<p>Now define vapor mixing ratio $r=m_v/m_d$ and specific humidity $q_v=m_v/(m_d+m_v)$. Since $q_v=r/(1+r)$,</p>
+<p>$$T_v=T\frac{1+r/\epsilon}{1+r}=T\left[1+\left(\epsilon^{-1}-1\right)q_v\right].$$</p>
+<p>For a gas-only mixture, the last expression is exact within the ideal-gas assumptions. Its common rounded form is $T_v\approx T(1+0.61q_v)$, with $q_v$ expressed as kg kg$^{-1}$. Substituting a value in g kg$^{-1}$ without dividing by 1000 produces a huge error. Suspended condensed water adds mass without gas pressure and can reduce the density temperature relative to this gas-only result.</p>
+<h2 id="heat-and-work-enter-through-the-first-law-lecture-21-0706">Heat and work enter through the first law <a href="https://www.youtube.com/watch?v=sWDYjZ6T_NA&amp;t=426s">Lecture 21, 07:06</a></h2>
+<p>For a unit mass of a simple compressible gas, write</p>
+<p>$$\delta q=du+p\,d\alpha,$$</p>
+<p>where $\delta q$ is heat supplied per mass, $u$ internal energy per mass, and $\alpha=1/\rho$ specific volume. The work term is positive for expansion by the gas. This form assumes the stated mechanical work description and neglects chemical energy changes and other work modes. Heat is a path transfer; $u$ is a state function.</p>
+<p>For a calorically ideal gas, $du=c_vdT$ with constant specific heat $c_v$. Define enthalpy $h=u+p\alpha$. Since $p\alpha=RT$, differentiation gives $dh=(c_v+R)dT=c_pdT$, hence $c_p-c_v=R$. Substituting $dh=du+p\,d\alpha+\alpha\,dp$ into the first law yields</p>
+<p>$$\delta q=c_p\,dT-\alpha\,dp.$$</p>
+<p>At constant volume, supplied heat changes internal energy. At constant pressure, some supplied heat also supplies expansion work, giving the larger heat capacity $c_p$. Enthalpy is not a universal stored “heat content”: its state-function definition is precise, while heat transfer depends on the path and system boundary.</p>
+<p>The <a href="https://courses.ems.psu.edu/meteo300/book/export/html/6">Penn State thermodynamics course chapter</a> develops the first law and potential temperature. The mixture and parcel calculations here make their mass convention explicit rather than treating a generic gas constant as composition-independent.</p>
+<h2 id="potential-temperature-removes-reversible-pressure-work-lecture-22-2535">Potential temperature removes reversible pressure work <a href="https://www.youtube.com/watch?v=TVY9xaRFY4Y&amp;t=1535s">Lecture 22, 25:35</a></h2>
+<p>For a dry parcel with constant $c_{pd}$ and reversible adiabatic motion, set $\delta q=0$ and $\alpha=R_dT/p$. Then</p>
+<p>$$c_{pd}\frac{dT}{T}=R_d\frac{dp}{p}.$$</p>
+<p>Integrating between the parcel state $(T,p)$ and a fixed reference pressure $p_0$ gives its <strong>potential temperature</strong></p>
+<p>$$\theta=T\left(\frac{p_0}{p}\right)^{\kappa_d},\qquad \kappa_d=\frac{R_d}{c_{pd}}.$$</p>
+<p>It is the temperature the parcel would attain after reversible dry-adiabatic transfer to $p_0$. With $p_0=100000$ Pa, a 300 K parcel at 800 hPa has $\theta\approx319.8$ K. A larger potential temperature does not mean its present temperature is that large; it removes the reversible compression or expansion component for comparison.</p>
+<p>For fixed composition, the specific entropy differential is $ds=c_{pd}d\ln T-R_dd\ln p=c_{pd}d\ln\theta$. Potential temperature is therefore an entropy coordinate up to a reference constant and multiplicative scaling. Irreversible mixing, heating, and phase change modify the conservation statement. “Adiabatic” alone does not mean entropy remains constant if irreversible processes occur.</p>
+<p>An unsaturated moist parcel can be treated with a composition-dependent gas constant and heat capacity if its vapor mixing ratio remains fixed. Using dry-air constants is a controlled approximation at modest humidity, not a claim that water vapor has no thermodynamic effect.</p>
+<h2 id="the-dry-adiabatic-lapse-rate-comes-from-expansion-work-lecture-22-1325">The dry adiabatic lapse rate comes from expansion work <a href="https://www.youtube.com/watch?v=TVY9xaRFY4Y&amp;t=805s">Lecture 22, 13:25</a></h2>
+<p>Assume a parcel is in pressure equilibrium with a hydrostatic environment and differs little in density for this lapse-rate derivation. Substitute $dp/dz\approx-\rho g$ into $c_{pd}dT=\alpha\,dp$. The product $\alpha\rho$ is approximately one, giving</p>
+<p>$$\frac{dT_p}{dz}\approx-\frac{g}{c_{pd}},\qquad \Gamma_d=\frac{g}{c_{pd}}\approx9.77\ \mathrm{K\,km^{-1}}.$$</p>
+<p>The parcel cools as it expands against decreasing pressure. No heat extraction is needed. For the same approximation, $d(c_{pd}T+gz)=0$, so an increase in gravitational potential accompanies a decrease in enthalpy. The conserved sum is a constant, not necessarily zero.</p>
+<p>The lapse rate is a parcel-path derivative. An observed environmental rate of 6 K km$^{-1}$ does not contradict it. It instead means a dry parcel displaced upward cools faster than that environment, leading to the stability analysis in Chapter 9. If the parcel is strongly buoyant, its density differs appreciably from the environment and the pressure-height conversion requires that distinction; the pressure-coordinate adiabatic relation remains the more direct starting point.</p>
+<p>The <a href="labs/ch05.py">laboratory</a> evaluates virtual temperature by two independent expressions, checks the gas heat-capacity identity, verifies potential-temperature invariance along an adiabatic pressure path, and calculates the dry lapse rate. It treats heat capacities as fixed and includes vapor but no suspended condensate.</p>
+<h2 id="six-worked-problems">Six worked problems</h2>
+<h3 id="exercise-1-closed-or-isolated">Exercise 1: Closed or isolated?</h3>
+<p>A sealed rigid gas vessel is heated through its wall. Classify its system boundary and state the work term.</p>
+<details>
+<summary>Worked solution</summary>
+<p>It is closed because no matter crosses the wall, but it is not isolated because energy enters as heat. Its rigid volume gives $d\alpha=0$, so in the simplified first law $\delta q=du$. A sealed vessel does not automatically prohibit energy exchange.</p>
+</details>
+<h3 id="exercise-2-humidity-convention">Exercise 2: Humidity convention</h3>
+<p>Convert $r=0.020$ kg vapor per kg dry air into $q_v$.</p>
+<details>
+<summary>Worked solution</summary>
+<p>$q_v=r/(1+r)=0.020/1.020\approx0.01961$ kg per kg total gas. The denominators differ. Treating them as equal is a small-humidity approximation, with a relative difference of order $r$.</p>
+</details>
+<h3 id="exercise-3-density-comparison">Exercise 3: Density comparison</h3>
+<p>At the same pressure and temperature, why is the gas-only moist mixture less dense than dry air?</p>
+<details>
+<summary>Worked solution</summary>
+<p>The density ratio is $1-(1-\epsilon)e/p$, less than one for positive vapor pressure because $\epsilon&lt;1$. At fixed total pressure, part of the dry-gas particle population is replaced by lighter water molecules. This is not the experiment of adding mass to a sealed box at fixed volume.</p>
+</details>
+<h3 id="exercise-4-specific-heats">Exercise 4: Specific heats</h3>
+<p>Using $c_{pd}=1004$ and $R_d=287$ J kg$^{-1}$ K$^{-1}$, find $c_{vd}$ and explain the difference.</p>
+<details>
+<summary>Worked solution</summary>
+<p>$c_{vd}=c_{pd}-R_d=717$ J kg$^{-1}$ K$^{-1}$. Constant-pressure heating includes expansion work as well as internal-energy increase, while constant-volume heating has no volume work. The identity assumes an ideal gas with the stated composition.</p>
+</details>
+<h3 id="exercise-5-adiabatic-pressure-change">Exercise 5: Adiabatic pressure change</h3>
+<p>A dry parcel starts at 300 K and 1000 hPa. Find its temperature at 800 hPa with constant heat capacities.</p>
+<details>
+<summary>Worked solution</summary>
+<p>Conservation of $\theta$ gives $T_2=300(0.8)^{287/1004}\approx281.5$ K. Replacing the exponent by its reciprocal would produce an incorrect and excessive cooling. The starting potential temperature is 300 K because its initial pressure equals the reference pressure.</p>
+</details>
+<h3 id="exercise-6-an-entropy-boundary">Exercise 6: An entropy boundary</h3>
+<p>Does absence of heat transfer guarantee potential-temperature conservation when two parcels mix irreversibly?</p>
+<details>
+<summary>Worked solution</summary>
+<p>No. An isolated mixing process can generate entropy. The conserved-potential-temperature derivation assumes a reversible adiabatic path of fixed composition, not merely zero heat crossing an exterior boundary. The final mixed state requires its own mass and energy budgets.</p>
+</details>
+<h2 id="source-and-model-boundaries">Source and model boundaries</h2>
+<p>Lectures 17–19 and 21–22 establish systems, gas mixtures, virtual temperature, heat capacities, parcels, and potential temperature. Distributed caption spans were inspected. Closed and isolated systems are distinguished explicitly, dry air excludes vapor, and the enthalpy definition is kept separate from path-dependent heat. Examples and derivations are original developments of those topics.</p><details class="lab"><summary>Executable Python laboratory</summary><p><a href="labs/ch05.py">Download source</a>. Python 3.11+; standard library only.</p><pre><code>&quot;&quot;&quot;Mixture density and dry-adiabatic invariants.&quot;&quot;&quot;
+import json
+import math
+
+
+def main():
+    dry_gas, vapor_gas, heat = 287.0, 461.5, 1004.0
+    epsilon = dry_gas / vapor_gas
+    temperature, pressure, vapor = 300.0, 100000.0, 2000.0
+    mixing = epsilon * vapor / (pressure - vapor)
+    specific = mixing / (1 + mixing)
+    virtual = temperature / (1 - (1 - epsilon) * vapor / pressure)
+    alternative = temperature * (1 + (1 / epsilon - 1) * specific)
+    density = (pressure - vapor) / (dry_gas * temperature)
+    density += vapor / (vapor_gas * temperature)
+    assert math.isclose(virtual, alternative, rel_tol=1e-14)
+    assert math.isclose(density, pressure / (dry_gas * virtual))
+    assert density &lt; pressure / (dry_gas * temperature)
+    adiabat = []
+    for final_pressure in (100000, 90000, 80000, 50000):
+        final_temperature = temperature * (final_pressure / pressure) ** (dry_gas / heat)
+        theta = final_temperature * (pressure / final_pressure) ** (dry_gas / heat)
+        assert math.isclose(theta, temperature, rel_tol=1e-14)
+        adiabat.append([final_pressure, final_temperature, theta])
+    assert heat - dry_gas == 717
+    print(json.dumps(dict(virtual_temperature_K=virtual,
+                          density_kg_m3=density,
+                          mixing_ratio_kg_kg=mixing,
+                          dry_lapse_K_km=9.81 / heat * 1000,
+                          adiabatic_states=adiabat)))
+
+
+if __name__ == &#x27;__main__&#x27;:
+    main()
+</code></pre></details></article><div class="pager"><a rel="prev" href="ch04.html">Previous</a><a rel="next" href="ch06.html">Next</a></div><footer><p>Original study notes. Course and recordings: Prof. M. V. Sunil Krishna, IIT Roorkee / NPTEL.</p>
+<p><a href="source-map.html">Evidence and coverage</a> · <a href="https://github.com/az9713/nptel-atmospheric-space-sciences-notes">Source repository</a></p></footer></main></div></body></html>

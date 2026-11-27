@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Independent IIT Roorkee NPTEL study notes: 60 lectures, derivations, worked exercises, and executable laboratories.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'">
+<title>Convection, cloud formation, and lifting · Atmospheric and Space Sciences</title>
+<link rel="stylesheet" href="assets/reader.css"><script defer src="assets/math-config.js"></script>
+<script defer src="assets/mathjax-tex-svg.js"></script><script defer src="assets/reader.js"></script>
+</head><body><a class="skip" href="#main">Skip to content</a><div class="shell">
+<aside><a class="brand" href="index.html">Atmosphere <br>&amp; space</a><p>IIT Roorkee / NPTEL<br>Independent study edition</p>
+<button id="menu" aria-controls="navigation" aria-expanded="false">Contents</button>
+<nav id="navigation" aria-label="Study edition"><a href="index.html">Start and find a chapter</a><a href="source-map.html">Lecture and evidence map</a>
+<a href="study-guide.html">Study guide and notation</a><a href="laboratory.html">Interactive laboratories</a><a href="references.html">References and scope</a><a href="ch01.html" ><span>01</span> Solar energy and the making of an atmosphere</a><a href="ch02.html" ><span>02</span> Vertical structure and radiation coupling</a><a href="ch03.html" ><span>03</span> Forces in a rotating atmosphere</a><a href="ch04.html" ><span>04</span> Hydrostatic columns, thickness, and geopotential</a><a href="ch05.html" ><span>05</span> Thermodynamics of dry and moist air</a><a href="ch06.html" ><span>06</span> Humidity, saturation, and pseudoadiabatic ascent</a><a href="ch07.html" aria-current=page><span>07</span> Convection, cloud formation, and lifting</a><a href="ch08.html" ><span>08</span> Cloud morphology and fog</a><a href="ch09.html" ><span>09</span> Stability, buoyancy oscillations, and convection thresholds</a><a href="ch10.html" ><span>10</span> Precipitation processes and measurement</a><a href="ch11.html" ><span>11</span> Droplet activation and diffusional growth</a><a href="ch12.html" ><span>12</span> Ionospheric layers and reaction networks</a><a href="ch13.html" ><span>13</span> Chapman production and electron-density layers</a><a href="ch14.html" ><span>14</span> Hydrogen, plasma screening, and Debye potential</a><a href="ch15.html" ><span>15</span> Single-particle motion and electric drift</a><a href="ch16.html" ><span>16</span> Magnetic gradients, curvature, and ring current</a><a href="ch17.html" ><span>17</span> Magnetic mirrors and loss cones</a><a href="ch18.html" ><span>18</span> Airglow, aurora, and optical inference</a></nav>
+</aside><main id="main"><p class="meta">Chapter 7 / Lectures <a href="https://www.youtube.com/watch?v=jrbSaxeUhvw">26</a>, <a href="https://www.youtube.com/watch?v=YcvqRhqG_3c">27</a>, <a href="https://www.youtube.com/watch?v=mqxH3U43sak">28</a>, <a href="https://www.youtube.com/watch?v=t4vptdL8PIE">29</a></p><h1>Convection, cloud formation, and lifting</h1><div class="objectives"><strong>What you will learn</strong><ul><li>Calculate parcel buoyancy and a lifting condensation level</li><li>Compare lifting mechanisms and parcel paths</li><li>Separate condensation from the onset of rainfall</li></ul><p><strong>Prerequisites:</strong> Chapters 5–6.</p></div><div class="toolbar"><button id="solutions">Open solutions and code</button><button id="print">Print / save PDF</button><a href="chapters/ch07.md">Editable notes</a></div><details class="toc"><summary>In this chapter</summary><ul><li><a href="#buoyancy-is-a-density-comparison-at-approximately-equal-pressure-lecture-26-0040">Buoyancy is a density comparison at approximately equal pressure Lecture 26, 00:40</a></li><li><a href="#lifting-cools-an-unsaturated-parcel-through-expansion-lecture-28-0551">Lifting cools an unsaturated parcel through expansion Lecture 28, 05:51</a></li><li><a href="#lifting-mechanisms-change-the-trajectory-not-the-saturation-law-lecture-29-0948">Lifting mechanisms change the trajectory, not the saturation law Lecture 29, 09:48</a></li><li><a href="#saturation-does-not-guarantee-that-a-parcel-remains-buoyant-lecture-29-3626">Saturation does not guarantee that a parcel remains buoyant Lecture 29, 36:26</a></li><li><a href="#droplets-need-an-activation-and-growth-pathway-lecture-27-2056">Droplets need an activation and growth pathway Lecture 27, 20:56</a></li><li><a href="#six-worked-problems">Six worked problems</a></li><li><a href="#source-and-model-boundaries">Source and model boundaries</a></li></ul></details><article>
+<p>A mountain can lift unsaturated air into a cloud even when the air has no initial tendency to rise on its own. Conversely, an initially buoyant parcel can stop below the condensation level. Cloud onset, positive buoyancy, and rainfall are three different thresholds.</p>
+<p>Take an unsaturated surface parcel at 300 K with dew point 290 K. Lift it without mixing over a mountain. We will estimate the altitude at which condensation begins, then compare the parcel's temperature with an environmental profile. The terrain forces the initial displacement; buoyancy determines whether the displaced air accelerates upward relative to its surroundings.</p>
+<h2 id="buoyancy-is-a-density-comparison-at-approximately-equal-pressure-lecture-26-0040">Buoyancy is a density comparison at approximately equal pressure <a href="https://www.youtube.com/watch?v=jrbSaxeUhvw&amp;t=40s">Lecture 26, 00:40</a></h2>
+<p>Let $\rho_p$ and $\rho_e$ be parcel and environmental density. If the environment is hydrostatic, its vertical pressure gradient is $dp_e/dz=-\rho_eg$. A parcel sharing that pressure gradient has vertical acceleration</p>
+<p>$$b=-\frac1{\rho_p}\frac{dp_e}{dz}-g
+=g\left(\frac{\rho_e}{\rho_p}-1\right).$$</p>
+<p>With the gas-only ideal equations of state at equal pressure, $\rho_e/\rho_p=T_{vp}/T_{ve}$, where $T_{vp}$ and $T_{ve}$ are parcel and environment virtual temperatures. Thus</p>
+<p>$$b=g\frac{T_{vp}-T_{ve}}{T_{ve}}.$$</p>
+<p>A parcel warmer in virtual temperature is less dense and accelerates upward. The use of equal pressure is justified by rapid pressure adjustment, not by equal thermal state. Condensate loading, pressure perturbations, drag, and entrainment modify this minimal acceleration budget.</p>
+<p>For $T_{vp}=301$ K and $T_{ve}=300$ K, the ideal acceleration is about $0.0327\ \mathrm{m\,s^{-2}}$. This small temperature difference can produce an appreciable velocity over time. It is not a constant acceleration over an arbitrary vertical trajectory: temperatures and mixing change as the parcel moves.</p>
+<h2 id="lifting-cools-an-unsaturated-parcel-through-expansion-lecture-28-0551">Lifting cools an unsaturated parcel through expansion <a href="https://www.youtube.com/watch?v=mqxH3U43sak&amp;t=351s">Lecture 28, 05:51</a></h2>
+<p>An unmixed unsaturated parcel with fixed composition approximately follows the dry adiabatic lapse rate $\Gamma_d=g/c_{pd}\approx9.77$ K km$^{-1}$. Its vapor mixing ratio stays fixed, but vapor pressure and dew point decline as pressure falls. Let $\Gamma_{T_d}=-dT_d/dz$ be its dew-point decrease rate.</p>
+<p>Using $e\propto p$ at fixed mixing ratio, $d\ln e/dz\approx-g/(R_dT_v)$. Since $e_s(T_d)=e$, Clausius–Clapeyron gives</p>
+<p>$$\frac{dT_d}{dz}\approx-\frac{R_vT_d^2g}{L_vR_dT_v}.$$</p>
+<p>For near-surface temperatures around 290–300 K, this is of order 1.8–2 K km$^{-1}$. The parcel temperature therefore approaches its dew point during ascent. The <strong>lifting condensation level</strong>, LCL, is the level where the specified lifted parcel first becomes saturated.</p>
+<p>If both decrease rates are treated as constant, the initial temperature–dew-point gap $\Delta T_0$ closes after</p>
+<p>$$z_{\mathrm{LCL}}\approx\frac{\Delta T_0}{\Gamma_d-\Gamma_{T_d}}.$$</p>
+<p>Using 9.77 and 1.8 K km$^{-1}$ gives about 1.25 km for the opening 10 K gap. The common rule of roughly 125 m per kelvin follows from this rate difference. It is a near-surface approximation, not an exact cloud-base formula for arbitrary moisture profiles or mixed parcels.</p>
+<p>The <a href="https://courses.ems.psu.edu/meteo300/node/538">Penn State cloud-formation lesson</a> identifies moisture, a cooling mechanism, and nuclei as the ingredients for ordinary cloud-drop formation. The parcel calculation explains one cooling mechanism and locates saturation in a specified trajectory.</p>
+<h2 id="lifting-mechanisms-change-the-trajectory-not-the-saturation-law-lecture-29-0948">Lifting mechanisms change the trajectory, not the saturation law <a href="https://www.youtube.com/watch?v=t4vptdL8PIE&amp;t=588s">Lecture 29, 09:48</a></h2>
+<p><strong>Orographic lifting</strong> occurs when flow encounters rising terrain. <strong>Frontal lifting</strong> occurs when air is displaced along a sloping boundary between air masses. <strong>Convergence</strong> can force ascent through mass continuity. Surface heating can create buoyant thermals that rise by convection. These mechanisms can coexist, but none removes the need for a water budget and a pressure–temperature path.</p>
+<p>For a nearly incompressible local flow, continuity gives $\partial u/\partial x+\partial v/\partial y+\partial w/\partial z\approx0$. Horizontal convergence then corresponds to increasing upward velocity with height under suitable lower-boundary conditions. A compressible atmosphere instead satisfies $\partial\rho/\partial t+\nabla\cdot(\rho\mathbf u)=0$. Inferring a numerical updraft from a convergence map requires the density structure and boundary conditions, not just the word “convergence.”</p>
+<p>A parcel crossing a mountain may first cool unsaturated, then cool more slowly after condensation. If condensate falls out, the descending parcel contains less vapor and warms on a different path. This supports a possible rain-shadow or warm downslope effect. It is not proof that every mountain crossing causes precipitation or that every leeward warming is solely latent heating. Mixing, wave dynamics, upstream conditions, and the actual water loss matter.</p>
+<h2 id="saturation-does-not-guarantee-that-a-parcel-remains-buoyant-lecture-29-3626">Saturation does not guarantee that a parcel remains buoyant <a href="https://www.youtube.com/watch?v=t4vptdL8PIE&amp;t=2186s">Lecture 29, 36:26</a></h2>
+<p>Let the environmental lapse rate be $\Gamma_e=7$ K km$^{-1}$ in an illustrative layer. Before saturation, a parcel cooling at 9.77 K km$^{-1}$ becomes colder than its environment after an upward displacement from equal initial temperature. It is negatively buoyant. If forced high enough to saturate, a moist lapse rate of 5 K km$^{-1}$ would let its temperature fall more slowly than the environment above that point.</p>
+<p>The parcel does not instantly erase the temperature deficit accumulated below the LCL. Starting with no initial excess, at 1.25 km its deficit is roughly $(9.77-7)\times1.25\approx3.46$ K. Above the LCL, a 2 K km$^{-1}$ relative warming would require about another 1.73 km to recover equality in this constant-rate construction. The <strong>level of free convection</strong>, if reached, is therefore distinct from the LCL.</p>
+<p>This is a simple demonstration of conditional instability and inhibition. Real moist lapse rates vary with pressure and temperature; entrainment can reduce parcel buoyancy; condensate loading adds negative buoyancy. A sounding analysis should calculate the entire parcel trajectory rather than infer a storm merely from a comparison of two nominal lapse-rate constants.</p>
+<p><img alt="Parcel temperature meets its dew point at the LCL but remains below environmental temperature until a higher level." src="assets/figures/parcel.svg"/></p>
+<p><em>Original piecewise model: 300 K initial parcel, 290 K dew point, 7 K km$^{-1}$ environment, and fixed 5 K km$^{-1}$ saturated parcel rate. LCL is about 1.25 km; equal parcel and environmental temperature returns near 2.99 km. <a href="assets/figures/parcel.png">PNG</a>.</em></p>
+<h2 id="droplets-need-an-activation-and-growth-pathway-lecture-27-2056">Droplets need an activation and growth pathway <a href="https://www.youtube.com/watch?v=YcvqRhqG_3c&amp;t=1256s">Lecture 27, 20:56</a></h2>
+<p>Cloud condensation nuclei are aerosol particles on which liquid droplets can form and grow under accessible supersaturations. Solute lowers equilibrium vapor pressure while curvature raises it. Which nuclei activate depends on their size, chemistry, and the achieved supersaturation. Chapter 11 derives that competition.</p>
+<p>A visible cloud is a population of suspended droplets or ice particles scattering light. Its particles are affected by gravity at every size. There is no radius at which gravity suddenly begins to act. The practical question is whether terminal fall speed overcomes the updraft and whether particles survive evaporation on the way to the ground.</p>
+<p>Condensational growth alone faces a size-growth bottleneck. Collision and coalescence can transfer water from many droplets into fewer larger drops. Ice deposition, aggregation, and riming provide additional pathways. Consequently a cloud with ample liquid water need not rain efficiently, and a rain-producing cloud can contain simultaneous growth and evaporation regions.</p>
+<p>The <a href="labs/ch07.py">laboratory</a> computes a parcel's approximate LCL, evaluates its buoyancy below and above saturation in the constant-rate example, and locates the separate recovery level. It is a piecewise teaching model, not an operational parcel package; its reported assumptions accompany each result.</p>
+<h2 id="six-worked-problems">Six worked problems</h2>
+<h3 id="exercise-1-initial-buoyancy">Exercise 1: Initial buoyancy</h3>
+<p>At equal pressure, a parcel has $T_v=302$ K in an environment at 300 K. Calculate its ideal buoyancy.</p>
+<details>
+<summary>Worked solution</summary>
+<p>$b=9.81(302-300)/300\approx0.0654\ \mathrm{m\,s^{-2}}$, upward. Virtual temperature already includes the gas-only humidity density correction. Liquid loading or other forces would alter the acceleration.</p>
+</details>
+<h3 id="exercise-2-lcl-scaling">Exercise 2: LCL scaling</h3>
+<p>Estimate LCL for a 4 K initial temperature–dew-point gap using $\Gamma_d-\Gamma_{T_d}=8$ K km$^{-1}$.</p>
+<details>
+<summary>Worked solution</summary>
+<p>$z_{\mathrm{LCL}}=4/8=0.5$ km. The result follows from the closing rate of two temperatures along the same parcel path. Using the dry lapse rate alone would ignore the falling dew point.</p>
+</details>
+<h3 id="exercise-3-forced-versus-free-ascent">Exercise 3: Forced versus free ascent</h3>
+<p>Can a negatively buoyant parcel form a cloud when forced up a mountain?</p>
+<details>
+<summary>Worked solution</summary>
+<p>Yes. Terrain can supply the displacement needed to cool the parcel to saturation. Its cloud formation does not establish positive buoyancy or continued free ascent. The pressure and moisture path sets condensation; the density difference sets its buoyant acceleration.</p>
+</details>
+<h3 id="exercise-4-recovering-a-deficit">Exercise 4: Recovering a deficit</h3>
+<p>A saturated parcel begins 3 K colder than its environment. Its lapse rate is 5 K km$^{-1}$ and the environment's is 7 K km$^{-1}$. How far must it be lifted before equal temperature in the constant-rate model?</p>
+<details>
+<summary>Worked solution</summary>
+<p>It recovers 2 K of relative temperature per kilometre. The required distance is $3/2=1.5$ km. Being conditionally unstable above saturation does not remove the initial negative buoyancy immediately.</p>
+</details>
+<h3 id="exercise-5-gravity-on-cloud-droplets">Exercise 5: Gravity on cloud droplets</h3>
+<p>Why can small droplets remain suspended even though gravity acts on them?</p>
+<details>
+<summary>Worked solution</summary>
+<p>Drag limits their fall speed relative to the air. Upward air motion or turbulence can match or exceed that speed. Suspension is a force-and-flow balance, not absence of gravity or a strict drop-size switch.</p>
+</details>
+<h3 id="exercise-6-a-cloud-base-boundary">Exercise 6: A cloud-base boundary</h3>
+<p>Must the base of every observed cloud equal the LCL computed from one surface temperature and dew point?</p>
+<details>
+<summary>Worked solution</summary>
+<p>No. That LCL belongs to a specified unmixed lifted surface parcel. Elevated source layers, mixing, radiation fog, evaporation, and horizontal moisture variations can produce other bases. The parcel calculation is a conditional prediction, not a universal image-labeling rule.</p>
+</details>
+<h2 id="source-and-model-boundaries">Source and model boundaries</h2>
+<p>Lectures 26–29 motivate buoyancy, condensation, nuclei, lifting, and parcel stability. Selected caption spans were inspected. The piecewise mountain case and distinct LCL/free-convection calculation are original constructions. Fixed illustrative lapse rates are not represented as universal moist-atmospheric constants.</p><details class="lab"><summary>Executable Python laboratory</summary><p><a href="labs/ch07.py">Download source</a>. Python 3.11+; standard library only.</p><pre><code>&quot;&quot;&quot;Piecewise mountain parcel: saturation and free-convection thresholds.&quot;&quot;&quot;
+import json
+import math
+
+
+def main():
+    surface, dewpoint = 300.0, 290.0
+    dry_lapse, dew_lapse, moist_lapse, environment_lapse = 9.81 / 1004, 0.0018, 0.005, 0.007
+    condensation = (surface - dewpoint) / (dry_lapse - dew_lapse)
+
+    def parcel(z):
+        if z &lt;= condensation:
+            return surface - dry_lapse * z
+        return surface - dry_lapse * condensation - moist_lapse * (z - condensation)
+
+    def environment(z):
+        return surface - environment_lapse * z
+
+    deficit = environment(condensation) - parcel(condensation)
+    free_convection = condensation + deficit / (environment_lapse - moist_lapse)
+    assert 1200 &lt; condensation &lt; 1300
+    assert deficit &gt; 0
+    assert free_convection &gt; condensation
+    assert math.isclose(parcel(free_convection), environment(free_convection))
+    assert parcel(condensation / 2) &lt; environment(condensation / 2)
+    assert parcel(free_convection + 100) &gt; environment(free_convection + 100)
+    buoyancy = 9.81 * (301 - 300) / 300
+    assert math.isclose(buoyancy, 0.0327)
+    print(json.dumps(dict(LCL_m=condensation,
+                          temperature_deficit_at_LCL_K=deficit,
+                          free_convection_level_m=free_convection,
+                          one_kelvin_buoyancy_m_s2=buoyancy)))
+
+
+if __name__ == &#x27;__main__&#x27;:
+    main()
+</code></pre></details></article><div class="pager"><a rel="prev" href="ch06.html">Previous</a><a rel="next" href="ch08.html">Next</a></div><footer><p>Original study notes. Course and recordings: Prof. M. V. Sunil Krishna, IIT Roorkee / NPTEL.</p>
+<p><a href="source-map.html">Evidence and coverage</a> · <a href="https://github.com/az9713/nptel-atmospheric-space-sciences-notes">Source repository</a></p></footer></main></div></body></html>

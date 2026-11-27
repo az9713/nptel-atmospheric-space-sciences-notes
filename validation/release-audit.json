@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "public_file_count": 120,
+  "failures": [],
+  "private_evidence_excluded": true,
+  "credential_scan": "high-confidence patterns; not a complete secret-detection guarantee"
+}

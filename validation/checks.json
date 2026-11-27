@@ -1,0 +1,387 @@
+{
+  "status": "passed",
+  "check_count": 1993,
+  "failures": [],
+  "chapters": [
+    {
+      "chapter": "ch01",
+      "words": 2099,
+      "exercises": 6
+    },
+    {
+      "chapter": "ch02",
+      "words": 2039,
+      "exercises": 6
+    },
+    {
+      "chapter": "ch03",
+      "words": 1911,
+      "exercises": 6
+    },
+    {
+      "chapter": "ch04",
+      "words": 2170,
+      "exercises": 6
+    },
+    {
+      "chapter": "ch05",
+      "words": 1887,
+      "exercises": 6
+    },
+    {
+      "chapter": "ch06",
+      "words": 1841,
+      "exercises": 6
+    },
+    {
+      "chapter": "ch07",
+      "words": 1716,
+      "exercises": 6
+    },
+    {
+      "chapter": "ch08",
+      "words": 1608,
+      "exercises": 6
+    },
+    {
+      "chapter": "ch09",
+      "words": 1736,
+      "exercises": 6
+    },
+    {
+      "chapter": "ch10",
+      "words": 1645,
+      "exercises": 6
+    },
+    {
+      "chapter": "ch11",
+      "words": 1866,
+      "exercises": 6
+    },
+    {
+      "chapter": "ch12",
+      "words": 1718,
+      "exercises": 6
+    },
+    {
+      "chapter": "ch13",
+      "words": 1731,
+      "exercises": 6
+    },
+    {
+      "chapter": "ch14",
+      "words": 1822,
+      "exercises": 6
+    },
+    {
+      "chapter": "ch15",
+      "words": 1639,
+      "exercises": 6
+    },
+    {
+      "chapter": "ch16",
+      "words": 1653,
+      "exercises": 6
+    },
+    {
+      "chapter": "ch17",
+      "words": 1704,
+      "exercises": 6
+    },
+    {
+      "chapter": "ch18",
+      "words": 1803,
+      "exercises": 6
+    }
+  ],
+  "total_words": 32588,
+  "laboratories": [
+    {
+      "chapter": "ch01",
+      "sha256": "b81d95208f52dda84413f60f2110952150360ddd39edf17be573b93e96669353",
+      "exit_code": 0,
+      "result": {
+        "absorbed_W_m2": 238.17499999999998,
+        "effective_temperature_K": 254.5781401165717,
+        "reservoir_numerical": 59.62941283781569,
+        "reservoir_analytic": 59.6294129150503,
+        "hydrogen_Jeans_parameter": 7.1053621593657965
+      }
+    },
+    {
+      "chapter": "ch02",
+      "sha256": "8d3a0b06935885dde178ca8ddb62d26965a781a9bf05a41400d51cc950b4ea94",
+      "exit_code": 0,
+      "result": {
+        "transmission": [
+          1.0,
+          0.36787944117144233,
+          0.049787068367863944
+        ],
+        "deposition_peak_optical_depth": 1.0,
+        "layer_temperature_K": 254.5781401165717,
+        "surface_temperature_K": 302.7461355507867,
+        "rare_hot_gas_energy_density_ratio": 1e-05
+      }
+    },
+    {
+      "chapter": "ch03",
+      "sha256": "9632ef2d5eb640ca302fce7020abfc2f591a7426c86b34c3efe199dea3524c2a",
+      "exit_code": 0,
+      "result": {
+        "geostrophic_east_velocity_m_s": -8.333333333333334,
+        "inertial_period_hours": 17.453292519943293,
+        "max_speed_squared_error": 2.842170943040401e-14,
+        "cyclonic_gradient_wind_m_s": 6.180339887498949,
+        "viscous_amplitude_fraction": 0.9417645335842487,
+        "Rossby_1000km": 0.1
+      }
+    },
+    {
+      "chapter": "ch04",
+      "sha256": "a741a0a57777fc6d8e92de4d93ef7c484ab2de20b711dfd134efe6057cca6ff2",
+      "exit_code": 0,
+      "result": {
+        "thickness_m": 5678.012989785648,
+        "warming_10K_m": 202.78617820663027,
+        "geopotential_height_m": 9984.328475160633,
+        "lapse_column_pressure_ratio": 0.5368194142213664
+      }
+    },
+    {
+      "chapter": "ch05",
+      "sha256": "ffd16829d607253b4b6a7c7e07360b376714bb2c0b783c77ae8552fe54cd8878",
+      "exit_code": 0,
+      "result": {
+        "virtual_temperature_K": 302.28597628872734,
+        "density_kg_m3": 1.1526570303622863,
+        "mixing_ratio_kg_kg": 0.012691533818294382,
+        "dry_lapse_K_km": 9.770916334661354,
+        "adiabatic_states": [
+          [
+            100000,
+            300.0,
+            300.0
+          ],
+          [
+            90000,
+            291.0993094810146,
+            300.0
+          ],
+          [
+            80000,
+            281.46143040156335,
+            300.00000000000006
+          ],
+          [
+            50000,
+            246.076335952837,
+            300.00000000000006
+          ]
+        ]
+      }
+    },
+    {
+      "chapter": "ch06",
+      "sha256": "e1613e863063f5fe89269861de3e449d73de7aaea3c42ed9e3b75105d438c4ed",
+      "exit_code": 0,
+      "result": {
+        "saturation_293K_Pa": 2364.8113251804666,
+        "relative_humidity_percent": 42.28667164065136,
+        "mixing_ratio_g_kg": 6.281668253499239,
+        "dewpoint_K": 280.10358532289854,
+        "saturation_log_derivative_K_inverse": 0.06019020103575912,
+        "moist_lapse_K_km": 4.708905309194725
+      }
+    },
+    {
+      "chapter": "ch07",
+      "sha256": "4aecc300eae9ffc803e19b14a4c27a013d6f0f8432ce374d9bfbd67f0f003dae",
+      "exit_code": 0,
+      "result": {
+        "LCL_m": 1254.5609036837104,
+        "temperature_deficit_at_LCL_K": 3.4762833008447274,
+        "free_convection_level_m": 2992.702554106074,
+        "one_kelvin_buoyancy_m_s2": 0.0327
+      }
+    },
+    {
+      "chapter": "ch08",
+      "sha256": "608a6c80f3c70032916096621adc95da4210157f811731b69e145d92ca953822",
+      "exit_code": 0,
+      "result": {
+        "cooling_seconds": 4016.0,
+        "droplet_number_m3": 11936620.731892148,
+        "extinction_m_inverse": 0.0075,
+        "two_percent_contrast_range_m": 521.6030673904195
+      }
+    },
+    {
+      "chapter": "ch09",
+      "sha256": "2ab9fc946341acc4425e40b4ad7091f5737cfad8d11171cc241b176b5b8ce2ec",
+      "exit_code": 0,
+      "result": {
+        "N_squared_s_inverse2": 0.0001321167472965282,
+        "period_seconds": 546.639401137121,
+        "max_energy_error_J_kg": 3.3306690738754696e-16,
+        "CAPE_J_kg": 400.0,
+        "ideal_updraft_m_s": 28.284271247461902,
+        "unstable_e_folding_seconds": 113.15697454303817
+      }
+    },
+    {
+      "chapter": "ch10",
+      "sha256": "e9ec01a024602b636f5296bc4a0da62db228b3abe5b232de36e4bf0b49d2bfe0",
+      "exit_code": 0,
+      "result": {
+        "small_drop_population": {
+          "rate_mm_h": 0.7539822368615504,
+          "water_kg_m3": 5.235987755982989e-05,
+          "Z_mm6_m3": 100,
+          "dBZ": 20.0
+        },
+        "equal_Z_large_drop_population": {
+          "rate_mm_h": 0.0942477796076938,
+          "water_kg_m3": 6.544984694978736e-06,
+          "Z_mm6_m3": 100.0,
+          "dBZ": 20.0
+        },
+        "synthetic_selection_bias": 8.0,
+        "synthetic_balanced_assignment_difference": -2.0,
+        "true_synthetic_treatment_effect": 0
+      }
+    },
+    {
+      "chapter": "ch11",
+      "sha256": "f21017522f77fca31959dcdd9de233c847e3e98d7b6e3e99dfcf1cbc2968f7c4",
+      "exit_code": 0,
+      "result": {
+        "critical_radius_m": 1.6514456476895408e-06,
+        "critical_supersaturation": 0.0004440553852676321,
+        "growth_10_to_20_micrometres_seconds": 150.00000000000003,
+        "diffusive_resistance_s_m2": 5422826757.248153,
+        "thermal_resistance_s_m2": 6552446547.416366
+      }
+    },
+    {
+      "chapter": "ch12",
+      "sha256": "dc472939201c1e42e9d220a26736e248b897bed82861ba5f87758195c2bfca1c",
+      "exit_code": 0,
+      "result": {
+        "quadratic_density_after_100s": 9090909090.909086,
+        "first_order_density_after_100s": 36787944117.14423,
+        "equilibrium_density_m3": 100000000000.0,
+        "linear_relaxation_seconds": 5.0,
+        "advection_seconds": 1000.0
+      }
+    },
+    {
+      "chapter": "ch13",
+      "sha256": "eeda4ecfd0d85a3c03b523439dbb9172720e806b7590d775eec0f77b4fbf593d",
+      "exit_code": 0,
+      "result": [
+        {
+          "zenith_degrees": 0,
+          "peak_shift_H": -0.0,
+          "production_peak_fraction": 1.0,
+          "electron_peak_fraction": 1.0,
+          "integrated_projected_photon_fraction": 0.9999999979388465
+        },
+        {
+          "zenith_degrees": 30,
+          "peak_shift_H": 0.1438410362258904,
+          "production_peak_fraction": 0.8660254037844387,
+          "electron_peak_fraction": 0.9306048591020997,
+          "integrated_projected_photon_fraction": 0.8660254017232851
+        },
+        {
+          "zenith_degrees": 45,
+          "peak_shift_H": 0.3465735902799726,
+          "production_peak_fraction": 0.7071067811865476,
+          "electron_peak_fraction": 0.8408964152537146,
+          "integrated_projected_photon_fraction": 0.7071067791253941
+        },
+        {
+          "zenith_degrees": 60,
+          "peak_shift_H": 0.6931471805599451,
+          "production_peak_fraction": 0.5000000000000001,
+          "electron_peak_fraction": 0.7071067811865476,
+          "integrated_projected_photon_fraction": 0.49999999793884664
+        },
+        {
+          "zenith_degrees": 80,
+          "peak_shift_H": 1.7507239941348798,
+          "production_peak_fraction": 0.17364817766693041,
+          "electron_peak_fraction": 0.41671114415975297,
+          "integrated_projected_photon_fraction": 0.17364817560577692
+        }
+      ]
+    },
+    {
+      "chapter": "ch14",
+      "sha256": "8ba64d07c0599c0cde7bf6a0fe1c7cb5794115fd3da5352e551127ed75d21457",
+      "exit_code": 0,
+      "result": {
+        "two_stage_electrons_m3": 161803398874.9895,
+        "Debye_length_m": 0.00690089806774598,
+        "plasma_frequency_Hz": 2839302.4836087055,
+        "particles_per_Debye_sphere": 137659.2651695442,
+        "thermal_speed_m_s": 123111.08057491083
+      }
+    },
+    {
+      "chapter": "ch15",
+      "sha256": "a4c4fabeb0510f7513dd864be483432c705ff8d581408dff615b961433b86fda",
+      "exit_code": 0,
+      "result": {
+        "proton_speed_m_s": 138411.22167657496,
+        "gyroradius_m": 28.899390898714753,
+        "gyroperiod_s": 0.0013118894991443824,
+        "electric_drift_y_m_s": -200.0,
+        "max_guiding_center_residual_m": 7.105427357601002e-15,
+        "Euler_one_step_energy_factor": 1.01,
+        "electric_only_acceleration_m_s2": 957883.3143000985
+      }
+    },
+    {
+      "chapter": "ch16",
+      "sha256": "f89bf1fc4ae09441b2d6b65533aedd34c656720f19e45b8a5b52076bea389135",
+      "exit_code": 0,
+      "result": {
+        "gradient_drift_m_s": 20.0,
+        "curvature_drift_m_s": 40.0,
+        "ion_current_A_m2": -3.2043532679999995e-12,
+        "electron_current_A_m2": -3.2043532679999995e-12,
+        "total_current_A_m2": -6.408706535999999e-12,
+        "gyroradius_to_gradient_length": 0.0002889939089871475
+      }
+    },
+    {
+      "chapter": "ch17",
+      "sha256": "b635b0b48297329851f4d56fcf675df812b0ede08d3040785adec7afa8efc7f0",
+      "exit_code": 0,
+      "result": {
+        "loss_cone_half_angle_degrees": 30.000000000000004,
+        "two_cone_population_fraction": 0.1339745962155614,
+        "deterministic_sample_fraction": 0.13398,
+        "outward_hemisphere_flux_fraction": 0.25,
+        "turning_field_ratio_for_45_degrees": 1.9999999999999996
+      }
+    },
+    {
+      "chapter": "ch18",
+      "sha256": "ccecd9bf7db017c7de4f332a70f5c5bc28eeaf2aaf02bd1325d559961245f961",
+      "exit_code": 0,
+      "result": {
+        "green_photon_eV": 2.2231342735018877,
+        "red_photon_eV": 1.9680031497333377,
+        "photon_yield": 0.1,
+        "effective_lifetime_s": 0.1,
+        "excited_population_after_1s": 9999546.000702376,
+        "brightness_Rayleigh": 100.0,
+        "distinct_profiles_same_observation": 4
+      }
+    }
+  ],
+  "review_scope": "Structural and numerical checks; scientific self-review is separately documented."
+}
